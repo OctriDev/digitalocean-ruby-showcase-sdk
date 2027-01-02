@@ -8,7 +8,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     DEPRECATED = 'deprecated'
     ALL = 'all'
-    VALUES = ['active', 'deprecated', 'all'].freeze
+    VALUES = %w[active deprecated all].freeze
     def self.from_value(value)
       value
     end
@@ -17,6 +17,7 @@ module OctridevDigitalocean
   # One page of your team's toolbelts.
   class ToolbeltsResponse
     include ::Enumerable
+
     FIELDS = {
       toolbelts: 'toolbelts',
       pagination: 'pagination'

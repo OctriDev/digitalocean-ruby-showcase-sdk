@@ -64,8 +64,7 @@ module OctridevDigitalocean
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Optional caller-visible audit/debug context.
@@ -94,8 +93,7 @@ module OctridevDigitalocean
           sha256: 'sha256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Optional lowercase hex SHA-256. Must match the value
@@ -125,8 +123,7 @@ module OctridevDigitalocean
           part_numbers: 'part_numbers'
         }.freeze
         REQUIRED_FIELDS = %i[part_numbers].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] 1-based part indices to presign (single or
@@ -154,7 +151,7 @@ module OctridevDigitalocean
       module HarnessCreateSessionWorkspaceTransferDirection
         UPLOAD = 'upload'
         DOWNLOAD = 'download'
-        VALUES = ['upload', 'download'].freeze
+        VALUES = %w[upload download].freeze
         def self.from_value(value)
           value
         end

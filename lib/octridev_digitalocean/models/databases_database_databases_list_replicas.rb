@@ -15,8 +15,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -69,8 +68,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -205,7 +203,7 @@ module OctridevDigitalocean
     RESIZING = 'resizing'
     MIGRATING = 'migrating'
     FORKING = 'forking'
-    VALUES = ['creating', 'online', 'resizing', 'migrating', 'forking'].freeze
+    VALUES = %w[creating online resizing migrating forking].freeze
     def self.from_value(value)
       value
     end
@@ -245,6 +243,7 @@ module OctridevDigitalocean
 
   class DatabaseReplicas
     include ::Enumerable
+
     FIELDS = {
       replicas: 'replicas'
     }.freeze
@@ -355,9 +354,9 @@ module OctridevDigitalocean
     FORWARD_TRANSITIVE = 'FORWARD_TRANSITIVE'
     FULL = 'FULL'
     FULL_TRANSITIVE = 'FULL_TRANSITIVE'
-    VALUES = [
-      'NONE', 'BACKWARD', 'BACKWARD_TRANSITIVE', 'FORWARD', 'FORWARD_TRANSITIVE', 'FULL',
-      'FULL_TRANSITIVE'
+    VALUES = %w[
+      NONE BACKWARD BACKWARD_TRANSITIVE FORWARD FORWARD_TRANSITIVE FULL
+      FULL_TRANSITIVE
     ].freeze
     def self.from_value(value)
       value
@@ -409,9 +408,9 @@ module OctridevDigitalocean
     FORWARD_TRANSITIVE = 'FORWARD_TRANSITIVE'
     FULL = 'FULL'
     FULL_TRANSITIVE = 'FULL_TRANSITIVE'
-    VALUES = [
-      'NONE', 'BACKWARD', 'BACKWARD_TRANSITIVE', 'FORWARD', 'FORWARD_TRANSITIVE', 'FULL',
-      'FULL_TRANSITIVE'
+    VALUES = %w[
+      NONE BACKWARD BACKWARD_TRANSITIVE FORWARD FORWARD_TRANSITIVE FULL
+      FULL_TRANSITIVE
     ].freeze
     def self.from_value(value)
       value
@@ -424,8 +423,7 @@ module OctridevDigitalocean
       port: 'port'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A FQDN pointing to the database cluster's node(s).
@@ -459,8 +457,7 @@ module OctridevDigitalocean
       increment_gib: 'increment_gib'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether storage autoscaling is enabled for the cluster
@@ -551,7 +548,7 @@ module OctridevDigitalocean
   module DatabaseUserRole
     PRIMARY = 'primary'
     NORMAL = 'normal'
-    VALUES = ['primary', 'normal'].freeze
+    VALUES = %w[primary normal].freeze
     def self.from_value(value)
       value
     end
@@ -560,6 +557,7 @@ module OctridevDigitalocean
   module DatabaseVersionAvailabilities
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevDigitalocean::DatabaseVersionAvailability.from_hash(item) }
     end
   end
@@ -571,8 +569,7 @@ module OctridevDigitalocean
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[end_of_life end_of_availability].freeze
 
     # @return [String] A timestamp referring to the date when the particular

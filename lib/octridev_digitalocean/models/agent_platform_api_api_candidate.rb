@@ -12,8 +12,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Optional agent deployment to run. Defaults to the agent's
@@ -53,8 +52,7 @@ module OctridevDigitalocean
       temperature: 'temperature'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :max_tokens, :stop_token, :system_prompt, :temperature
@@ -86,9 +84,9 @@ module OctridevDigitalocean
     CANDIDATE_MODEL_SOURCE_DEDICATED = 'CANDIDATE_MODEL_SOURCE_DEDICATED'
     CANDIDATE_MODEL_SOURCE_ROUTER = 'CANDIDATE_MODEL_SOURCE_ROUTER'
     CANDIDATE_MODEL_SOURCE_AGENT = 'CANDIDATE_MODEL_SOURCE_AGENT'
-    VALUES = [
-      'CANDIDATE_MODEL_SOURCE_SERVERLESS', 'CANDIDATE_MODEL_SOURCE_DEDICATED',
-      'CANDIDATE_MODEL_SOURCE_ROUTER', 'CANDIDATE_MODEL_SOURCE_AGENT'
+    VALUES = %w[
+      CANDIDATE_MODEL_SOURCE_SERVERLESS CANDIDATE_MODEL_SOURCE_DEDICATED
+      CANDIDATE_MODEL_SOURCE_ROUTER CANDIDATE_MODEL_SOURCE_AGENT
     ].freeze
     def self.from_value(value)
       value

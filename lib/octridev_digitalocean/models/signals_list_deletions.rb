@@ -10,8 +10,7 @@ module OctridevDigitalocean
       end_cursor: 'end_cursor'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether there are more results after this page.
@@ -40,6 +39,7 @@ module OctridevDigitalocean
 
   class ListDeletionsResponse
     include ::Enumerable
+
     FIELDS = {
       edges: 'edges',
       page_info: 'page_info'
@@ -122,8 +122,7 @@ module OctridevDigitalocean
       has_next_page: 'has_next_page'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether there are more results after this page.
@@ -149,6 +148,7 @@ module OctridevDigitalocean
 
   class ListDialoguesResponse
     include ::Enumerable
+
     FIELDS = {
       edges: 'edges',
       page_info: 'page_info'
@@ -231,8 +231,7 @@ module OctridevDigitalocean
       has_next_page: 'has_next_page'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether there are more results after this page.
@@ -258,6 +257,7 @@ module OctridevDigitalocean
 
   class ListExportsResponse
     include ::Enumerable
+
     FIELDS = {
       edges: 'edges',
       page_info: 'page_info'
@@ -341,8 +341,7 @@ module OctridevDigitalocean
       has_next_page: 'has_next_page'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether there are more results after this page.
@@ -368,6 +367,7 @@ module OctridevDigitalocean
 
   class ListSessionsResponseResponse
     include ::Enumerable
+
     FIELDS = {
       edges: 'edges',
       page_info: 'page_info'
@@ -464,8 +464,7 @@ module OctridevDigitalocean
       signals: 'signals'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the dialogue.
@@ -500,7 +499,7 @@ module OctridevDigitalocean
   module SignalsListConsentsSource
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end

@@ -45,8 +45,7 @@ module OctridevDigitalocean
       currency: 'currency'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :gpu_slug, :price_per_hour, :region, :currency
@@ -72,6 +71,7 @@ module OctridevDigitalocean
   # Available Dedicated Inference sizes and pricing.
   class DedicatedInferenceSizesResponse
     include ::Enumerable
+
     FIELDS = {
       enabled_regions: 'enabled_regions',
       sizes: 'sizes'
@@ -115,7 +115,7 @@ module OctridevDigitalocean
     NYC2 = 'nyc2'
     TOR1 = 'tor1'
     ATL1 = 'atl1'
-    VALUES = ['nyc2', 'tor1', 'atl1'].freeze
+    VALUES = %w[nyc2 tor1 atl1].freeze
     def self.from_value(value)
       value
     end
@@ -126,8 +126,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] VPC UUID for the Dedicated Inference.
@@ -212,7 +211,7 @@ module OctridevDigitalocean
     ATL1 = 'atl1'
     NYC2 = 'nyc2'
     TOR1 = 'tor1'
-    VALUES = ['atl1', 'nyc2', 'tor1'].freeze
+    VALUES = %w[atl1 nyc2 tor1].freeze
     def self.from_value(value)
       value
     end
@@ -223,8 +222,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] VPC UUID for the Dedicated Inference.
@@ -309,7 +307,7 @@ module OctridevDigitalocean
     ATL1 = 'atl1'
     NYC2 = 'nyc2'
     TOR1 = 'tor1'
-    VALUES = ['atl1', 'nyc2', 'tor1'].freeze
+    VALUES = %w[atl1 nyc2 tor1].freeze
     def self.from_value(value)
       value
     end
@@ -320,8 +318,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name for the new token.
@@ -384,8 +381,7 @@ module OctridevDigitalocean
       hugging_face_token: 'hugging_face_token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Hugging Face token required for gated models.
@@ -456,8 +452,7 @@ module OctridevDigitalocean
       hugging_face_token: 'hugging_face_token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Hugging Face token required for gated models.
@@ -645,8 +640,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] VPC UUID for the Dedicated Inference.

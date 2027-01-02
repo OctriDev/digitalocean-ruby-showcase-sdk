@@ -47,8 +47,7 @@ module OctridevDigitalocean
       channel: 'channel'
     }.freeze
     REQUIRED_FIELDS = %i[channel].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Slack channel name to notify.
@@ -114,7 +113,7 @@ module OctridevDigitalocean
   module SubscriptionTierExtendedEligibilityReasonsItem
     OVER_REPOSITORY_LIMIT = 'OverRepositoryLimit'
     OVER_STORAGE_LIMIT = 'OverStorageLimit'
-    VALUES = ['OverRepositoryLimit', 'OverStorageLimit'].freeze
+    VALUES = %w[OverRepositoryLimit OverStorageLimit].freeze
     def self.from_value(value)
       value
     end

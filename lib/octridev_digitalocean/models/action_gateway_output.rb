@@ -119,7 +119,7 @@ module OctridevDigitalocean
   module OutputViewKind
     OUTPUT_VIEW_KIND_PROJECTION = 'OUTPUT_VIEW_KIND_PROJECTION'
     OUTPUT_VIEW_KIND_TRANSFORM = 'OUTPUT_VIEW_KIND_TRANSFORM'
-    VALUES = ['OUTPUT_VIEW_KIND_PROJECTION', 'OUTPUT_VIEW_KIND_TRANSFORM'].freeze
+    VALUES = %w[OUTPUT_VIEW_KIND_PROJECTION OUTPUT_VIEW_KIND_TRANSFORM].freeze
     def self.from_value(value)
       value
     end
@@ -135,8 +135,7 @@ module OctridevDigitalocean
       fields: 'fields'
     }.freeze
     REQUIRED_FIELDS = %i[name fields].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Exactly one of tool or `tool_id` selects the tool version.
@@ -190,8 +189,7 @@ module OctridevDigitalocean
       fields: 'fields'
     }.freeze
     REQUIRED_FIELDS = %i[fields].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Tool slug, optionally pinned; as on create.

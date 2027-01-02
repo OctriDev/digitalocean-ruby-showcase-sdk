@@ -11,8 +11,7 @@ module OctridevDigitalocean
       refresh_token: 'refresh_token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :folder
@@ -44,8 +43,7 @@ module OctridevDigitalocean
       folder: 'folder'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :folder
@@ -75,8 +73,7 @@ module OctridevDigitalocean
       redirect_url: 'redirect_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The oauth2 code from google
@@ -109,8 +106,7 @@ module OctridevDigitalocean
       token: 'token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The refresh token

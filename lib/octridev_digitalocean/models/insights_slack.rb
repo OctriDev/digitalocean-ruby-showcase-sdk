@@ -13,8 +13,7 @@ module OctridevDigitalocean
       channel: 'channel'
     }.freeze
     REQUIRED_FIELDS = %i[channel].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Slack incoming webhook URL. Write-only secret — send the

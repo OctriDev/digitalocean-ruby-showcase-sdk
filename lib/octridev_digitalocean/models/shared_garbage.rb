@@ -112,6 +112,7 @@ module OctridevDigitalocean
 
   class GarbageCollections
     include ::Enumerable
+
     FIELDS = {
       garbage_collections: 'garbage_collections'
     }.freeze

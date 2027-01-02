@@ -10,8 +10,7 @@ module OctridevDigitalocean
       b64_json: 'b64_json'
     }.freeze
     REQUIRED_FIELDS = %i[b64_json].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Base64-encoded audio bytes.

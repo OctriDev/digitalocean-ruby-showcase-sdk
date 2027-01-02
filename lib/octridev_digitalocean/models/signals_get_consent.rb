@@ -126,7 +126,7 @@ module OctridevDigitalocean
   module ConsentRecordSource
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end
@@ -182,7 +182,7 @@ module OctridevDigitalocean
   module CreateDeletionRequestType
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end
@@ -252,7 +252,7 @@ module OctridevDigitalocean
   module CreateExportRequestType
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end
@@ -331,7 +331,7 @@ module OctridevDigitalocean
     RUNNING = 'running'
     COMPLETE = 'complete'
     FAILED = 'failed'
-    VALUES = ['queued', 'running', 'complete', 'failed'].freeze
+    VALUES = %w[queued running complete failed].freeze
     def self.from_value(value)
       value
     end
@@ -340,7 +340,7 @@ module OctridevDigitalocean
   module DeletionJobType
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end
@@ -353,8 +353,7 @@ module OctridevDigitalocean
       expires_at: 'expires_at'
     }.freeze
     REQUIRED_FIELDS = %i[download_url expires_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A temporary pre-signed URL to download the export archive.
@@ -388,8 +387,7 @@ module OctridevDigitalocean
       session_ids: 'session_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Signal types included in the export.
@@ -489,7 +487,7 @@ module OctridevDigitalocean
     PROCESSING = 'processing'
     COMPLETE = 'complete'
     FAILED = 'failed'
-    VALUES = ['pending', 'processing', 'complete', 'failed'].freeze
+    VALUES = %w[pending processing complete failed].freeze
     def self.from_value(value)
       value
     end
@@ -498,7 +496,7 @@ module OctridevDigitalocean
   module ExportJobType
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end
@@ -509,8 +507,7 @@ module OctridevDigitalocean
       signal_type: 'signal_type'
     }.freeze
     REQUIRED_FIELDS = %i[signal_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The list of valid signal type values that can be
@@ -571,6 +568,7 @@ module OctridevDigitalocean
   # A wrapper for a list of consent records.
   class ListConsents
     include ::Enumerable
+
     FIELDS = {
       consents: 'consents',
       source: 'source'
@@ -620,7 +618,7 @@ module OctridevDigitalocean
   module ListConsentsSource
     AGENT = 'agent'
     INFERENCE = 'inference'
-    VALUES = ['agent', 'inference'].freeze
+    VALUES = %w[agent inference].freeze
     def self.from_value(value)
       value
     end

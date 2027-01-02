@@ -87,8 +87,7 @@ module OctridevDigitalocean
       expires_in: 'expires_in'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The access key's name.
@@ -168,6 +167,7 @@ module OctridevDigitalocean
 
   class AccessKeyList
     include ::Enumerable
+
     FIELDS = {
       access_keys: 'access_keys',
       count: 'count'
@@ -245,8 +245,7 @@ module OctridevDigitalocean
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = %i[region label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The datacenter region in which to create the namespace.
@@ -322,6 +321,7 @@ module OctridevDigitalocean
 
   class ListNamespaces
     include ::Enumerable
+
     FIELDS = {
       namespaces: 'namespaces'
     }.freeze
@@ -360,6 +360,7 @@ module OctridevDigitalocean
 
   class ListTriggers
     include ::Enumerable
+
     FIELDS = {
       triggers: 'triggers'
     }.freeze
@@ -440,8 +441,7 @@ module OctridevDigitalocean
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The namespace's API hostname. Each function in a namespace
@@ -488,8 +488,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -558,8 +557,7 @@ module OctridevDigitalocean
       next_run_at: 'next_run_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[last_run_at next_run_at].freeze
 
     # @return [String] Indicates last run time. null value indicates trigger not

@@ -179,7 +179,7 @@ module OctridevDigitalocean
     ATTACH = 'attach'
     DETACH = 'detach'
     RESIZE = 'resize'
-    VALUES = ['attach', 'detach', 'resize'].freeze
+    VALUES = %w[attach detach resize].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
 
@@ -311,6 +311,7 @@ module OctridevDigitalocean
 
   class VolumeActions
     include ::Enumerable
+
     FIELDS = {
       actions: 'actions',
       links: 'links',

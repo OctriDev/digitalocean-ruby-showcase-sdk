@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllPartnerAttachmentRemoteRoutes
     include ::Enumerable
+
     FIELDS = {
       remote_routes: 'remote_routes',
       links: 'links',
@@ -52,6 +53,7 @@ module OctridevDigitalocean
 
   class AllPartnerAttachments
     include ::Enumerable
+
     FIELDS = {
       partner_attachments: 'partner_attachments',
       links: 'links',
@@ -105,8 +107,7 @@ module OctridevDigitalocean
       peer_router_ip: 'peer_router_ip'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] ASN of the local router.
@@ -210,8 +211,7 @@ module OctridevDigitalocean
       cidr: 'cidr'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A CIDR block representing a remote route.
@@ -240,8 +240,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the partner attachment. Must be unique and may
@@ -271,8 +270,7 @@ module OctridevDigitalocean
       vpc_ids: 'vpc_ids'
     }.freeze
     REQUIRED_FIELDS = %i[vpc_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of VPCs IDs.
@@ -305,8 +303,7 @@ module OctridevDigitalocean
       auth_key: 'auth_key'
     }.freeze
     REQUIRED_FIELDS = %i[local_router_ip peer_router_ip peer_router_asn auth_key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] IP of the DO router
@@ -387,8 +384,7 @@ module OctridevDigitalocean
       auth_key: 'auth_key'
     }.freeze
     REQUIRED_FIELDS = %i[local_router_ip peer_router_ip peer_router_asn auth_key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] IP of the DO router
@@ -488,8 +484,8 @@ module OctridevDigitalocean
     V_1000 = 1000
     V_2000 = 2000
     V_5000 = 5000
-    V_10000 = 10000
-    VALUES = [1000, 2000, 5000, 10000].freeze
+    V_10000 = 10_000
+    VALUES = [1000, 2000, 5000, 10_000].freeze
     def self.from_value(value)
       value
     end
@@ -498,7 +494,7 @@ module OctridevDigitalocean
   module PartnerAttachmentWritableRedundancyZone
     MEGAPORT_BLUE = 'MEGAPORT_BLUE'
     MEGAPORT_RED = 'MEGAPORT_RED'
-    VALUES = ['MEGAPORT_BLUE', 'MEGAPORT_RED'].freeze
+    VALUES = %w[MEGAPORT_BLUE MEGAPORT_RED].freeze
     def self.from_value(value)
       value
     end
@@ -510,7 +506,7 @@ module OctridevDigitalocean
     FRA = 'fra'
     AMS = 'ams'
     SGP = 'sgp'
-    VALUES = ['nyc', 'sfo', 'fra', 'ams', 'sgp'].freeze
+    VALUES = %w[nyc sfo fra ams sgp].freeze
     def self.from_value(value)
       value
     end
@@ -553,8 +549,7 @@ module OctridevDigitalocean
       bgp_auth_key: 'bgp_auth_key'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :bgp_auth_key
@@ -614,8 +609,7 @@ module OctridevDigitalocean
       service_key: 'service_key'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :service_key

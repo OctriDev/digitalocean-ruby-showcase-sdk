@@ -11,8 +11,7 @@ module OctridevDigitalocean
       knowledge_base_uuid: 'knowledge_base_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] List of data source ids to index, if none are

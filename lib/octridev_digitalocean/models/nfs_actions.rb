@@ -50,7 +50,7 @@ module OctridevDigitalocean
     DETACH = 'detach'
     REASSIGN = 'reassign'
     SWITCH_PERFORMANCE_TIER = 'switch_performance_tier'
-    VALUES = ['resize', 'snapshot', 'attach', 'detach', 'reassign', 'switch_performance_tier'].freeze
+    VALUES = %w[resize snapshot attach detach reassign switch_performance_tier].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
 
@@ -63,8 +63,7 @@ module OctridevDigitalocean
       vpc_id: 'vpc_id'
     }.freeze
     REQUIRED_FIELDS = %i[vpc_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the VPC to which the NFS share will be attached
@@ -136,8 +135,7 @@ module OctridevDigitalocean
       vpc_id: 'vpc_id'
     }.freeze
     REQUIRED_FIELDS = %i[vpc_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the VPC from which the NFS share will be detached
@@ -210,8 +208,7 @@ module OctridevDigitalocean
       new_vpc_id: 'new_vpc_id'
     }.freeze
     REQUIRED_FIELDS = %i[old_vpc_id new_vpc_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the VPC from which the NFS share will be
@@ -286,8 +283,7 @@ module OctridevDigitalocean
       size_gib: 'size_gib'
     }.freeze
     REQUIRED_FIELDS = %i[size_gib].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The new size for the NFS share.
@@ -359,8 +355,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Snapshot name of the NFS share
@@ -466,8 +461,7 @@ module OctridevDigitalocean
       performance_tier: 'performance_tier'
     }.freeze
     REQUIRED_FIELDS = %i[performance_tier].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The performance tier to which the NFS share will be

@@ -111,7 +111,7 @@ module OctridevDigitalocean
   module TracesTraceSummaryStatus
     OK = 'Ok'
     ERROR = 'Error'
-    VALUES = ['Ok', 'Error'].freeze
+    VALUES = %w[Ok Error].freeze
     def self.from_value(value)
       value
     end

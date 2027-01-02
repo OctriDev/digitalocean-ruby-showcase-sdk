@@ -300,8 +300,8 @@ module OctridevDigitalocean
     DELETED = 'deleted'
     UPGRADING = 'upgrading'
     DELETING = 'deleting'
-    VALUES = [
-      'running', 'provisioning', 'degraded', 'error', 'deleted', 'upgrading', 'deleting'
+    VALUES = %w[
+      running provisioning degraded error deleted upgrading deleting
     ].freeze
     def self.from_value(value)
       value
@@ -361,7 +361,7 @@ module OctridevDigitalocean
     RANDOM = 'random'
     PRIORITY = 'priority'
     LEAST_WASTE = 'least_waste'
-    VALUES = ['random', 'priority', 'least_waste'].freeze
+    VALUES = %w[random priority least_waste].freeze
     def self.from_value(value)
       value
     end

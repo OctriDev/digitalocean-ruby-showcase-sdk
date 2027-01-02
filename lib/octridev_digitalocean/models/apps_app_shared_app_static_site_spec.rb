@@ -177,7 +177,7 @@ module OctridevDigitalocean
     RUN_TIME = 'RUN_TIME'
     BUILD_TIME = 'BUILD_TIME'
     RUN_AND_BUILD_TIME = 'RUN_AND_BUILD_TIME'
-    VALUES = ['UNSET', 'RUN_TIME', 'BUILD_TIME', 'RUN_AND_BUILD_TIME'].freeze
+    VALUES = %w[UNSET RUN_TIME BUILD_TIME RUN_AND_BUILD_TIME].freeze
     def self.from_value(value)
       value
     end
@@ -186,7 +186,7 @@ module OctridevDigitalocean
   module AppVariableDefinitionType
     GENERAL = 'GENERAL'
     SECRET = 'SECRET'
-    VALUES = ['GENERAL', 'SECRET'].freeze
+    VALUES = %w[GENERAL SECRET].freeze
     def self.from_value(value)
       value
     end

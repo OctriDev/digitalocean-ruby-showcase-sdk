@@ -80,8 +80,7 @@ module OctridevDigitalocean
       scopes: 'scopes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Lists how the tool authenticates: oauth (a user
@@ -235,8 +234,7 @@ module OctridevDigitalocean
       non_native_tool_calls_requests_per_minute: 'non_native_tool_calls_requests_per_minute'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Calls per minute to the `exa_web_search` tool.
@@ -279,8 +277,7 @@ module OctridevDigitalocean
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The provider-qualified, stable tool identifier

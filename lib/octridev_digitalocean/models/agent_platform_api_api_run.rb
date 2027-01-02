@@ -13,8 +13,7 @@ module OctridevDigitalocean
       test_case_uuid: 'test_case_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Agent deployment names to run the test case
@@ -51,8 +50,7 @@ module OctridevDigitalocean
       evaluation_run_uuids: 'evaluation_run_uuids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :evaluation_run_uuids

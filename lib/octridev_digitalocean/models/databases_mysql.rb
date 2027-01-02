@@ -7,6 +7,7 @@ module OctridevDigitalocean
   class MysqlAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       backup_hour: 'backup_hour',
       backup_minute: 'backup_minute',
@@ -282,7 +283,7 @@ module OctridevDigitalocean
   module MysqlAdvancedConfigInternalTmpMemStorageEngine
     TEMP_TABLE = 'TempTable'
     MEMORY = 'MEMORY'
-    VALUES = ['TempTable', 'MEMORY'].freeze
+    VALUES = %w[TempTable MEMORY].freeze
     def self.from_value(value)
       value
     end
@@ -306,8 +307,7 @@ module OctridevDigitalocean
       full_backup_week_schedule: 'full_backup_week_schedule'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Enable periodic incremental backups. When enabled,
@@ -379,7 +379,7 @@ module OctridevDigitalocean
   module MysqlSettingsAuthPlugin
     MYSQL_NATIVE_PASSWORD = 'mysql_native_password'
     CACHING_SHA2_PASSWORD = 'caching_sha2_password'
-    VALUES = ['mysql_native_password', 'caching_sha2_password'].freeze
+    VALUES = %w[mysql_native_password caching_sha2_password].freeze
     def self.from_value(value)
       value
     end

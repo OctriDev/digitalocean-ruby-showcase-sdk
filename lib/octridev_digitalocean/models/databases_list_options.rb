@@ -92,7 +92,14 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :kafka, :mongodb, :pg, :mysql, :redis, :valkey, :opensearch, :advanced_pg,
+    attr_reader :kafka,
+                :mongodb,
+                :pg,
+                :mysql,
+                :redis,
+                :valkey,
+                :opensearch,
+                :advanced_pg,
                 :advanced_mysql
 
     def initialize(**attributes)
@@ -314,7 +321,7 @@ module OctridevDigitalocean
     SESSION = 'session'
     TRANSACTION = 'transaction'
     STATEMENT = 'statement'
-    VALUES = ['session', 'transaction', 'statement'].freeze
+    VALUES = %w[session transaction statement].freeze
     def self.from_value(value)
       value
     end
@@ -323,7 +330,7 @@ module OctridevDigitalocean
   module PgbouncerAdvancedConfigIgnoreStartupParametersItem
     EXTRA_FLOAT_DIGITS = 'extra_float_digits'
     SEARCH_PATH = 'search_path'
-    VALUES = ['extra_float_digits', 'search_path'].freeze
+    VALUES = %w[extra_float_digits search_path].freeze
     def self.from_value(value)
       value
     end

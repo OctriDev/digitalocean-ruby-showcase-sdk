@@ -60,8 +60,15 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :candidate_model_name, :completed_at, :created_at, :dataset_name, :eval_preset_name,
-                :eval_preset_uuid, :judge_model_name, :star_metric, :started_at
+    attr_reader :candidate_model_name,
+                :completed_at,
+                :created_at,
+                :dataset_name,
+                :eval_preset_name,
+                :eval_preset_uuid,
+                :judge_model_name,
+                :star_metric,
+                :started_at
     # @return [ApiCandidateInferenceConfig] Inference configuration for the
     #   candidate model during evaluation.
     attr_reader :candidate_inference_config
@@ -128,8 +135,7 @@ module OctridevDigitalocean
       total_rows: 'total_rows'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Dataset rows whose candidate model call has completed
@@ -267,12 +273,12 @@ module OctridevDigitalocean
     MODEL_EVALUATION_RUN_SUCCESSFUL = 'MODEL_EVALUATION_RUN_SUCCESSFUL'
     MODEL_EVALUATION_RUN_PARTIALLY_SUCCESSFUL = 'MODEL_EVALUATION_RUN_PARTIALLY_SUCCESSFUL'
     MODEL_EVALUATION_RUN_FAILED = 'MODEL_EVALUATION_RUN_FAILED'
-    VALUES = [
-      'MODEL_EVALUATION_RUN_STATUS_UNSPECIFIED', 'MODEL_EVALUATION_RUN_QUEUED',
-      'MODEL_EVALUATION_RUN_RUNNING_DATASET', 'MODEL_EVALUATION_RUN_EVALUATING_RESULTS',
-      'MODEL_EVALUATION_RUN_CANCELLING', 'MODEL_EVALUATION_RUN_CANCELLED',
-      'MODEL_EVALUATION_RUN_SUCCESSFUL', 'MODEL_EVALUATION_RUN_PARTIALLY_SUCCESSFUL',
-      'MODEL_EVALUATION_RUN_FAILED'
+    VALUES = %w[
+      MODEL_EVALUATION_RUN_STATUS_UNSPECIFIED MODEL_EVALUATION_RUN_QUEUED
+      MODEL_EVALUATION_RUN_RUNNING_DATASET MODEL_EVALUATION_RUN_EVALUATING_RESULTS
+      MODEL_EVALUATION_RUN_CANCELLING MODEL_EVALUATION_RUN_CANCELLED
+      MODEL_EVALUATION_RUN_SUCCESSFUL MODEL_EVALUATION_RUN_PARTIALLY_SUCCESSFUL
+      MODEL_EVALUATION_RUN_FAILED
     ].freeze
     def self.from_value(value)
       value
@@ -365,8 +371,7 @@ module OctridevDigitalocean
       output: 'output'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :input, :output
@@ -413,15 +418,21 @@ module OctridevDigitalocean
       text_output_price_per_million: 'text_output_price_per_million'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :image_cache_read_input_price_per_million, :image_input_price_per_million,
-                :image_output_price_per_million, :input_price_per_million, :output_price_per_million,
-                :price_per_audio, :price_per_megapixel, :price_per_second,
-                :price_per_thousand_characters, :price_per_video,
-                :text_cache_read_input_price_per_million, :text_output_price_per_million
+    attr_reader :image_cache_read_input_price_per_million,
+                :image_input_price_per_million,
+                :image_output_price_per_million,
+                :input_price_per_million,
+                :output_price_per_million,
+                :price_per_audio,
+                :price_per_megapixel,
+                :price_per_second,
+                :price_per_thousand_characters,
+                :price_per_video,
+                :text_cache_read_input_price_per_million,
+                :text_output_price_per_million
     # @return [Float] Per-million cache read rate for standard chat models
     #   (token_type "cache read input"). Multimodal models use
     #   text_cache_read_input_price_per_million /
@@ -599,9 +610,9 @@ module OctridevDigitalocean
     MODEL_PRICING_TIER_EXTENDED_1_M = 'MODEL_PRICING_TIER_EXTENDED_1M'
     MODEL_PRICING_TIER_EXTENDED_272_K = 'MODEL_PRICING_TIER_EXTENDED_272K'
     MODEL_PRICING_TIER_BYOK = 'MODEL_PRICING_TIER_BYOK'
-    VALUES = [
-      'MODEL_PRICING_TIER_UNSPECIFIED', 'MODEL_PRICING_TIER_STANDARD', 'MODEL_PRICING_TIER_FAST_MODE',
-      'MODEL_PRICING_TIER_EXTENDED_1M', 'MODEL_PRICING_TIER_EXTENDED_272K', 'MODEL_PRICING_TIER_BYOK'
+    VALUES = %w[
+      MODEL_PRICING_TIER_UNSPECIFIED MODEL_PRICING_TIER_STANDARD MODEL_PRICING_TIER_FAST_MODE
+      MODEL_PRICING_TIER_EXTENDED_1M MODEL_PRICING_TIER_EXTENDED_272K MODEL_PRICING_TIER_BYOK
     ].freeze
     def self.from_value(value)
       value
@@ -683,8 +694,8 @@ module OctridevDigitalocean
     MODEL_PROVIDER_DIGITALOCEAN = 'MODEL_PROVIDER_DIGITALOCEAN'
     MODEL_PROVIDER_ANTHROPIC = 'MODEL_PROVIDER_ANTHROPIC'
     MODEL_PROVIDER_OPENAI = 'MODEL_PROVIDER_OPENAI'
-    VALUES = [
-      'MODEL_PROVIDER_DIGITALOCEAN', 'MODEL_PROVIDER_ANTHROPIC', 'MODEL_PROVIDER_OPENAI'
+    VALUES = %w[
+      MODEL_PROVIDER_DIGITALOCEAN MODEL_PROVIDER_ANTHROPIC MODEL_PROVIDER_OPENAI
     ].freeze
     def self.from_value(value)
       value

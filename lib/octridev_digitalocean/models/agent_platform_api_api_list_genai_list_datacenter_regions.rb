@@ -7,6 +7,7 @@ module OctridevDigitalocean
   # Region Codes
   class ApiListRegionsOutput
     include ::Enumerable
+
     FIELDS = {
       regions: 'regions'
     }.freeze
@@ -47,6 +48,7 @@ module OctridevDigitalocean
   # Output for listing the Common Scenario & Goal Library.
   class ApiListScenarioLibraryOutput
     include ::Enumerable
+
     FIELDS = {
       available_categories: 'available_categories',
       available_sort_by: 'available_sort_by',
@@ -118,6 +120,7 @@ module OctridevDigitalocean
   # Output for listing scenario sets.
   class ApiListScenarioSetsOutput
     include ::Enumerable
+
     FIELDS = {
       available_sort_by: 'available_sort_by',
       available_sort_directions: 'available_sort_directions',
@@ -198,6 +201,7 @@ module OctridevDigitalocean
   # Output for listing the scenarios in a scenario set.
   class ApiListScenariosOutput
     include ::Enumerable
+
     FIELDS = {
       available_sort_by: 'available_sort_by',
       available_sort_directions: 'available_sort_directions',
@@ -264,6 +268,7 @@ module OctridevDigitalocean
   # Output for listing the episodes within a simulation run.
   class ApiListSimulationEpisodesOutput
     include ::Enumerable
+
     FIELDS = {
       available_sort_by: 'available_sort_by',
       available_sort_directions: 'available_sort_directions',
@@ -344,6 +349,7 @@ module OctridevDigitalocean
   # Output for listing simulation runs.
   class ApiListSimulationRunsOutput
     include ::Enumerable
+
     FIELDS = {
       available_sort_by: 'available_sort_by',
       available_sort_directions: 'available_sort_directions',
@@ -417,6 +423,7 @@ module OctridevDigitalocean
 
   class ApiListWorkspacesOutput
     include ::Enumerable
+
     FIELDS = {
       workspaces: 'workspaces'
     }.freeze

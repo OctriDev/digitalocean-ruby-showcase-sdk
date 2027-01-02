@@ -13,8 +13,7 @@ module OctridevDigitalocean
           timeout: 'timeout'
         }.freeze
         REQUIRED_FIELDS = %i[query].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A PromQL expression to evaluate.
@@ -51,8 +50,7 @@ module OctridevDigitalocean
           timeout: 'timeout'
         }.freeze
         REQUIRED_FIELDS = %i[query start end_ step].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A PromQL expression to evaluate.
@@ -91,8 +89,7 @@ module OctridevDigitalocean
           match: 'match[]'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Optional start timestamp.
@@ -127,8 +124,7 @@ module OctridevDigitalocean
           end_: 'end'
         }.freeze
         REQUIRED_FIELDS = %i[match].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] One or more series selectors.

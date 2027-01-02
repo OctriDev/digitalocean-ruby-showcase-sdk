@@ -26,9 +26,9 @@ module OctridevDigitalocean
       )
         Validation.validate_uuid('microvm_id', microvm_id)
 
-        Validation.if_given(rows) { Validation.validate_range('rows', rows, min: 1, max: 65535) }
+        Validation.if_given(rows) { Validation.validate_range('rows', rows, min: 1, max: 65_535) }
 
-        Validation.if_given(cols) { Validation.validate_range('cols', cols, min: 1, max: 65535) }
+        Validation.if_given(cols) { Validation.validate_range('cols', cols, min: 1, max: 65_535) }
 
         SdkClient.request(
           'GET',

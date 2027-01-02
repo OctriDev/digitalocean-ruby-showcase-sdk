@@ -92,10 +92,10 @@ module OctridevDigitalocean
     INDEX_JOB_STATUS_NO_CHANGES = 'INDEX_JOB_STATUS_NO_CHANGES'
     INDEX_JOB_STATUS_PENDING = 'INDEX_JOB_STATUS_PENDING'
     INDEX_JOB_STATUS_CANCELLED = 'INDEX_JOB_STATUS_CANCELLED'
-    VALUES = [
-      'INDEX_JOB_STATUS_UNKNOWN', 'INDEX_JOB_STATUS_PARTIAL', 'INDEX_JOB_STATUS_IN_PROGRESS',
-      'INDEX_JOB_STATUS_COMPLETED', 'INDEX_JOB_STATUS_FAILED', 'INDEX_JOB_STATUS_NO_CHANGES',
-      'INDEX_JOB_STATUS_PENDING', 'INDEX_JOB_STATUS_CANCELLED'
+    VALUES = %w[
+      INDEX_JOB_STATUS_UNKNOWN INDEX_JOB_STATUS_PARTIAL INDEX_JOB_STATUS_IN_PROGRESS
+      INDEX_JOB_STATUS_COMPLETED INDEX_JOB_STATUS_FAILED INDEX_JOB_STATUS_NO_CHANGES
+      INDEX_JOB_STATUS_PENDING INDEX_JOB_STATUS_CANCELLED
     ].freeze
     def self.from_value(value)
       value
@@ -193,8 +193,7 @@ module OctridevDigitalocean
       p95_latency_ms: 'p95_latency_ms'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Average end-to-end latency across all invocations.
@@ -282,7 +281,11 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :model, :num_input_tokens, :num_output_tokens, :temperature, :time_to_first_token_ns,
+    attr_reader :model,
+                :num_input_tokens,
+                :num_output_tokens,
+                :temperature,
+                :time_to_first_token_ns,
                 :total_tokens
     # @return [ApiSpanCommon] Common optional fields shared by all span types
     attr_reader :common
@@ -317,8 +320,7 @@ module OctridevDigitalocean
       server_url: 'server_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Optional list of allowed tool names to expose from
@@ -359,8 +361,7 @@ module OctridevDigitalocean
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The current page
@@ -405,12 +406,16 @@ module OctridevDigitalocean
       skipped_count: 'skipped_count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :cons_at_k_percent, :description, :fail_percent, :metric_name, :metric_uuid,
-                :pass_at_k_percent, :pass_percent
+    attr_reader :cons_at_k_percent,
+                :description,
+                :fail_percent,
+                :metric_name,
+                :metric_uuid,
+                :pass_at_k_percent,
+                :pass_percent
     # @return [Float] Row-level (not attempt-level) aggregation across epochs for
     #   this metric, mirroring EpochResultSummary but scoped to one metric. Only set
     #   when the run's epochs > 1; pass_percent/pass_count/etc. above stay
@@ -457,8 +462,7 @@ module OctridevDigitalocean
       previous: 'previous'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] First page
@@ -535,10 +539,10 @@ module OctridevDigitalocean
     PRESET_SAVE_SECTION_JUDGE = 'PRESET_SAVE_SECTION_JUDGE'
     PRESET_SAVE_SECTION_DATASET = 'PRESET_SAVE_SECTION_DATASET'
     PRESET_SAVE_SECTION_SYSTEM_PROMPT = 'PRESET_SAVE_SECTION_SYSTEM_PROMPT'
-    VALUES = [
-      'PRESET_SAVE_SECTION_UNSPECIFIED', 'PRESET_SAVE_SECTION_CANDIDATE',
-      'PRESET_SAVE_SECTION_METRICS', 'PRESET_SAVE_SECTION_JUDGE', 'PRESET_SAVE_SECTION_DATASET',
-      'PRESET_SAVE_SECTION_SYSTEM_PROMPT'
+    VALUES = %w[
+      PRESET_SAVE_SECTION_UNSPECIFIED PRESET_SAVE_SECTION_CANDIDATE
+      PRESET_SAVE_SECTION_METRICS PRESET_SAVE_SECTION_JUDGE PRESET_SAVE_SECTION_DATASET
+      PRESET_SAVE_SECTION_SYSTEM_PROMPT
     ].freeze
     def self.from_value(value)
       value
@@ -552,8 +556,7 @@ module OctridevDigitalocean
       file_size: 'file_size'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Local filename
@@ -586,8 +589,7 @@ module OctridevDigitalocean
       model: 'model'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether reranking is enabled for retrieval
@@ -657,9 +659,9 @@ module OctridevDigitalocean
     RETRIEVAL_METHOD_STEP_BACK = 'RETRIEVAL_METHOD_STEP_BACK'
     RETRIEVAL_METHOD_SUB_QUERIES = 'RETRIEVAL_METHOD_SUB_QUERIES'
     RETRIEVAL_METHOD_NONE = 'RETRIEVAL_METHOD_NONE'
-    VALUES = [
-      'RETRIEVAL_METHOD_UNKNOWN', 'RETRIEVAL_METHOD_REWRITE', 'RETRIEVAL_METHOD_STEP_BACK',
-      'RETRIEVAL_METHOD_SUB_QUERIES', 'RETRIEVAL_METHOD_NONE'
+    VALUES = %w[
+      RETRIEVAL_METHOD_UNKNOWN RETRIEVAL_METHOD_REWRITE RETRIEVAL_METHOD_STEP_BACK
+      RETRIEVAL_METHOD_SUB_QUERIES RETRIEVAL_METHOD_NONE
     ].freeze
     def self.from_value(value)
       value

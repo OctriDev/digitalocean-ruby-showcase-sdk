@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllRepositoriesV2
     include ::Enumerable
+
     FIELDS = {
       repositories: 'repositories',
       links: 'links',
@@ -52,14 +53,14 @@ module OctridevDigitalocean
 
   class ApiError
     include Forbidden
+
     FIELDS = {
       id: 'id',
       message: 'message',
       request_id: 'request_id'
     }.freeze
     REQUIRED_FIELDS = %i[id message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A short identifier corresponding to the HTTP status code
@@ -98,8 +99,7 @@ module OctridevDigitalocean
       prev: 'prev'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI of the first page of the results.
@@ -132,8 +132,7 @@ module OctridevDigitalocean
       ephemeral1h_input_tokens: 'ephemeral_1h_input_tokens'
     }.freeze
     REQUIRED_FIELDS = %i[ephemeral5m_input_tokens ephemeral1h_input_tokens].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of prompt tokens written to 5m cache.
@@ -219,8 +218,7 @@ module OctridevDigitalocean
       unit: 'unit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The amount of space allocated to the disk.
@@ -290,7 +288,7 @@ module OctridevDigitalocean
     LOCAL = 'local'
     BOOT = 'boot'
     SCRATCH = 'scratch'
-    VALUES = ['local', 'boot', 'scratch'].freeze
+    VALUES = %w[local boot scratch].freeze
     def self.from_value(value)
       value
     end
@@ -324,8 +322,7 @@ module OctridevDigitalocean
       auth: 'auth'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A base64 encoded string containing credentials for the
@@ -417,6 +414,7 @@ module OctridevDigitalocean
   module ExistingTagsArray
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
@@ -427,8 +425,7 @@ module OctridevDigitalocean
       next_: 'next'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI of the last page of the results.
@@ -461,8 +458,7 @@ module OctridevDigitalocean
       parameters: 'parameters'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to be called. Must be a-z, A-Z,
@@ -499,8 +495,7 @@ module OctridevDigitalocean
       unit: 'unit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The amount of VRAM allocated to the GPU.
@@ -577,8 +572,7 @@ module OctridevDigitalocean
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] A unique number used to identify and reference a specific
@@ -679,7 +673,7 @@ module OctridevDigitalocean
   module NfsAction2ResourceType
     SHARE = 'SHARE'
     SNAPSHOT = 'SNAPSHOT'
-    VALUES = ['SHARE', 'SNAPSHOT'].freeze
+    VALUES = %w[SHARE SNAPSHOT].freeze
     def self.from_value(value)
       value
     end

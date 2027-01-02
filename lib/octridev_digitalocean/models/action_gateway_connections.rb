@@ -9,7 +9,7 @@ module OctridevDigitalocean
     PROVIDER = 'provider'
     USER_ID = 'user_id'
     STATUS = 'status'
-    VALUES = ['created_at', 'provider', 'user_id', 'status'].freeze
+    VALUES = %w[created_at provider user_id status].freeze
     def self.from_value(value)
       value
     end
@@ -18,7 +18,7 @@ module OctridevDigitalocean
   module ConnectionsListSortDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -28,7 +28,7 @@ module OctridevDigitalocean
     PENDING = 'pending'
     ACTIVE = 'active'
     EXPIRED = 'expired'
-    VALUES = ['pending', 'active', 'expired'].freeze
+    VALUES = %w[pending active expired].freeze
     def self.from_value(value)
       value
     end

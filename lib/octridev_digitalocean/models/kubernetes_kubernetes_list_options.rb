@@ -10,8 +10,7 @@ module OctridevDigitalocean
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A DigitalOcean region where Kubernetes is available.
@@ -44,8 +43,7 @@ module OctridevDigitalocean
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A Droplet size available for use in a Kubernetes node pool.
@@ -79,8 +77,7 @@ module OctridevDigitalocean
       supported_features: 'supported_features'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The slug identifier for an available version of Kubernetes

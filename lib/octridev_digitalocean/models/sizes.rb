@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllSizes
     include ::Enumerable
+
     FIELDS = {
       sizes: 'sizes',
       links: 'links',

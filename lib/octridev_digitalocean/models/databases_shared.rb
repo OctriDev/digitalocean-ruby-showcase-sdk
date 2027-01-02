@@ -7,6 +7,7 @@ module OctridevDigitalocean
   class PostgresAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       autovacuum_freeze_max_age: 'autovacuum_freeze_max_age',
       autovacuum_max_workers: 'autovacuum_max_workers',
@@ -332,7 +333,7 @@ module OctridevDigitalocean
   module PostgresAdvancedConfigDefaultToastCompression
     LZ4 = 'lz4'
     PGLZ = 'pglz'
-    VALUES = ['lz4', 'pglz'].freeze
+    VALUES = %w[lz4 pglz].freeze
     def self.from_value(value)
       value
     end
@@ -342,7 +343,7 @@ module OctridevDigitalocean
     TERSE = 'TERSE'
     DEFAULT = 'DEFAULT'
     VERBOSE = 'VERBOSE'
-    VALUES = ['TERSE', 'DEFAULT', 'VERBOSE'].freeze
+    VALUES = %w[TERSE DEFAULT VERBOSE].freeze
     def self.from_value(value)
       value
     end
@@ -365,7 +366,7 @@ module OctridevDigitalocean
     ALL = 'all'
     TOP = 'top'
     NONE = 'none'
-    VALUES = ['all', 'top', 'none'].freeze
+    VALUES = %w[all top none].freeze
     def self.from_value(value)
       value
     end
@@ -380,7 +381,7 @@ module OctridevDigitalocean
     MISC = 'misc'
     MISC_SET = 'misc_set'
     ALL = 'all'
-    VALUES = ['read', 'write', 'function', 'role', 'ddl', 'misc', 'misc_set', 'all'].freeze
+    VALUES = %w[read write function role ddl misc misc_set all].freeze
     def self.from_value(value)
       value
     end
@@ -389,7 +390,7 @@ module OctridevDigitalocean
   module PostgresAdvancedConfigSynchronousReplication
     OFF = 'off'
     QUORUM = 'quorum'
-    VALUES = ['off', 'quorum'].freeze
+    VALUES = %w[off quorum].freeze
     def self.from_value(value)
       value
     end
@@ -398,7 +399,7 @@ module OctridevDigitalocean
   module PostgresAdvancedConfigTrackCommitTimestamp
     OFF = 'off'
     ON = 'on'
-    VALUES = ['off', 'on'].freeze
+    VALUES = %w[off on].freeze
     def self.from_value(value)
       value
     end
@@ -408,7 +409,7 @@ module OctridevDigitalocean
     ALL = 'all'
     PL = 'pl'
     NONE = 'none'
-    VALUES = ['all', 'pl', 'none'].freeze
+    VALUES = %w[all pl none].freeze
     def self.from_value(value)
       value
     end
@@ -417,7 +418,7 @@ module OctridevDigitalocean
   module PostgresAdvancedConfigTrackIoTiming
     OFF = 'off'
     ON = 'on'
-    VALUES = ['off', 'on'].freeze
+    VALUES = %w[off on].freeze
     def self.from_value(value)
       value
     end
@@ -426,6 +427,7 @@ module OctridevDigitalocean
   class RedisAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       redis_maxmemory_policy: 'redis_maxmemory_policy',
       redis_pubsub_client_output_buffer_limit: 'redis_pubsub_client_output_buffer_limit',
@@ -526,7 +528,7 @@ module OctridevDigitalocean
   module RedisAdvancedConfigRedisAclChannelsDefault
     ALLCHANNELS = 'allchannels'
     RESETCHANNELS = 'resetchannels'
-    VALUES = ['allchannels', 'resetchannels'].freeze
+    VALUES = %w[allchannels resetchannels].freeze
     def self.from_value(value)
       value
     end
@@ -539,8 +541,8 @@ module OctridevDigitalocean
     VOLATILE_LRU = 'volatile-lru'
     VOLATILE_RANDOM = 'volatile-random'
     VOLATILE_TTL = 'volatile-ttl'
-    VALUES = [
-      'noeviction', 'allkeys-lru', 'allkeys-random', 'volatile-lru', 'volatile-random', 'volatile-ttl'
+    VALUES = %w[
+      noeviction allkeys-lru allkeys-random volatile-lru volatile-random volatile-ttl
     ].freeze
     def self.from_value(value)
       value
@@ -550,7 +552,7 @@ module OctridevDigitalocean
   module RedisAdvancedConfigRedisPersistence
     OFF = 'off'
     RDB = 'rdb'
-    VALUES = ['off', 'rdb'].freeze
+    VALUES = %w[off rdb].freeze
     def self.from_value(value)
       value
     end
@@ -558,6 +560,7 @@ module OctridevDigitalocean
 
   class RsyslogLogsink
     include LogsinkUpdateConfig
+
     FIELDS = {
       server: 'server',
       port: 'port',
@@ -629,7 +632,7 @@ module OctridevDigitalocean
     RFC5424 = 'rfc5424'
     RFC3164 = 'rfc3164'
     CUSTOM = 'custom'
-    VALUES = ['rfc5424', 'rfc3164', 'custom'].freeze
+    VALUES = %w[rfc5424 rfc3164 custom].freeze
     def self.from_value(value)
       value
     end
@@ -644,8 +647,7 @@ module OctridevDigitalocean
       password: 'password'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The FQDN pointing to the database cluster's current primary

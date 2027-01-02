@@ -54,8 +54,7 @@ module OctridevDigitalocean
       stored_object_key: 'stored_object_key'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The original file name

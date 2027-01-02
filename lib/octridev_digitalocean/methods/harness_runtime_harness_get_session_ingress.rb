@@ -106,9 +106,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :templates) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -131,10 +133,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :templates) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << HarnessListTemplatesPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -359,9 +363,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :builds) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -386,10 +392,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :builds) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << HarnessListTemplateBuildsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -511,9 +519,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :triggers) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -540,10 +550,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :triggers) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << HarnessListTriggersPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end

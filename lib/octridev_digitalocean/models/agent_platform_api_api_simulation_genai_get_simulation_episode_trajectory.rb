@@ -114,8 +114,7 @@ module OctridevDigitalocean
       output: 'output'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :input, :output
@@ -144,10 +143,10 @@ module OctridevDigitalocean
     SIMULATION_TRAJECTORY_STATUS_COMPLETED = 'SIMULATION_TRAJECTORY_STATUS_COMPLETED'
     SIMULATION_TRAJECTORY_STATUS_FAILED = 'SIMULATION_TRAJECTORY_STATUS_FAILED'
     SIMULATION_TRAJECTORY_STATUS_CANCELLED = 'SIMULATION_TRAJECTORY_STATUS_CANCELLED'
-    VALUES = [
-      'SIMULATION_TRAJECTORY_STATUS_UNSPECIFIED', 'SIMULATION_TRAJECTORY_STATUS_RUNNING',
-      'SIMULATION_TRAJECTORY_STATUS_COMPLETED', 'SIMULATION_TRAJECTORY_STATUS_FAILED',
-      'SIMULATION_TRAJECTORY_STATUS_CANCELLED'
+    VALUES = %w[
+      SIMULATION_TRAJECTORY_STATUS_UNSPECIFIED SIMULATION_TRAJECTORY_STATUS_RUNNING
+      SIMULATION_TRAJECTORY_STATUS_COMPLETED SIMULATION_TRAJECTORY_STATUS_FAILED
+      SIMULATION_TRAJECTORY_STATUS_CANCELLED
     ].freeze
     def self.from_value(value)
       value
@@ -165,8 +164,7 @@ module OctridevDigitalocean
       tool_call_id: 'tool_call_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :description, :input_parameters, :name, :ok, :output, :tool_call_id

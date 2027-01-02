@@ -56,8 +56,7 @@ module OctridevDigitalocean
       tags: 'tags'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Required. Human-readable name for the database.
@@ -133,8 +132,7 @@ module OctridevDigitalocean
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The backup ID being restored.
@@ -169,8 +167,7 @@ module OctridevDigitalocean
       user_id: 'user_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] API token for that user.
@@ -233,6 +230,7 @@ module OctridevDigitalocean
 
   class VectordbListBackupsResponse
     include ::Enumerable
+
     FIELDS = {
       backups: 'backups'
     }.freeze
@@ -272,6 +270,7 @@ module OctridevDigitalocean
 
   class VectordbListVectorDBsResponse
     include ::Enumerable
+
     FIELDS = {
       total: 'total',
       vector_dbs: 'vector_dbs'
@@ -315,8 +314,7 @@ module OctridevDigitalocean
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Required. ID of the vector database to resize.
@@ -382,8 +380,7 @@ module OctridevDigitalocean
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Required. ID of the backup to restore from.
@@ -415,8 +412,7 @@ module OctridevDigitalocean
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The backup ID being restored.
@@ -522,8 +518,7 @@ module OctridevDigitalocean
       tags: 'tags'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Required. ID of the vector database to update tags for.

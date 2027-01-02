@@ -40,6 +40,7 @@ module OctridevDigitalocean
     def self.from_hash(hash)
       return hash if hash.is_a?(::Integer)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'SnapshotsGetSnapshotId',
         'variant',
@@ -51,7 +52,7 @@ module OctridevDigitalocean
   module SnapshotsListResourceType
     DROPLET = 'droplet'
     VOLUME = 'volume'
-    VALUES = ['droplet', 'volume'].freeze
+    VALUES = %w[droplet volume].freeze
     def self.from_value(value)
       value
     end
@@ -59,6 +60,7 @@ module OctridevDigitalocean
 
   class SnapshotsResponse
     include ::Enumerable
+
     FIELDS = {
       snapshots: 'snapshots',
       links: 'links',

@@ -198,7 +198,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseAlgorithm
     ROUND_ROBIN = 'round_robin'
     LEAST_CONNECTIONS = 'least_connections'
-    VALUES = ['round_robin', 'least_connections'].freeze
+    VALUES = %w[round_robin least_connections].freeze
     def self.from_value(value)
       value
     end
@@ -207,7 +207,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseNetwork
     EXTERNAL = 'EXTERNAL'
     INTERNAL = 'INTERNAL'
-    VALUES = ['EXTERNAL', 'INTERNAL'].freeze
+    VALUES = %w[EXTERNAL INTERNAL].freeze
     def self.from_value(value)
       value
     end
@@ -216,7 +216,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseNetworkStack
     IPV4 = 'IPV4'
     DUALSTACK = 'DUALSTACK'
-    VALUES = ['IPV4', 'DUALSTACK'].freeze
+    VALUES = %w[IPV4 DUALSTACK].freeze
     def self.from_value(value)
       value
     end
@@ -226,7 +226,7 @@ module OctridevDigitalocean
     LB_SMALL = 'lb-small'
     LB_MEDIUM = 'lb-medium'
     LB_LARGE = 'lb-large'
-    VALUES = ['lb-small', 'lb-medium', 'lb-large'].freeze
+    VALUES = %w[lb-small lb-medium lb-large].freeze
     def self.from_value(value)
       value
     end
@@ -236,7 +236,7 @@ module OctridevDigitalocean
     NEW = 'new'
     ACTIVE = 'active'
     ERRORED = 'errored'
-    VALUES = ['new', 'active', 'errored'].freeze
+    VALUES = %w[new active errored].freeze
     def self.from_value(value)
       value
     end
@@ -245,7 +245,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseTlsCipherPolicy
     DEFAULT = 'DEFAULT'
     STRONG = 'STRONG'
-    VALUES = ['DEFAULT', 'STRONG'].freeze
+    VALUES = %w[DEFAULT STRONG].freeze
     def self.from_value(value)
       value
     end
@@ -255,7 +255,7 @@ module OctridevDigitalocean
     REGIONAL = 'REGIONAL'
     REGIONAL_NETWORK = 'REGIONAL_NETWORK'
     GLOBAL = 'GLOBAL'
-    VALUES = ['REGIONAL', 'REGIONAL_NETWORK', 'GLOBAL'].freeze
+    VALUES = %w[REGIONAL REGIONAL_NETWORK GLOBAL].freeze
     def self.from_value(value)
       value
     end
@@ -435,7 +435,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseRequestAlgorithm
     ROUND_ROBIN = 'round_robin'
     LEAST_CONNECTIONS = 'least_connections'
-    VALUES = ['round_robin', 'least_connections'].freeze
+    VALUES = %w[round_robin least_connections].freeze
     def self.from_value(value)
       value
     end
@@ -444,7 +444,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseRequestNetwork
     EXTERNAL = 'EXTERNAL'
     INTERNAL = 'INTERNAL'
-    VALUES = ['EXTERNAL', 'INTERNAL'].freeze
+    VALUES = %w[EXTERNAL INTERNAL].freeze
     def self.from_value(value)
       value
     end
@@ -453,7 +453,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseRequestNetworkStack
     IPV4 = 'IPV4'
     DUALSTACK = 'DUALSTACK'
-    VALUES = ['IPV4', 'DUALSTACK'].freeze
+    VALUES = %w[IPV4 DUALSTACK].freeze
     def self.from_value(value)
       value
     end
@@ -463,7 +463,7 @@ module OctridevDigitalocean
     LB_SMALL = 'lb-small'
     LB_MEDIUM = 'lb-medium'
     LB_LARGE = 'lb-large'
-    VALUES = ['lb-small', 'lb-medium', 'lb-large'].freeze
+    VALUES = %w[lb-small lb-medium lb-large].freeze
     def self.from_value(value)
       value
     end
@@ -472,7 +472,7 @@ module OctridevDigitalocean
   module LoadBalancerBaseRequestTlsCipherPolicy
     DEFAULT = 'DEFAULT'
     STRONG = 'STRONG'
-    VALUES = ['DEFAULT', 'STRONG'].freeze
+    VALUES = %w[DEFAULT STRONG].freeze
     def self.from_value(value)
       value
     end
@@ -482,7 +482,7 @@ module OctridevDigitalocean
     REGIONAL = 'REGIONAL'
     REGIONAL_NETWORK = 'REGIONAL_NETWORK'
     GLOBAL = 'GLOBAL'
-    VALUES = ['REGIONAL', 'REGIONAL_NETWORK', 'GLOBAL'].freeze
+    VALUES = %w[REGIONAL REGIONAL_NETWORK GLOBAL].freeze
     def self.from_value(value)
       value
     end

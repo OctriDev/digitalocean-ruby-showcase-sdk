@@ -10,8 +10,7 @@ module OctridevDigitalocean
       arguments: 'arguments'
     }.freeze
     REQUIRED_FIELDS = %i[name arguments].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to call.
@@ -304,7 +303,7 @@ module OctridevDigitalocean
     LENGTH = 'length'
     TOOL_CALLS = 'tool_calls'
     CONTENT_FILTER = 'content_filter'
-    VALUES = ['stop', 'length', 'tool_calls', 'content_filter'].freeze
+    VALUES = %w[stop length tool_calls content_filter].freeze
     def self.from_value(value)
       value
     end
@@ -328,8 +327,7 @@ module OctridevDigitalocean
       instructions: 'instructions'
     }.freeze
     REQUIRED_FIELDS = %i[model input].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text-to-speech model to use.
@@ -373,8 +371,7 @@ module OctridevDigitalocean
       fps: 'fps'
     }.freeze
     REQUIRED_FIELDS = %i[model prompt].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The video generation model to use.

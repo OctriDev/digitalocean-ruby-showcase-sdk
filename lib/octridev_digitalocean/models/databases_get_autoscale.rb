@@ -81,13 +81,13 @@ module OctridevDigitalocean
   # clusters**.
   class DatadogLogsink
     include LogsinkUpdateConfig
+
     FIELDS = {
       site: 'site',
       datadog_api_key: 'datadog_api_key'
     }.freeze
     REQUIRED_FIELDS = %i[site datadog_api_key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Datadog connection URL
@@ -115,6 +115,7 @@ module OctridevDigitalocean
 
   class ElasticsearchLogsink
     include LogsinkUpdateConfig
+
     FIELDS = {
       url: 'url',
       index_prefix: 'index_prefix',
@@ -123,8 +124,7 @@ module OctridevDigitalocean
       ca: 'ca'
     }.freeze
     REQUIRED_FIELDS = %i[url index_prefix].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Elasticsearch connection URL
@@ -158,6 +158,7 @@ module OctridevDigitalocean
 
   class Logsinks
     include ::Enumerable
+
     FIELDS = {
       sinks: 'sinks'
     }.freeze
@@ -197,6 +198,7 @@ module OctridevDigitalocean
   class MongoAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       default_read_concern: 'default_read_concern',
       default_write_concern: 'default_write_concern',
@@ -265,7 +267,7 @@ module OctridevDigitalocean
     LOCAL = 'local'
     AVAILABLE = 'available'
     MAJORITY = 'majority'
-    VALUES = ['local', 'available', 'majority'].freeze
+    VALUES = %w[local available majority].freeze
     def self.from_value(value)
       value
     end
@@ -316,7 +318,7 @@ module OctridevDigitalocean
     CANCELED = 'canceled'
     ERROR = 'error'
     DONE = 'done'
-    VALUES = ['running', 'syncing', 'canceled', 'error', 'done'].freeze
+    VALUES = %w[running syncing canceled error done].freeze
     def self.from_value(value)
       value
     end

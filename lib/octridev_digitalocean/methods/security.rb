@@ -11,8 +11,7 @@ module OctridevDigitalocean
           resource: 'resource'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The URN of a resource to exclude from future scans.
@@ -41,8 +40,7 @@ module OctridevDigitalocean
           tier_coverage: 'tier_coverage'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] Scan coverage for each available plan tier.
@@ -72,8 +70,7 @@ module OctridevDigitalocean
           resources: 'resources'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The rule UUID to suppress for the listed resources.
@@ -158,6 +155,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :scans) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -181,10 +179,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :scans) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << SecurityListScansPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -420,6 +420,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :affected_resources) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -447,10 +448,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :affected_resources) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << SecurityListScanFindingAffectedResourcesPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

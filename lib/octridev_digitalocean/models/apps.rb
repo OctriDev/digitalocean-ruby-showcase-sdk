@@ -72,7 +72,7 @@ module OctridevDigitalocean
     UNSPECIFIED = 'UNSPECIFIED'
     SHARED = 'SHARED'
     DEDICATED = 'DEDICATED'
-    VALUES = ['UNSPECIFIED', 'SHARED', 'DEDICATED'].freeze
+    VALUES = %w[UNSPECIFIED SHARED DEDICATED].freeze
     def self.from_value(value)
       value
     end

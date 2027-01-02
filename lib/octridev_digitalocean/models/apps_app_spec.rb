@@ -145,7 +145,7 @@ module OctridevDigitalocean
     BLR = 'blr'
     SGP = 'sgp'
     SYD = 'syd'
-    VALUES = ['atl', 'nyc', 'sfo', 'tor', 'ams', 'fra', 'lon', 'blr', 'sgp', 'syd'].freeze
+    VALUES = %w[atl nyc sfo tor ams fra lon blr sgp syd].freeze
     def self.from_value(value)
       value
     end
@@ -287,7 +287,7 @@ module OctridevDigitalocean
     BLR = 'blr'
     SGP = 'sgp'
     SYD = 'syd'
-    VALUES = ['atl', 'nyc', 'sfo', 'tor', 'ams', 'fra', 'lon', 'blr', 'sgp', 'syd'].freeze
+    VALUES = %w[atl nyc sfo tor ams fra lon blr sgp syd].freeze
     def self.from_value(value)
       value
     end

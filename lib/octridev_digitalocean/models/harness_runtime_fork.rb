@@ -10,8 +10,7 @@ module OctridevDigitalocean
       count: 'count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Checkpoint to fork from; must be READY. Omitted/empty means

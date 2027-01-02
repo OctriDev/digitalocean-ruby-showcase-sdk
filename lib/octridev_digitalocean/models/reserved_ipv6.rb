@@ -54,8 +54,7 @@ module OctridevDigitalocean
       region_slug: 'region_slug'
     }.freeze
     REQUIRED_FIELDS = %i[region_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The slug identifier for the region the reserved IPv6 will
@@ -152,13 +151,11 @@ module OctridevDigitalocean
 
   module ReservedIpv6Droplet
     def self.from_hash(hash)
-      begin
-        return Droplet.from_hash(hash)
-      rescue ::StandardError
-        return hash if hash.is_a?(::Hash)
+      Droplet.from_hash(hash)
+    rescue ::StandardError
+      return hash if hash.is_a?(::Hash)
 
-        raise
-      end
+      raise
     end
   end
 
@@ -241,18 +238,17 @@ module OctridevDigitalocean
 
   module ReservedIpv6ListReservedIpv6sItemDroplet
     def self.from_hash(hash)
-      begin
-        return Droplet.from_hash(hash)
-      rescue ::StandardError
-        return hash if hash.is_a?(::Hash)
+      Droplet.from_hash(hash)
+    rescue ::StandardError
+      return hash if hash.is_a?(::Hash)
 
-        raise
-      end
+      raise
     end
   end
 
   class ReservedIPv6ListResponse
     include ::Enumerable
+
     FIELDS = {
       reserved_ipv6s: 'reserved_ipv6s',
       links: 'links',

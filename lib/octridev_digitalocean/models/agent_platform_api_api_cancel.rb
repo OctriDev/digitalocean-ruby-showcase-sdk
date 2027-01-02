@@ -10,8 +10,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A unique identifier for an indexing job.
@@ -74,8 +73,7 @@ module OctridevDigitalocean
       eval_run_uuid: 'eval_run_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] UUID of the model evaluation run to cancel. Returned by
@@ -142,8 +140,7 @@ module OctridevDigitalocean
       run_uuid: 'run_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] UUID of the run to cancel.

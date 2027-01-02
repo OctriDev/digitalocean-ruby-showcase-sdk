@@ -97,7 +97,7 @@ module OctridevDigitalocean
   module AddonsAppMetadataType
     STRING = 'string'
     BOOLEAN = 'boolean'
-    VALUES = ['string', 'boolean'].freeze
+    VALUES = %w[string boolean].freeze
     def self.from_value(value)
       value
     end
@@ -143,8 +143,7 @@ module OctridevDigitalocean
       price_per_unit: 'price_per_unit'
     }.freeze
     REQUIRED_FIELDS = %i[id low_volume max_volume price_per_unit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Unique identifier for the addon.
@@ -287,7 +286,7 @@ module OctridevDigitalocean
     STRING = 'string'
     BOOLEAN = 'boolean'
     ALLOWANCE = 'allowance'
-    VALUES = ['unknown', 'string', 'boolean', 'allowance'].freeze
+    VALUES = %w[unknown string boolean allowance].freeze
     def self.from_value(value)
       value
     end
@@ -300,7 +299,7 @@ module OctridevDigitalocean
     COUNT = 'count'
     BYTE = 'byte'
     BYTE_SECOND = 'byte_second'
-    VALUES = ['unit_unknown', 'GB', 'GIB', 'count', 'byte', 'byte_second'].freeze
+    VALUES = %w[unit_unknown GB GIB count byte byte_second].freeze
     def self.from_value(value)
       value
     end
@@ -340,6 +339,7 @@ module OctridevDigitalocean
 
   class AddonsGetApp
     include ::Enumerable
+
     FIELDS = {
       apps: 'apps'
     }.freeze
@@ -378,6 +378,7 @@ module OctridevDigitalocean
 
   class AddonsGetAppMetadata
     include ::Enumerable
+
     FIELDS = {
       metadata: 'metadata'
     }.freeze
@@ -416,6 +417,7 @@ module OctridevDigitalocean
 
   class AddonsList
     include ::Enumerable
+
     FIELDS = {
       resources: 'resources'
     }.freeze
@@ -546,7 +548,7 @@ module OctridevDigitalocean
     APPROVED = 'approved'
     SUSPENDED = 'suspended'
     ARCHIVED = 'archived'
-    VALUES = ['unknown', 'draft', 'in_review', 'approved', 'suspended', 'archived'].freeze
+    VALUES = %w[unknown draft in_review approved suspended archived].freeze
     def self.from_value(value)
       value
     end
@@ -634,9 +636,9 @@ module OctridevDigitalocean
     PROVISIONING_FAILED = 'provisioning-failed'
     DEPROVISIONING_FAILED = 'deprovisioning-failed'
     SUSPENDED = 'suspended'
-    VALUES = [
-      'pending', 'provisioning', 'provisioned', 'deprovisioning', 'deprovisioned',
-      'provisioning-failed', 'deprovisioning-failed', 'suspended'
+    VALUES = %w[
+      pending provisioning provisioned deprovisioning deprovisioned
+      provisioning-failed deprovisioning-failed suspended
     ].freeze
     def self.from_value(value)
       value
@@ -649,8 +651,7 @@ module OctridevDigitalocean
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[name value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the metadata item to be set.

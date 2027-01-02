@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllRegistriesInfo
     include ::Enumerable
+
     FIELDS = {
       registries: 'registries'
     }.freeze
@@ -147,7 +148,7 @@ module OctridevDigitalocean
     FRA1 = 'fra1'
     BLR1 = 'blr1'
     SYD1 = 'syd1'
-    VALUES = ['nyc3', 'sfo3', 'sfo2', 'ams3', 'sgp1', 'fra1', 'blr1', 'syd1'].freeze
+    VALUES = %w[nyc3 sfo3 sfo2 ams3 sgp1 fra1 blr1 syd1].freeze
     def self.from_value(value)
       value
     end
@@ -157,7 +158,7 @@ module OctridevDigitalocean
     STARTER = 'starter'
     BASIC = 'basic'
     PROFESSIONAL = 'professional'
-    VALUES = ['starter', 'basic', 'professional'].freeze
+    VALUES = %w[starter basic professional].freeze
     def self.from_value(value)
       value
     end

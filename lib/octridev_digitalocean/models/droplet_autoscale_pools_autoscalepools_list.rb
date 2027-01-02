@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllAutoscalePools
     include ::Enumerable
+
     FIELDS = {
       autoscale_pools: 'autoscale_pools',
       links: 'links',
@@ -52,6 +53,7 @@ module OctridevDigitalocean
 
   class AllMembers
     include ::Enumerable
+
     FIELDS = {
       droplets: 'droplets',
       links: 'links',
@@ -172,7 +174,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     DELETING = 'deleting'
     ERROR = 'error'
-    VALUES = ['active', 'deleting', 'error'].freeze
+    VALUES = %w[active deleting error].freeze
     def self.from_value(value)
       value
     end
@@ -367,9 +369,9 @@ module OctridevDigitalocean
     TOR1 = 'tor1'
     BLR1 = 'blr1'
     SYD1 = 'syd1'
-    VALUES = [
-      'nyc1', 'nyc2', 'nyc3', 'ams2', 'ams3', 'sfo1', 'sfo2', 'sfo3', 'sgp1', 'lon1', 'fra1', 'tor1',
-      'blr1', 'syd1'
+    VALUES = %w[
+      nyc1 nyc2 nyc3 ams2 ams3 sfo1 sfo2 sfo3 sgp1 lon1 fra1 tor1
+      blr1 syd1
     ].freeze
     def self.from_value(value)
       value
@@ -379,6 +381,7 @@ module OctridevDigitalocean
   class AutoscalePoolDynamicConfig
     include AutoscalePoolConfig
     include AutoscalePoolCreateConfig
+
     FIELDS = {
       min_instances: 'min_instances',
       max_instances: 'max_instances',
@@ -387,8 +390,7 @@ module OctridevDigitalocean
       cooldown_minutes: 'cooldown_minutes'
     }.freeze
     REQUIRED_FIELDS = %i[min_instances max_instances].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The minimum number of Droplets in an autoscale pool.
@@ -424,12 +426,12 @@ module OctridevDigitalocean
   class AutoscalePoolStaticConfig
     include AutoscalePoolConfig
     include AutoscalePoolCreateConfig
+
     FIELDS = {
       target_number_instances: 'target_number_instances'
     }.freeze
     REQUIRED_FIELDS = %i[target_number_instances].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Fixed number of instances in an autoscale pool.
@@ -459,8 +461,7 @@ module OctridevDigitalocean
       cpu: 'cpu'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The average memory utilization of the autoscale pool.
@@ -584,7 +585,7 @@ module OctridevDigitalocean
     CONFIGURATION_CHANGE = 'CONFIGURATION_CHANGE'
     SCALE_UP = 'SCALE_UP'
     SCALE_DOWN = 'SCALE_DOWN'
-    VALUES = ['CONFIGURATION_CHANGE', 'SCALE_UP', 'SCALE_DOWN'].freeze
+    VALUES = %w[CONFIGURATION_CHANGE SCALE_UP SCALE_DOWN].freeze
     def self.from_value(value)
       value
     end
@@ -594,7 +595,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in_progress'
     SUCCESS = 'success'
     ERROR = 'error'
-    VALUES = ['in_progress', 'success', 'error'].freeze
+    VALUES = %w[in_progress success error].freeze
     def self.from_value(value)
       value
     end
@@ -602,6 +603,7 @@ module OctridevDigitalocean
 
   class HistoryEvents
     include ::Enumerable
+
     FIELDS = {
       history: 'history',
       links: 'links',

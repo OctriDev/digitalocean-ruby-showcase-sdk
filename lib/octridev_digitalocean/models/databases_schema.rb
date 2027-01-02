@@ -14,8 +14,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] This is provided as a convenience and should be able to be

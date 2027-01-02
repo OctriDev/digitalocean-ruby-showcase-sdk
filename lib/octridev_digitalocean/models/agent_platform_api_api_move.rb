@@ -11,8 +11,7 @@ module OctridevDigitalocean
       workspace_uuid: 'workspace_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Agent uuids

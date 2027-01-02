@@ -140,7 +140,7 @@ module OctridevDigitalocean
     PROVISIONING = 'PROVISIONING'
     ACTIVE = 'ACTIVE'
     DELETING = 'DELETING'
-    VALUES = ['PROVISIONING', 'ACTIVE', 'DELETING'].freeze
+    VALUES = %w[PROVISIONING ACTIVE DELETING].freeze
     def self.from_value(value)
       value
     end
@@ -151,8 +151,7 @@ module OctridevDigitalocean
       vpc_ids: 'vpc_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of the two peered VPCs IDs.
@@ -181,8 +180,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the VPC peering. Must be unique within the team

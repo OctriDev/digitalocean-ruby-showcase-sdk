@@ -11,8 +11,7 @@ module OctridevDigitalocean
       root_causes: 'root_causes'
     }.freeze
     REQUIRED_FIELDS = %i[error root_causes].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[messages].freeze
 
     # @return [String] A message providing information about the error.
@@ -170,6 +169,7 @@ module OctridevDigitalocean
 
   class TagsAll
     include ::Enumerable
+
     FIELDS = {
       tags: 'tags',
       links: 'links',
@@ -259,8 +259,7 @@ module OctridevDigitalocean
       last_tagged_uri: 'last_tagged_uri'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of tagged objects for this type of resource.
@@ -334,8 +333,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the tag. Tags may contain letters, numbers,
@@ -442,7 +440,7 @@ module OctridevDigitalocean
     IMAGE = 'image'
     VOLUME = 'volume'
     VOLUME_SNAPSHOT = 'volume_snapshot'
-    VALUES = ['droplet', 'image', 'volume', 'volume_snapshot'].freeze
+    VALUES = %w[droplet image volume volume_snapshot].freeze
     def self.from_value(value)
       value
     end

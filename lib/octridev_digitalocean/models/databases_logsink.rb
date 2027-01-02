@@ -87,7 +87,7 @@ module OctridevDigitalocean
     RSYSLOG = 'rsyslog'
     ELASTICSEARCH = 'elasticsearch'
     OPENSEARCH = 'opensearch'
-    VALUES = ['rsyslog', 'elasticsearch', 'opensearch'].freeze
+    VALUES = %w[rsyslog elasticsearch opensearch].freeze
     def self.from_value(value)
       value
     end

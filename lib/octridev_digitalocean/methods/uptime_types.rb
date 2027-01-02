@@ -231,7 +231,7 @@ module OctridevDigitalocean
         US_WEST = 'us_west'
         EU_WEST = 'eu_west'
         SE_ASIA = 'se_asia'
-        VALUES = ['us_east', 'us_west', 'eu_west', 'se_asia'].freeze
+        VALUES = %w[us_east us_west eu_west se_asia].freeze
         def self.from_value(value)
           value
         end
@@ -245,7 +245,7 @@ module OctridevDigitalocean
         V_15_M = '15m'
         V_30_M = '30m'
         V_1_H = '1h'
-        VALUES = ['2m', '3m', '5m', '10m', '15m', '30m', '1h'].freeze
+        VALUES = %w[2m 3m 5m 10m 15m 30m 1h].freeze
         def self.from_value(value)
           value
         end
@@ -255,7 +255,7 @@ module OctridevDigitalocean
         PING = 'ping'
         HTTP = 'http'
         HTTPS = 'https'
-        VALUES = ['ping', 'http', 'https'].freeze
+        VALUES = %w[ping http https].freeze
         def self.from_value(value)
           value
         end
@@ -266,7 +266,7 @@ module OctridevDigitalocean
         DOWN = 'down'
         DOWN_GLOBAL = 'down_global'
         SSL_EXPIRY = 'ssl_expiry'
-        VALUES = ['latency', 'down', 'down_global', 'ssl_expiry'].freeze
+        VALUES = %w[latency down down_global ssl_expiry].freeze
         def self.from_value(value)
           value
         end
@@ -276,7 +276,7 @@ module OctridevDigitalocean
         PING = 'ping'
         HTTP = 'http'
         HTTPS = 'https'
-        VALUES = ['ping', 'http', 'https'].freeze
+        VALUES = %w[ping http https].freeze
         def self.from_value(value)
           value
         end
@@ -287,7 +287,7 @@ module OctridevDigitalocean
         DOWN = 'down'
         DOWN_GLOBAL = 'down_global'
         SSL_EXPIRY = 'ssl_expiry'
-        VALUES = ['latency', 'down', 'down_global', 'ssl_expiry'].freeze
+        VALUES = %w[latency down down_global ssl_expiry].freeze
         def self.from_value(value)
           value
         end
@@ -296,7 +296,7 @@ module OctridevDigitalocean
       module UptimeCreateAlertComparison
         GREATER_THAN = 'greater_than'
         LESS_THAN = 'less_than'
-        VALUES = ['greater_than', 'less_than'].freeze
+        VALUES = %w[greater_than less_than].freeze
         def self.from_value(value)
           value
         end
@@ -305,7 +305,7 @@ module OctridevDigitalocean
       module UptimeUpdateAlertComparison
         GREATER_THAN = 'greater_than'
         LESS_THAN = 'less_than'
-        VALUES = ['greater_than', 'less_than'].freeze
+        VALUES = %w[greater_than less_than].freeze
         def self.from_value(value)
           value
         end
@@ -316,7 +316,7 @@ module OctridevDigitalocean
         US_WEST = 'us_west'
         EU_WEST = 'eu_west'
         SE_ASIA = 'se_asia'
-        VALUES = ['us_east', 'us_west', 'eu_west', 'se_asia'].freeze
+        VALUES = %w[us_east us_west eu_west se_asia].freeze
         def self.from_value(value)
           value
         end
@@ -330,7 +330,7 @@ module OctridevDigitalocean
         V_15_M = '15m'
         V_30_M = '30m'
         V_1_H = '1h'
-        VALUES = ['2m', '3m', '5m', '10m', '15m', '30m', '1h'].freeze
+        VALUES = %w[2m 3m 5m 10m 15m 30m 1h].freeze
         def self.from_value(value)
           value
         end

@@ -46,7 +46,7 @@ module OctridevDigitalocean
   module MessagesApiMessageParamRole
     USER = 'user'
     ASSISTANT = 'assistant'
-    VALUES = ['user', 'assistant'].freeze
+    VALUES = %w[user assistant].freeze
     def self.from_value(value)
       value
     end
@@ -58,8 +58,7 @@ module OctridevDigitalocean
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[type message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Machine-readable error code.
@@ -136,8 +135,7 @@ module OctridevDigitalocean
       user_id: 'user_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Opaque identifier for the end user (for example a UUID or
@@ -276,7 +274,7 @@ module OctridevDigitalocean
     MEDIUM = 'medium'
     HIGH = 'high'
     XHIGH = 'xhigh'
-    VALUES = ['none', 'minimal', 'low', 'medium', 'high', 'xhigh'].freeze
+    VALUES = %w[none minimal low medium high xhigh].freeze
     def self.from_value(value)
       value
     end
@@ -285,7 +283,7 @@ module OctridevDigitalocean
   module MessagesCreateRequestSpeed
     STANDARD = 'standard'
     FAST = 'fast'
-    VALUES = ['standard', 'fast'].freeze
+    VALUES = %w[standard fast].freeze
     def self.from_value(value)
       value
     end
@@ -375,7 +373,7 @@ module OctridevDigitalocean
     MAX_TOKENS = 'max_tokens'
     STOP_SEQUENCE = 'stop_sequence'
     TOOL_USE = 'tool_use'
-    VALUES = ['end_turn', 'max_tokens', 'stop_sequence', 'tool_use'].freeze
+    VALUES = %w[end_turn max_tokens stop_sequence tool_use].freeze
     def self.from_value(value)
       value
     end
@@ -392,6 +390,7 @@ module OctridevDigitalocean
   # Image content block in a request message.
   class MessagesImageBlockParam
     include MessagesRequestContentBlockParam
+
     FIELDS = {
       type: 'type',
       source: 'source'
@@ -452,8 +451,7 @@ module OctridevDigitalocean
       data: 'data'
     }.freeze
     REQUIRED_FIELDS = %i[type media_type data].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Source kind (for example `base64`).
@@ -491,6 +489,7 @@ module OctridevDigitalocean
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -507,6 +506,7 @@ module OctridevDigitalocean
   # A text content block in a request message.
   class MessagesRequestTextBlockParam
     include MessagesRequestContentBlockParam
+
     FIELDS = {
       type: 'type',
       text: 'text'
@@ -559,6 +559,7 @@ module OctridevDigitalocean
   module MessagesResponseContentBlock
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'text' => MessagesResponseTextBlock, 'tool_use' => MessagesResponseToolUseBlock }
       type = mapping[hash['type']]
       return type.from_hash(hash) if type
@@ -576,6 +577,7 @@ module OctridevDigitalocean
   # A text block in an assistant message in the response.
   class MessagesResponseTextBlock
     include MessagesResponseContentBlock
+
     FIELDS = {
       type: 'type',
       text: 'text'
@@ -627,6 +629,7 @@ module OctridevDigitalocean
   # Tool call emitted by the assistant in the response.
   class MessagesResponseToolUseBlock
     include MessagesResponseContentBlock
+
     FIELDS = {
       type: 'type',
       id: 'id',

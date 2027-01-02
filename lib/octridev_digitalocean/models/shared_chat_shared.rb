@@ -168,7 +168,7 @@ module OctridevDigitalocean
     LENGTH = 'length'
     TOOL_CALLS = 'tool_calls'
     CONTENT_FILTER = 'content_filter'
-    VALUES = ['stop', 'length', 'tool_calls', 'content_filter'].freeze
+    VALUES = %w[stop length tool_calls content_filter].freeze
     def self.from_value(value)
       value
     end
@@ -188,8 +188,7 @@ module OctridevDigitalocean
       include_usage: 'include_usage'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] If set, an additional chunk will be streamed before the
@@ -379,7 +378,7 @@ module OctridevDigitalocean
     MEDIUM = 'medium'
     HIGH = 'high'
     XHIGH = 'xhigh'
-    VALUES = ['none', 'minimal', 'low', 'medium', 'high', 'xhigh'].freeze
+    VALUES = %w[none minimal low medium high xhigh].freeze
     def self.from_value(value)
       value
     end
@@ -390,8 +389,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to call.
@@ -454,7 +452,8 @@ module OctridevDigitalocean
   module ChatCompletionRequestToolChoice
     def self.from_hash(hash)
       return ChatCompletionRequestToolChoicePreset.from_value(hash) if hash.is_a?(::String)
-      return ChatCompletionRequestToolChoiceFunction.from_hash(hash)
+
+      ChatCompletionRequestToolChoiceFunction.from_hash(hash)
     end
   end
 
@@ -462,7 +461,7 @@ module OctridevDigitalocean
     NONE = 'none'
     AUTO = 'auto'
     REQUIRED = 'required'
-    VALUES = ['none', 'auto', 'required'].freeze
+    VALUES = %w[none auto required].freeze
     def self.from_value(value)
       value
     end
@@ -482,8 +481,7 @@ module OctridevDigitalocean
       arguments: 'arguments'
     }.freeze
     REQUIRED_FIELDS = %i[name arguments].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to call.

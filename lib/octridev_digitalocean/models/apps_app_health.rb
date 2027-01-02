@@ -51,8 +51,7 @@ module OctridevDigitalocean
       timeout_seconds: 'timeout_seconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of failed health checks before considered

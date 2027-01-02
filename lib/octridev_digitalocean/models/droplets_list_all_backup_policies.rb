@@ -49,6 +49,7 @@ module OctridevDigitalocean
 
   class AllDropletBackups
     include ::Enumerable
+
     FIELDS = {
       backups: 'backups',
       links: 'links',
@@ -95,6 +96,7 @@ module OctridevDigitalocean
 
   class AllDroplets
     include ::Enumerable
+
     FIELDS = {
       droplets: 'droplets',
       links: 'links',
@@ -141,6 +143,7 @@ module OctridevDigitalocean
 
   class AllDropletSnapshots
     include ::Enumerable
+
     FIELDS = {
       snapshots: 'snapshots',
       links: 'links',
@@ -187,6 +190,7 @@ module OctridevDigitalocean
 
   class AllFirewalls
     include ::Enumerable
+
     FIELDS = {
       firewalls: 'firewalls',
       links: 'links',
@@ -233,6 +237,7 @@ module OctridevDigitalocean
 
   class AllKernels
     include ::Enumerable
+
     FIELDS = {
       kernels: 'kernels',
       links: 'links',
@@ -286,8 +291,7 @@ module OctridevDigitalocean
       cost: 'cost'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the resource associated with the

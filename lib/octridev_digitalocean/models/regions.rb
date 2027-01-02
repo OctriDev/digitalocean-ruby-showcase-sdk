@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllRegions
     include ::Enumerable
+
     FIELDS = {
       regions: 'regions',
       links: 'links',

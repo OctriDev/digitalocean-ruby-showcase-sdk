@@ -11,8 +11,7 @@ module OctridevDigitalocean
           version: 'version'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The slug identifier for the version of Kubernetes that the
@@ -42,8 +41,7 @@ module OctridevDigitalocean
           nodes: 'nodes'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :nodes

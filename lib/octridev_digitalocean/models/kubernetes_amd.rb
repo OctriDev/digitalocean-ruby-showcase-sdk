@@ -11,8 +11,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the AMD Device Metrics Exporter is
@@ -45,8 +44,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the AMD GPU Device Plugin is enabled.
@@ -77,8 +75,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the AMD GPU DRA Driver is enabled.

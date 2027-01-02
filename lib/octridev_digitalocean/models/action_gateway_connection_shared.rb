@@ -150,7 +150,7 @@ module OctridevDigitalocean
     DIGITALOCEAN_OAUTH = 'digitalocean_oauth'
     PRIVATE_OAUTH = 'private_oauth'
     TEAM_API_KEY = 'team_api_key'
-    VALUES = ['digitalocean_oauth', 'private_oauth', 'team_api_key'].freeze
+    VALUES = %w[digitalocean_oauth private_oauth team_api_key].freeze
     def self.from_value(value)
       value
     end
@@ -161,7 +161,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     REVOKED = 'revoked'
     EXPIRED = 'expired'
-    VALUES = ['pending', 'active', 'revoked', 'expired'].freeze
+    VALUES = %w[pending active revoked expired].freeze
     def self.from_value(value)
       value
     end
@@ -230,8 +230,7 @@ module OctridevDigitalocean
       credential_id: 'credential_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Required. ID of an active provider credential for the same
@@ -302,8 +301,7 @@ module OctridevDigitalocean
       allowed_ip_cidrs: 'allowed_ip_cidrs'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Host name or IP address. It must resolve only to private
@@ -473,8 +471,7 @@ module OctridevDigitalocean
       allowed_ip_cidrs: 'allowed_ip_cidrs'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Host name or IP address. It must resolve only to private
@@ -652,7 +649,7 @@ module OctridevDigitalocean
     STRING = 'string'
     HTTPS_ORIGIN = 'https_origin'
     ENUM = 'enum'
-    VALUES = ['string', 'https_origin', 'enum'].freeze
+    VALUES = %w[string https_origin enum].freeze
     def self.from_value(value)
       value
     end

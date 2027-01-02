@@ -123,8 +123,7 @@ module OctridevDigitalocean
       grace_period_seconds: 'grace_period_seconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of seconds to wait between sending a TERM

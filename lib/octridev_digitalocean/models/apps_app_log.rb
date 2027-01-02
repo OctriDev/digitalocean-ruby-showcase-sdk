@@ -11,8 +11,7 @@ module OctridevDigitalocean
       api_key: 'api_key'
     }.freeze
     REQUIRED_FIELDS = %i[api_key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Datadog HTTP log intake endpoint.
@@ -97,8 +96,7 @@ module OctridevDigitalocean
       token: 'token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Logtail token.
@@ -177,8 +175,7 @@ module OctridevDigitalocean
       password: 'password'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Username to authenticate with. Only required when
@@ -213,8 +210,7 @@ module OctridevDigitalocean
       endpoint: 'endpoint'
     }.freeze
     REQUIRED_FIELDS = %i[endpoint].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Papertrail syslog endpoint.

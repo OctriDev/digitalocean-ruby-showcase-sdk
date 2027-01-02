@@ -10,8 +10,7 @@ module OctridevDigitalocean
       upload_url: 'upload_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :part_number
@@ -119,7 +118,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['pending', 'in_progress', 'completed', 'failed'].freeze
+    VALUES = %w[pending in_progress completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -181,7 +180,7 @@ module OctridevDigitalocean
   module WorkspaceTransferCreatedDirection
     UPLOAD = 'upload'
     DOWNLOAD = 'download'
-    VALUES = ['upload', 'download'].freeze
+    VALUES = %w[upload download].freeze
     def self.from_value(value)
       value
     end
@@ -192,7 +191,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['pending', 'in_progress', 'completed', 'failed'].freeze
+    VALUES = %w[pending in_progress completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -254,7 +253,7 @@ module OctridevDigitalocean
   module WorkspaceTransferStatusDirection
     UPLOAD = 'upload'
     DOWNLOAD = 'download'
-    VALUES = ['upload', 'download'].freeze
+    VALUES = %w[upload download].freeze
     def self.from_value(value)
       value
     end
@@ -265,7 +264,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['pending', 'in_progress', 'completed', 'failed'].freeze
+    VALUES = %w[pending in_progress completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -312,7 +311,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in_progress'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['pending', 'in_progress', 'completed', 'failed'].freeze
+    VALUES = %w[pending in_progress completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -324,8 +323,7 @@ module OctridevDigitalocean
       bytes_written: 'bytes_written'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Absolute guest path the payload was written to.

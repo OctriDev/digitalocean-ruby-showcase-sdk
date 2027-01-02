@@ -60,8 +60,7 @@ module OctridevDigitalocean
       score: 'score'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :version, :title, :description
@@ -159,8 +158,7 @@ module OctridevDigitalocean
       arguments: 'arguments'
     }.freeze
     REQUIRED_FIELDS = %i[tool].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The tool name, as returned by `GET /tools` or `POST
@@ -254,7 +252,7 @@ module OctridevDigitalocean
   module ToolResultStatus
     SUCCEEDED = 'succeeded'
     FAILED = 'failed'
-    VALUES = ['succeeded', 'failed'].freeze
+    VALUES = %w[succeeded failed].freeze
     def self.from_value(value)
       value
     end
@@ -263,6 +261,7 @@ module OctridevDigitalocean
   # A failed request. The body has the same shape as a failed tool result.
   class ToolResultError
     include Forbidden
+
     FIELDS = {
       status: 'status',
       error: 'error',

@@ -70,7 +70,7 @@ module OctridevDigitalocean
   module MemberHealthStatus
     HEALTHY = 'healthy'
     UNHEALTHY = 'unhealthy'
-    VALUES = ['healthy', 'unhealthy'].freeze
+    VALUES = %w[healthy unhealthy].freeze
     def self.from_value(value)
       value
     end
@@ -81,7 +81,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     DELETING = 'deleting'
     OFF = 'off'
-    VALUES = ['provisioning', 'active', 'deleting', 'off'].freeze
+    VALUES = %w[provisioning active deleting off].freeze
     def self.from_value(value)
       value
     end
@@ -93,8 +93,7 @@ module OctridevDigitalocean
       cpu: 'cpu'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The memory utilization average of the individual Droplet.

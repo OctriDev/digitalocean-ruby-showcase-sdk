@@ -52,7 +52,7 @@ module OctridevDigitalocean
     CANCELED = 'canceled'
     EXECUTION = 'execution'
     UNAVAILABLE = 'unavailable'
-    VALUES = ['bad_data', 'internal', 'timeout', 'canceled', 'execution', 'unavailable'].freeze
+    VALUES = %w[bad_data internal timeout canceled execution unavailable].freeze
     def self.from_value(value)
       value
     end
@@ -157,6 +157,7 @@ module OctridevDigitalocean
   module PromMetricLabels
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -203,7 +204,7 @@ module OctridevDigitalocean
     MATRIX = 'matrix'
     SCALAR = 'scalar'
     STRING = 'string'
-    VALUES = ['vector', 'matrix', 'scalar', 'string'].freeze
+    VALUES = %w[vector matrix scalar string].freeze
     def self.from_value(value)
       value
     end
@@ -300,12 +301,14 @@ module OctridevDigitalocean
   module PromSample
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
 
   class PromSeriesResponse
     include ::Enumerable
+
     FIELDS = {
       status: 'status',
       data: 'data'
@@ -356,6 +359,7 @@ module OctridevDigitalocean
 
   class PromStringListResponse
     include ::Enumerable
+
     FIELDS = {
       status: 'status',
       data: 'data'

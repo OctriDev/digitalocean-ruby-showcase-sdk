@@ -54,9 +54,9 @@ module OctridevDigitalocean
     CLUSTER_DELETE = 'cluster_delete'
     CLUSTER_POWERON = 'cluster_poweron'
     CLUSTER_POWEROFF = 'cluster_poweroff'
-    VALUES = [
-      'cluster_maintenance_perform', 'cluster_master_promotion', 'cluster_create', 'cluster_update',
-      'cluster_delete', 'cluster_poweron', 'cluster_poweroff'
+    VALUES = %w[
+      cluster_maintenance_perform cluster_master_promotion cluster_create cluster_update
+      cluster_delete cluster_poweron cluster_poweroff
     ].freeze
     def self.from_value(value)
       value
@@ -65,6 +65,7 @@ module OctridevDigitalocean
 
   class EventsLogsResponse
     include ::Enumerable
+
     FIELDS = {
       events: 'events'
     }.freeze

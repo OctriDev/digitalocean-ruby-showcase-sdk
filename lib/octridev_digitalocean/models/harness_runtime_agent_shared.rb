@@ -89,8 +89,7 @@ module OctridevDigitalocean
       oauth_assignments: 'oauth_assignments'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] New config name, unique among the team's active configs.
@@ -207,7 +206,7 @@ module OctridevDigitalocean
   module AgentConfigCredentialSlotSource
     TENANT_SECRET = 'tenantSecret'
     OAUTH = 'oauth'
-    VALUES = ['tenantSecret', 'oauth'].freeze
+    VALUES = %w[tenantSecret oauth].freeze
     def self.from_value(value)
       value
     end
@@ -311,10 +310,10 @@ module OctridevDigitalocean
     AGENT_KIND_OPENAI_CODEX = 'AGENT_KIND_OPENAI_CODEX'
     AGENT_KIND_LANGGRAPH = 'AGENT_KIND_LANGGRAPH'
     AGENT_KIND_CREWAI = 'AGENT_KIND_CREWAI'
-    VALUES = [
-      'AGENT_KIND_UNSPECIFIED', 'AGENT_KIND_CLAUDE_CODE', 'AGENT_KIND_OPENCODE',
-      'AGENT_KIND_CODEX_CLI', 'AGENT_KIND_CURSOR_CLI', 'AGENT_KIND_NONE', 'AGENT_KIND_CUSTOM',
-      'AGENT_KIND_HERMES', 'AGENT_KIND_OPENAI_CODEX', 'AGENT_KIND_LANGGRAPH', 'AGENT_KIND_CREWAI'
+    VALUES = %w[
+      AGENT_KIND_UNSPECIFIED AGENT_KIND_CLAUDE_CODE AGENT_KIND_OPENCODE
+      AGENT_KIND_CODEX_CLI AGENT_KIND_CURSOR_CLI AGENT_KIND_NONE AGENT_KIND_CUSTOM
+      AGENT_KIND_HERMES AGENT_KIND_OPENAI_CODEX AGENT_KIND_LANGGRAPH AGENT_KIND_CREWAI
     ].freeze
     def self.from_value(value)
       value
@@ -328,8 +327,7 @@ module OctridevDigitalocean
       labels: 'labels'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :labels
@@ -369,8 +367,7 @@ module OctridevDigitalocean
       entrypoint: 'entrypoint'
     }.freeze
     REQUIRED_FIELDS = %i[image].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :image, :entrypoint
@@ -454,8 +451,7 @@ module OctridevDigitalocean
       repos: 'repos'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] GitHub OWNER/REPO entries, unique. The first entry
@@ -532,8 +528,7 @@ module OctridevDigitalocean
       host: 'host'
     }.freeze
     REQUIRED_FIELDS = %i[host].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :host

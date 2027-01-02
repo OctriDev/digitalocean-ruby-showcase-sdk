@@ -68,7 +68,7 @@ module OctridevDigitalocean
   module PendingDeploymentSpecStatus
     PROVISIONING = 'provisioning'
     UPDATING = 'updating'
-    VALUES = ['provisioning', 'updating'].freeze
+    VALUES = %w[provisioning updating].freeze
     def self.from_value(value)
       value
     end
@@ -110,6 +110,7 @@ module OctridevDigitalocean
 
   class TokensList
     include ::Enumerable
+
     FIELDS = {
       tokens: 'tokens',
       links: 'links',

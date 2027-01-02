@@ -7,7 +7,7 @@ module OctridevDigitalocean
   module InsightsListAlertInstancesStatus
     ACTIVE = 'active'
     RESOLVED = 'resolved'
-    VALUES = ['active', 'resolved'].freeze
+    VALUES = %w[active resolved].freeze
     def self.from_value(value)
       value
     end
@@ -15,6 +15,7 @@ module OctridevDigitalocean
 
   class InsightsListAlertRulesResponse
     include ::Enumerable
+
     FIELDS = {
       alert_rules: 'alert_rules',
       links: 'links',
@@ -61,6 +62,7 @@ module OctridevDigitalocean
 
   class InsightsListNotificationChannelsResponse
     include ::Enumerable
+
     FIELDS = {
       notification_channels: 'notification_channels',
       links: 'links',

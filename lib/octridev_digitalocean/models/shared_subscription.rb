@@ -88,8 +88,7 @@ module OctridevDigitalocean
       storage_overage_price_in_cents: 'storage_overage_price_in_cents'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the subscription tier.

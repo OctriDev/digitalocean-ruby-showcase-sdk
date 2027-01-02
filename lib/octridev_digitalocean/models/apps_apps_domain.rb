@@ -32,7 +32,12 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :id, :phase, :progress, :spec, :validations, :rotate_validation_records,
+    attr_reader :id,
+                :phase,
+                :progress,
+                :spec,
+                :validations,
+                :rotate_validation_records,
                 :certificate_expires_at
 
     def initialize(**attributes)
@@ -59,7 +64,7 @@ module OctridevDigitalocean
     CONFIGURING = 'CONFIGURING'
     ACTIVE = 'ACTIVE'
     ERROR = 'ERROR'
-    VALUES = ['UNKNOWN', 'PENDING', 'CONFIGURING', 'ACTIVE', 'ERROR'].freeze
+    VALUES = %w[UNKNOWN PENDING CONFIGURING ACTIVE ERROR].freeze
     def self.from_value(value)
       value
     end
@@ -70,8 +75,7 @@ module OctridevDigitalocean
       steps: 'steps'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :steps

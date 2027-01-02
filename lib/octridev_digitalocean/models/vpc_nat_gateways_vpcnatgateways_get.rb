@@ -43,8 +43,7 @@ module OctridevDigitalocean
       default_gateway: 'default_gateway'
     }.freeze
     REQUIRED_FIELDS = %i[vpc_uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier of the VPC to which the NAT gateway
@@ -84,8 +83,7 @@ module OctridevDigitalocean
       ipv4: 'ipv4'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The public egress IP address to assign to the VPC NAT
@@ -244,9 +242,9 @@ module OctridevDigitalocean
     BLR1 = 'blr1'
     SYD1 = 'syd1'
     ATL1 = 'atl1'
-    VALUES = [
-      'nyc1', 'nyc2', 'nyc3', 'ams2', 'ams3', 'sfo1', 'sfo2', 'sfo3', 'sgp1', 'lon1', 'fra1', 'tor1',
-      'blr1', 'syd1', 'atl1'
+    VALUES = %w[
+      nyc1 nyc2 nyc3 ams2 ams3 sfo1 sfo2 sfo3 sgp1 lon1 fra1 tor1
+      blr1 syd1 atl1
     ].freeze
     def self.from_value(value)
       value
@@ -300,8 +298,7 @@ module OctridevDigitalocean
       gateway_ip: 'gateway_ip'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier of the VPC to which the NAT gateway
@@ -336,8 +333,7 @@ module OctridevDigitalocean
       ipv4: 'ipv4'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The public egress IPv4 address of the VPC NAT gateway. This
@@ -503,9 +499,9 @@ module OctridevDigitalocean
     BLR1 = 'blr1'
     SYD1 = 'syd1'
     ATL1 = 'atl1'
-    VALUES = [
-      'nyc1', 'nyc2', 'nyc3', 'ams2', 'ams3', 'sfo1', 'sfo2', 'sfo3', 'sgp1', 'lon1', 'fra1', 'tor1',
-      'blr1', 'syd1', 'atl1'
+    VALUES = %w[
+      nyc1 nyc2 nyc3 ams2 ams3 sfo1 sfo2 sfo3 sgp1 lon1 fra1 tor1
+      blr1 syd1 atl1
     ].freeze
     def self.from_value(value)
       value
@@ -519,7 +515,7 @@ module OctridevDigitalocean
     DELETING = 'DELETING'
     ERROR = 'ERROR'
     INVALID = 'INVALID'
-    VALUES = ['NEW', 'PROVISIONING', 'ACTIVE', 'DELETING', 'ERROR', 'INVALID'].freeze
+    VALUES = %w[NEW PROVISIONING ACTIVE DELETING ERROR INVALID].freeze
     def self.from_value(value)
       value
     end
@@ -535,6 +531,7 @@ module OctridevDigitalocean
 
   class VpcNatGateways
     include ::Enumerable
+
     FIELDS = {
       vpc_nat_gateways: 'vpc_nat_gateways',
       links: 'links',
@@ -595,9 +592,9 @@ module OctridevDigitalocean
     BLR1 = 'blr1'
     SYD1 = 'syd1'
     ATL1 = 'atl1'
-    VALUES = [
-      'nyc1', 'nyc2', 'nyc3', 'ams2', 'ams3', 'sfo1', 'sfo2', 'sfo3', 'sgp1', 'lon1', 'fra1', 'tor1',
-      'blr1', 'syd1', 'atl1'
+    VALUES = %w[
+      nyc1 nyc2 nyc3 ams2 ams3 sfo1 sfo2 sfo3 sgp1 lon1 fra1 tor1
+      blr1 syd1 atl1
     ].freeze
     def self.from_value(value)
       value
@@ -611,7 +608,7 @@ module OctridevDigitalocean
     DELETING = 'deleting'
     ERROR = 'error'
     INVALID = 'invalid'
-    VALUES = ['new', 'provisioning', 'active', 'deleting', 'error', 'invalid'].freeze
+    VALUES = %w[new provisioning active deleting error invalid].freeze
     def self.from_value(value)
       value
     end
@@ -632,8 +629,7 @@ module OctridevDigitalocean
       default_gateway: 'default_gateway'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier of the VPC to which the NAT gateway

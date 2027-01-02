@@ -10,8 +10,7 @@ module OctridevDigitalocean
       scenario_set_uuid: 'scenario_set_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] UUID of the scenario set to duplicate.

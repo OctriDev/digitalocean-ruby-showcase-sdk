@@ -18,9 +18,9 @@ module OctridevDigitalocean
     POWERING_ON = 'POWERING_ON'
     UNHEALTHY = 'UNHEALTHY'
     UPGRADING = 'UPGRADING'
-    VALUES = [
-      'CREATING', 'ONLINE', 'POWEROFF', 'REBUILDING', 'REBALANCING', 'DECOMMISSIONED', 'FORKING',
-      'MIGRATING', 'RESIZING', 'RESTORING', 'POWERING_ON', 'UNHEALTHY', 'UPGRADING'
+    VALUES = %w[
+      CREATING ONLINE POWEROFF REBUILDING REBALANCING DECOMMISSIONED FORKING
+      MIGRATING RESIZING RESTORING POWERING_ON UNHEALTHY UPGRADING
     ].freeze
     def self.from_value(value)
       value
@@ -37,8 +37,7 @@ module OctridevDigitalocean
       stream_inference_url: 'stream_inference_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Url for inference server
@@ -75,8 +74,8 @@ module OctridevDigitalocean
     ACCESS_TYPE_PUBLIC = 'ACCESS_TYPE_PUBLIC'
     ACCESS_TYPE_PRIVATE = 'ACCESS_TYPE_PRIVATE'
     ACCESS_TYPE_GATED = 'ACCESS_TYPE_GATED'
-    VALUES = [
-      'ACCESS_TYPE_UNSPECIFIED', 'ACCESS_TYPE_PUBLIC', 'ACCESS_TYPE_PRIVATE', 'ACCESS_TYPE_GATED'
+    VALUES = %w[
+      ACCESS_TYPE_UNSPECIFIED ACCESS_TYPE_PUBLIC ACCESS_TYPE_PRIVATE ACCESS_TYPE_GATED
     ].freeze
     def self.from_value(value)
       value

@@ -11,8 +11,7 @@ module OctridevDigitalocean
       price_per_month: 'price_per_month'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The price per hour of running time, in USD.
@@ -96,8 +95,7 @@ module OctridevDigitalocean
       price_per_gib_bandwidth: 'price_per_gib_bandwidth'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The price per vCPU per hour of running time.
@@ -136,8 +134,7 @@ module OctridevDigitalocean
       max_idle_timeout_seconds: 'max_idle_timeout_seconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The maximum number of MicroVMs, counting both running and
@@ -174,8 +171,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the feature.
@@ -302,8 +298,7 @@ module OctridevDigitalocean
       disk: 'disk'
     }.freeze
     REQUIRED_FIELDS = %i[cpu memory].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of vCPUs.
@@ -340,8 +335,7 @@ module OctridevDigitalocean
       memory: 'memory'
     }.freeze
     REQUIRED_FIELDS = %i[cpu memory].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of vCPUs.
@@ -374,8 +368,7 @@ module OctridevDigitalocean
       checkpoint_id: 'checkpoint_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A reference to a `linux/amd64` container image in the form
@@ -454,7 +447,7 @@ module OctridevDigitalocean
   module MicrovmUrlStatus
     PENDING = 'PENDING'
     ACTIVE = 'ACTIVE'
-    VALUES = ['PENDING', 'ACTIVE'].freeze
+    VALUES = %w[PENDING ACTIVE].freeze
     def self.from_value(value)
       value
     end

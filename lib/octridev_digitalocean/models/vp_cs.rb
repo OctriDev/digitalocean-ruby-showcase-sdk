@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllVpcs
     include ::Enumerable
+
     FIELDS = {
       vpcs: 'vpcs',
       links: 'links',
@@ -209,8 +210,7 @@ module OctridevDigitalocean
       ip_range: 'ip_range'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The slug identifier for the region where the VPC will be
@@ -247,8 +247,7 @@ module OctridevDigitalocean
       default: 'default'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] A boolean value indicating whether or not the VPC is the
@@ -280,6 +279,7 @@ module OctridevDigitalocean
 
   class VpcMembers
     include ::Enumerable
+
     FIELDS = {
       members: 'members',
       links: 'links',
@@ -358,6 +358,7 @@ module OctridevDigitalocean
 
   class VpcPeerings
     include ::Enumerable
+
     FIELDS = {
       peerings: 'peerings',
       links: 'links',
@@ -410,8 +411,8 @@ module OctridevDigitalocean
     NAT_GATEWAY = 'nat_gateway'
     APP = 'app'
     NFS_SHARE = 'nfs_share'
-    VALUES = [
-      'droplet', 'loadbalancer', 'kubernetes', 'dbaas', 'nat_gateway', 'app', 'nfs_share'
+    VALUES = %w[
+      droplet loadbalancer kubernetes dbaas nat_gateway app nfs_share
     ].freeze
     def self.from_value(value)
       value
@@ -424,8 +425,7 @@ module OctridevDigitalocean
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the VPC. Must be unique and may only contain

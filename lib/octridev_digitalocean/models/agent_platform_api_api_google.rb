@@ -11,8 +11,7 @@ module OctridevDigitalocean
       refresh_token: 'refresh_token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :folder_id
@@ -45,8 +44,7 @@ module OctridevDigitalocean
       folder_name: 'folder_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :folder_id

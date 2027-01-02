@@ -38,6 +38,7 @@ module OctridevDigitalocean
 
   class AllVpcPeerings
     include ::Enumerable
+
     FIELDS = {
       vpc_peerings: 'vpc_peerings',
       links: 'links',

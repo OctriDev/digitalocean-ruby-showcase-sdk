@@ -14,8 +14,7 @@ module OctridevDigitalocean
       price_per_month_usd: 'price_per_month_usd'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] DO size slug; submit as spec.sandbox.sizeSlug on
@@ -52,6 +51,7 @@ module OctridevDigitalocean
   # Response for ListSandboxSizes.
   class SandboxSizesResponse
     include ::Enumerable
+
     FIELDS = {
       sizes: 'sizes'
     }.freeze
@@ -138,9 +138,9 @@ module OctridevDigitalocean
     TEMPLATE_STATUS_BUILDING = 'TEMPLATE_STATUS_BUILDING'
     TEMPLATE_STATUS_READY = 'TEMPLATE_STATUS_READY'
     TEMPLATE_STATUS_FAILED = 'TEMPLATE_STATUS_FAILED'
-    VALUES = [
-      'TEMPLATE_STATUS_UNSPECIFIED', 'TEMPLATE_STATUS_PENDING', 'TEMPLATE_STATUS_BUILDING',
-      'TEMPLATE_STATUS_READY', 'TEMPLATE_STATUS_FAILED'
+    VALUES = %w[
+      TEMPLATE_STATUS_UNSPECIFIED TEMPLATE_STATUS_PENDING TEMPLATE_STATUS_BUILDING
+      TEMPLATE_STATUS_READY TEMPLATE_STATUS_FAILED
     ].freeze
     def self.from_value(value)
       value
@@ -197,7 +197,7 @@ module OctridevDigitalocean
     BUILDING = 'BUILDING'
     SUCCEEDED = 'SUCCEEDED'
     FAILED = 'FAILED'
-    VALUES = ['STATUS_UNSPECIFIED', 'PENDING', 'BUILDING', 'SUCCEEDED', 'FAILED'].freeze
+    VALUES = %w[STATUS_UNSPECIFIED PENDING BUILDING SUCCEEDED FAILED].freeze
     def self.from_value(value)
       value
     end
@@ -211,8 +211,7 @@ module OctridevDigitalocean
       digest: 'digest'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :registry, :repository, :tag, :digest

@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllImages
     include ::Enumerable
+
     FIELDS = {
       images: 'images',
       links: 'links',
@@ -160,6 +161,7 @@ module OctridevDigitalocean
     def self.from_hash(hash)
       return hash if hash.is_a?(::Integer)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'ImagesGetImageId',
         'variant',
@@ -171,7 +173,7 @@ module OctridevDigitalocean
   module ImagesListType
     APPLICATION = 'application'
     DISTRIBUTION = 'distribution'
-    VALUES = ['application', 'distribution'].freeze
+    VALUES = %w[application distribution].freeze
     def self.from_value(value)
       value
     end
@@ -183,8 +185,7 @@ module OctridevDigitalocean
       recipient_uuid: 'recipient_uuid'
     }.freeze
     REQUIRED_FIELDS = %i[transfer_id recipient_uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] A unique number that used to identify and reference an
@@ -216,8 +217,7 @@ module OctridevDigitalocean
       transfer_id: 'transfer_id'
     }.freeze
     REQUIRED_FIELDS = %i[transfer_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] A unique number that used to identify and reference an
@@ -247,8 +247,7 @@ module OctridevDigitalocean
       recipient_email: 'recipient_email'
     }.freeze
     REQUIRED_FIELDS = %i[recipient_email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The email address of the user account that the image will
@@ -278,8 +277,7 @@ module OctridevDigitalocean
       recipient_uuid: 'recipient_uuid'
     }.freeze
     REQUIRED_FIELDS = %i[recipient_uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The UUID of the team that the image will be transferred to.
@@ -351,8 +349,7 @@ module OctridevDigitalocean
       transfer_id: 'transfer_id'
     }.freeze
     REQUIRED_FIELDS = %i[transfer_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] A unique number that used to identify and reference an

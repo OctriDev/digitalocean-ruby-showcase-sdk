@@ -146,8 +146,7 @@ module OctridevDigitalocean
       rewrite: 'rewrite'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the component to route to.
@@ -198,8 +197,7 @@ module OctridevDigitalocean
       redirect_code: 'redirect_code'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] An optional URI path to redirect to. Note: if this is
@@ -242,8 +240,7 @@ module OctridevDigitalocean
       exact: 'exact'
     }.freeze
     REQUIRED_FIELDS = %i[exact].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[exact].freeze
 
     # @return [String] Exact string match. An empty string is a valid value and
@@ -274,8 +271,7 @@ module OctridevDigitalocean
       prefix: 'prefix'
     }.freeze
     REQUIRED_FIELDS = %i[prefix].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[prefix].freeze
 
     # @return [String] Prefix-based match. For example, `/api` will match `/api`,

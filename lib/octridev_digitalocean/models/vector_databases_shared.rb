@@ -12,8 +12,7 @@ module OctridevDigitalocean
       weaviate_version: 'weaviate_version'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enable_auto_schema
@@ -49,8 +48,7 @@ module OctridevDigitalocean
       http: 'http'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Endpoint for gRPC connections (e.g.

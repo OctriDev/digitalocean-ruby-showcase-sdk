@@ -77,7 +77,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in-progress'
     COMPLETED = 'completed'
     ERRORED = 'errored'
-    VALUES = ['in-progress', 'completed', 'errored'].freeze
+    VALUES = %w[in-progress completed errored].freeze
     def self.from_value(value)
       value
     end
@@ -92,8 +92,7 @@ module OctridevDigitalocean
       href: 'href'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] A unique numeric ID that can be used to identify and

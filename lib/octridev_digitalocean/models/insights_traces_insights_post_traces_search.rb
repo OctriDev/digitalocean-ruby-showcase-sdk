@@ -156,7 +156,7 @@ module OctridevDigitalocean
     GTE = 'gte'
     LT = 'lt'
     LTE = 'lte'
-    VALUES = ['eq', 'neq', 'in', 'exists', 'gt', 'gte', 'lt', 'lte'].freeze
+    VALUES = %w[eq neq in exists gt gte lt lte].freeze
     def self.from_value(value)
       value
     end
@@ -168,7 +168,7 @@ module OctridevDigitalocean
     OR = 'or'
     NOT = 'not'
     TEXT_SEARCH = 'text_search'
-    VALUES = ['condition', 'and', 'or', 'not', 'text_search'].freeze
+    VALUES = %w[condition and or not text_search].freeze
     def self.from_value(value)
       value
     end
@@ -246,6 +246,7 @@ module OctridevDigitalocean
       return hash if hash.is_a?(::Numeric)
       return hash if [true, false].include?(hash)
       return hash if hash.is_a?(::Array)
+
       SdkModel.closest([TracesFilterValueWithTypeString, TracesFilterValueStringArray], hash)
     end
   end
@@ -254,7 +255,7 @@ module OctridevDigitalocean
     STRING = 'string'
     NUMBER = 'number'
     BOOL = 'bool'
-    VALUES = ['string', 'number', 'bool'].freeze
+    VALUES = %w[string number bool].freeze
     def self.from_value(value)
       value
     end
@@ -319,7 +320,7 @@ module OctridevDigitalocean
   module TracesOrderByDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -333,8 +334,7 @@ module OctridevDigitalocean
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Maximum number of traces to return. Omitted or `0` uses
@@ -366,8 +366,7 @@ module OctridevDigitalocean
       has_more: 'hasMore'
     }.freeze
     REQUIRED_FIELDS = %i[has_more].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether more results matched the query than were returned.
@@ -576,8 +575,7 @@ module OctridevDigitalocean
       relative: 'relative'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] An absolute timestamp, either RFC3339 (with optional

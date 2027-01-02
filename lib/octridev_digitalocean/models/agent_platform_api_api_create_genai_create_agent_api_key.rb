@@ -10,8 +10,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Agent id
@@ -101,7 +100,10 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :model_provider_key_uuid, :model_router_uuid, :reasoning_effort, :router_preset_slug,
+    attr_reader :model_provider_key_uuid,
+                :model_router_uuid,
+                :reasoning_effort,
+                :router_preset_slug,
                 :thinking_token_budget
     # @return [String] Optional Anthropic API key ID to use with Anthropic models
     attr_reader :anthropic_key_uuid
@@ -199,8 +201,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Anthropic API key
@@ -461,8 +462,7 @@ module OctridevDigitalocean
       evaluation_dataset_uuid: 'evaluation_dataset_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Evaluation dataset uuid.
@@ -539,8 +539,7 @@ module OctridevDigitalocean
       test_case_uuid: 'test_case_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Test‑case UUID.

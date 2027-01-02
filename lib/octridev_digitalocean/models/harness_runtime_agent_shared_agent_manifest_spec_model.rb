@@ -13,8 +13,7 @@ module OctridevDigitalocean
       profile: 'profile'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :default, :routing, :profile
@@ -47,8 +46,7 @@ module OctridevDigitalocean
       secret_ref: 'secretRef'
     }.freeze
     REQUIRED_FIELDS = %i[secret_ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] HTTP header the credential is sent in. Defaults to
@@ -194,8 +192,7 @@ module OctridevDigitalocean
       allowed_tools: 'allowedTools'
     }.freeze
     REQUIRED_FIELDS = %i[name description instructions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique across the list; 1-64 chars of lowercase letters,
@@ -390,8 +387,7 @@ module OctridevDigitalocean
       idle_seconds: 'idleSeconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :idle_seconds
@@ -658,7 +654,7 @@ module OctridevDigitalocean
     PAUSE = 'pause'
     HUMAN_INPUT = 'humanInput'
     FAIL = 'fail'
-    VALUES = ['pause', 'humanInput', 'fail'].freeze
+    VALUES = %w[pause humanInput fail].freeze
     def self.from_value(value)
       value
     end
@@ -669,7 +665,7 @@ module OctridevDigitalocean
     USER = 'user'
     AGENT = 'agent'
     SESSION = 'session'
-    VALUES = ['tenant', 'user', 'agent', 'session'].freeze
+    VALUES = %w[tenant user agent session].freeze
     def self.from_value(value)
       value
     end
@@ -678,7 +674,7 @@ module OctridevDigitalocean
   module AgentManifestSpecMode
     INTERACTIVE = 'interactive'
     SERVED = 'served'
-    VALUES = ['interactive', 'served'].freeze
+    VALUES = %w[interactive served].freeze
     def self.from_value(value)
       value
     end

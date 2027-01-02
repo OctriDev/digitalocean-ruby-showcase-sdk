@@ -18,9 +18,9 @@ module OctridevDigitalocean
     CLAUDE_AGENT_SDK = 'claude-agent-sdk'
     CREWAI = 'crewai'
     LANGGRAPH = 'langgraph'
-    VALUES = [
-      'claude-code', 'opencode', 'codex', 'cursor', 'hermes', 'codex-agentapi', 'custom', 'codex-cli',
-      'cursor-cli', 'openai-agents', 'claude-agent-sdk', 'crewai', 'langgraph'
+    VALUES = %w[
+      claude-code opencode codex cursor hermes codex-agentapi custom codex-cli
+      cursor-cli openai-agents claude-agent-sdk crewai langgraph
     ].freeze
     def self.from_value(value)
       value
@@ -38,7 +38,7 @@ module OctridevDigitalocean
   module AgentManifestSpecSecretsItemSource
     OAUTH = 'oauth'
     TENANT_SECRET = 'tenantSecret'
-    VALUES = ['oauth', 'tenantSecret'].freeze
+    VALUES = %w[oauth tenantSecret].freeze
     def self.from_value(value)
       value
     end

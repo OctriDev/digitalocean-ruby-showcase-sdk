@@ -9,8 +9,7 @@ module OctridevDigitalocean
       certificate: 'certificate'
     }.freeze
     REQUIRED_FIELDS = %i[certificate].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] base64 encoding of the certificate used to secure database

@@ -125,8 +125,7 @@ module OctridevDigitalocean
       passed: 'passed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Error message if validation failed

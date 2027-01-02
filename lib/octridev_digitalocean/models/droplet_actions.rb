@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllDropletActions
     include ::Enumerable
+
     FIELDS = {
       actions: 'actions',
       links: 'links',
@@ -100,10 +101,10 @@ module OctridevDigitalocean
     CHANGE_KERNEL = 'change_kernel'
     ENABLE_IPV6 = 'enable_ipv6'
     SNAPSHOT = 'snapshot'
-    VALUES = [
-      'enable_backups', 'disable_backups', 'reboot', 'power_cycle', 'shutdown', 'power_off',
-      'power_on', 'restore', 'password_reset', 'resize', 'rebuild', 'rename', 'change_kernel',
-      'enable_ipv6', 'snapshot'
+    VALUES = %w[
+      enable_backups disable_backups reboot power_cycle shutdown power_off
+      power_on restore password_reset resize rebuild rename change_kernel
+      enable_ipv6 snapshot
     ].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)

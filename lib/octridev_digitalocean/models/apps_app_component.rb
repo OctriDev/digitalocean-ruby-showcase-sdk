@@ -109,7 +109,11 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :name, :cpu_usage_percent, :memory_usage_percent, :replicas_desired, :replicas_ready,
+    attr_reader :name,
+                :cpu_usage_percent,
+                :memory_usage_percent,
+                :replicas_desired,
+                :replicas_ready,
                 :state
 
     def initialize(**attributes)
@@ -134,7 +138,7 @@ module OctridevDigitalocean
     UNKNOWN = 'UNKNOWN'
     HEALTHY = 'HEALTHY'
     UNHEALTHY = 'UNHEALTHY'
-    VALUES = ['UNKNOWN', 'HEALTHY', 'UNHEALTHY'].freeze
+    VALUES = %w[UNKNOWN HEALTHY UNHEALTHY].freeze
     def self.from_value(value)
       value
     end
@@ -215,9 +219,9 @@ module OctridevDigitalocean
     PROFESSIONAL_1_L = 'professional-1l'
     PROFESSIONAL_L = 'professional-l'
     PROFESSIONAL_XL = 'professional-xl'
-    VALUES = [
-      'basic-xxs', 'basic-xs', 'basic-s', 'basic-m', 'professional-xs', 'professional-s',
-      'professional-m', 'professional-1l', 'professional-l', 'professional-xl'
+    VALUES = %w[
+      basic-xxs basic-xs basic-s basic-m professional-xs professional-s
+      professional-m professional-1l professional-l professional-xl
     ].freeze
     def self.from_value(value)
       value

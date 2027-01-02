@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllRepositories
     include ::Enumerable
+
     FIELDS = {
       repositories: 'repositories',
       links: 'links',
@@ -103,7 +104,7 @@ module OctridevDigitalocean
     AMS3 = 'ams3'
     SGP1 = 'sgp1'
     FRA1 = 'fra1'
-    VALUES = ['nyc3', 'sfo3', 'ams3', 'sgp1', 'fra1'].freeze
+    VALUES = %w[nyc3 sfo3 ams3 sgp1 fra1].freeze
     def self.from_value(value)
       value
     end
@@ -113,7 +114,7 @@ module OctridevDigitalocean
     STARTER = 'starter'
     BASIC = 'basic'
     PROFESSIONAL = 'professional'
-    VALUES = ['starter', 'basic', 'professional'].freeze
+    VALUES = %w[starter basic professional].freeze
     def self.from_value(value)
       value
     end

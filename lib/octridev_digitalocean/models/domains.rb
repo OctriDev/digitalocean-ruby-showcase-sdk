@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllDomainsResponse
     include ::Enumerable
+
     FIELDS = {
       domains: 'domains',
       links: 'links',
@@ -91,8 +92,7 @@ module OctridevDigitalocean
       zone_file: 'zone_file'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[ttl zone_file].freeze
 
     # @return [String] The name of the domain itself. This should follow the
@@ -134,8 +134,7 @@ module OctridevDigitalocean
       ip_address: 'ip_address'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the domain itself. This should follow the

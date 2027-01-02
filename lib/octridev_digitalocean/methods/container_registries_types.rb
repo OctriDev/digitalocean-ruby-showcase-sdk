@@ -44,7 +44,7 @@ module OctridevDigitalocean
         STARTER = 'starter'
         BASIC = 'basic'
         PROFESSIONAL = 'professional'
-        VALUES = ['starter', 'basic', 'professional'].freeze
+        VALUES = %w[starter basic professional].freeze
         def self.from_value(value)
           value
         end

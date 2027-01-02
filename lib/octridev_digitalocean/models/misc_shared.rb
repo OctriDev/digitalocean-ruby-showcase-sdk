@@ -278,8 +278,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -379,7 +378,7 @@ module OctridevDigitalocean
   module FirewallRuleBaseAction
     ALLOW = 'allow'
     DENY = 'deny'
-    VALUES = ['allow', 'deny'].freeze
+    VALUES = %w[allow deny].freeze
     def self.from_value(value)
       value
     end
@@ -389,7 +388,7 @@ module OctridevDigitalocean
     TCP = 'tcp'
     UDP = 'udp'
     ICMP = 'icmp'
-    VALUES = ['tcp', 'udp', 'icmp'].freeze
+    VALUES = %w[tcp udp icmp].freeze
     def self.from_value(value)
       value
     end
@@ -488,7 +487,7 @@ module OctridevDigitalocean
     NONE = 'none'
     SECRET = 'secret'
     CONNECTION = 'connection'
-    VALUES = ['none', 'secret', 'connection'].freeze
+    VALUES = %w[none secret connection].freeze
     def self.from_value(value)
       value
     end
@@ -607,7 +606,7 @@ module OctridevDigitalocean
   module MicrovmCreateHttpProtocol
     HTTP = 'http'
     HTTP2 = 'http2'
-    VALUES = ['http', 'http2'].freeze
+    VALUES = %w[http http2].freeze
     def self.from_value(value)
       value
     end
@@ -616,7 +615,7 @@ module OctridevDigitalocean
   module MicrovmCreateNetworking
     PUBLIC = 'public'
     VPC = 'vpc'
-    VALUES = ['public', 'vpc'].freeze
+    VALUES = %w[public vpc].freeze
     def self.from_value(value)
       value
     end

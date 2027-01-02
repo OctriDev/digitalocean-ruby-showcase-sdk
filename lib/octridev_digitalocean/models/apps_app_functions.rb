@@ -11,8 +11,7 @@ module OctridevDigitalocean
       time_window: 'time_window'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :metric_label, :metric_value, :time_window

@@ -106,9 +106,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :scenarios) || []
             break if items.empty?
+
             items.each { |item| y << item }
             total = SdkClient.page_value(page, :meta, :pages)
             break if total && page_number >= total
+
             page_number += 1
           end
         end
@@ -139,12 +141,14 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :scenarios) || []
             break if items.empty?
+
             total = SdkClient.page_value(page, :meta, :pages)
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             has_more &&= total.nil? || next_page_number <= total
             y << GenaiListScenarioLibraryScenariosPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -275,9 +279,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :scenario_sets) || []
             break if items.empty?
+
             items.each { |item| y << item }
             total = SdkClient.page_value(page, :meta, :pages)
             break if total && page_number >= total
+
             page_number += 1
           end
         end
@@ -310,12 +316,14 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :scenario_sets) || []
             break if items.empty?
+
             total = SdkClient.page_value(page, :meta, :pages)
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             has_more &&= total.nil? || next_page_number <= total
             y << GenaiListScenarioSetsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

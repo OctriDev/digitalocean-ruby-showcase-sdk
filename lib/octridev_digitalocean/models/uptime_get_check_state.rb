@@ -42,7 +42,7 @@ module OctridevDigitalocean
     DOWN = 'DOWN'
     UP = 'UP'
     CHECKING = 'CHECKING'
-    VALUES = ['DOWN', 'UP', 'CHECKING'].freeze
+    VALUES = %w[DOWN UP CHECKING].freeze
     def self.from_value(value)
       value
     end

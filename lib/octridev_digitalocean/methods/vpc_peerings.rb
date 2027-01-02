@@ -12,8 +12,7 @@ module OctridevDigitalocean
           vpc_ids: 'vpc_ids'
         }.freeze
         REQUIRED_FIELDS = %i[name vpc_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC peering. Must be unique within the team
@@ -45,8 +44,7 @@ module OctridevDigitalocean
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC peering. Must be unique within the team
@@ -140,6 +138,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :vpc_peerings) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -165,10 +164,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :vpc_peerings) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << VpcPeeringsListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

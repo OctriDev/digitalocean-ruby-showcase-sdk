@@ -120,6 +120,7 @@ module OctridevDigitalocean
 
   class ListFirewallsResponse
     include ::Enumerable
+
     FIELDS = {
       firewalls: 'firewalls',
       links: 'links',

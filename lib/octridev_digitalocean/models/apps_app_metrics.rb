@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AppMetricsBandwidthUsage
     include ::Enumerable
+
     FIELDS = {
       app_bandwidth_usage: 'app_bandwidth_usage',
       date: 'date'
@@ -55,8 +56,7 @@ module OctridevDigitalocean
       bandwidth_bytes: 'bandwidth_bytes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the app.

@@ -10,8 +10,7 @@ module OctridevDigitalocean
       time_zone: 'time_zone'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The cron expression defining the schedule
@@ -78,8 +77,7 @@ module OctridevDigitalocean
       full_name: 'full_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :uuid, :email, :full_name
@@ -238,7 +236,7 @@ module OctridevDigitalocean
     FAILED = 'FAILED'
     CANCELED = 'CANCELED'
     SKIPPED = 'SKIPPED'
-    VALUES = ['UNKNOWN', 'PENDING', 'RUNNING', 'SUCCEEDED', 'FAILED', 'CANCELED', 'SKIPPED'].freeze
+    VALUES = %w[UNKNOWN PENDING RUNNING SUCCEEDED FAILED CANCELED SKIPPED].freeze
     def self.from_value(value)
       value
     end
@@ -248,7 +246,7 @@ module OctridevDigitalocean
     MANUAL = 'MANUAL'
     SCHEDULE = 'SCHEDULE'
     UNKNOWN = 'UNKNOWN'
-    VALUES = ['MANUAL', 'SCHEDULE', 'UNKNOWN'].freeze
+    VALUES = %w[MANUAL SCHEDULE UNKNOWN].freeze
     def self.from_value(value)
       value
     end
@@ -256,6 +254,7 @@ module OctridevDigitalocean
 
   class AppJobInvocations
     include ::Enumerable
+
     FIELDS = {
       job_invocations: 'job_invocations',
       links: 'links'
@@ -414,7 +413,7 @@ module OctridevDigitalocean
     PRE_DEPLOY = 'PRE_DEPLOY'
     POST_DEPLOY = 'POST_DEPLOY'
     FAILED_DEPLOY = 'FAILED_DEPLOY'
-    VALUES = ['UNSPECIFIED', 'PRE_DEPLOY', 'POST_DEPLOY', 'FAILED_DEPLOY'].freeze
+    VALUES = %w[UNSPECIFIED PRE_DEPLOY POST_DEPLOY FAILED_DEPLOY].freeze
     def self.from_value(value)
       value
     end
@@ -425,8 +424,7 @@ module OctridevDigitalocean
       grace_period_seconds: 'grace_period_seconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of seconds to wait between sending a TERM

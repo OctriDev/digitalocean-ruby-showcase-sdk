@@ -143,6 +143,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :toolbelts) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -168,10 +169,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :toolbelts) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << ToolbeltsListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -260,9 +263,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :toolbelts) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -289,10 +294,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :toolbelts) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << ToolbeltsListSearchPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -400,9 +407,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :tool_details) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -431,10 +440,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :tool_details) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << ToolbeltsGetPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -570,6 +581,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :providers) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -599,10 +611,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :providers) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << ToolbeltsListProvidersPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AppsListAlertsResponse
     include ::Enumerable
+
     FIELDS = {
       alerts: 'alerts'
     }.freeze
@@ -50,9 +51,9 @@ module OctridevDigitalocean
     AUTO_ROLLBACK = 'AUTO_ROLLBACK'
     UPDATE_DATABASE_TRUSTED_SOURCES = 'UPDATE_DATABASE_TRUSTED_SOURCES'
     AUTOSCALED = 'AUTOSCALED'
-    VALUES = [
-      'MANUAL', 'DEPLOY_ON_PUSH', 'MAINTENANCE', 'MANUAL_ROLLBACK', 'AUTO_ROLLBACK',
-      'UPDATE_DATABASE_TRUSTED_SOURCES', 'AUTOSCALED'
+    VALUES = %w[
+      MANUAL DEPLOY_ON_PUSH MAINTENANCE MANUAL_ROLLBACK AUTO_ROLLBACK
+      UPDATE_DATABASE_TRUSTED_SOURCES AUTOSCALED
     ].freeze
     def self.from_value(value)
       value
@@ -63,7 +64,7 @@ module OctridevDigitalocean
     UNKNOWN = 'UNKNOWN'
     DEPLOYMENT = 'DEPLOYMENT'
     AUTOSCALING = 'AUTOSCALING'
-    VALUES = ['UNKNOWN', 'DEPLOYMENT', 'AUTOSCALING'].freeze
+    VALUES = %w[UNKNOWN DEPLOYMENT AUTOSCALING].freeze
     def self.from_value(value)
       value
     end
@@ -71,6 +72,7 @@ module OctridevDigitalocean
 
   class AppsListInstanceSizesResponse
     include ::Enumerable
+
     FIELDS = {
       discount_percent: 'discount_percent',
       instance_sizes: 'instance_sizes'
@@ -110,6 +112,7 @@ module OctridevDigitalocean
 
   class AppsListRegionsResponse
     include ::Enumerable
+
     FIELDS = {
       regions: 'regions'
     }.freeze

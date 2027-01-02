@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class ListAgentConfigsResponse
     include ::Enumerable
+
     FIELDS = {
       configs: 'configs',
       next_page_token: 'next_page_token'
@@ -45,6 +46,7 @@ module OctridevDigitalocean
 
   class ListCheckpointsResponse
     include ::Enumerable
+
     FIELDS = {
       checkpoints: 'checkpoints',
       next_page_token: 'next_page_token'
@@ -88,6 +90,7 @@ module OctridevDigitalocean
 
   class ListReusableSessionsResponse
     include ::Enumerable
+
     FIELDS = {
       sessions: 'sessions',
       next_page_token: 'next_page_token'
@@ -130,6 +133,7 @@ module OctridevDigitalocean
 
   class ListTemplateBuildsResponse
     include ::Enumerable
+
     FIELDS = {
       builds: 'builds',
       next_page_token: 'next_page_token'
@@ -169,6 +173,7 @@ module OctridevDigitalocean
 
   class ListTemplatesResponse
     include ::Enumerable
+
     FIELDS = {
       templates: 'templates',
       next_page_token: 'next_page_token'
@@ -208,6 +213,7 @@ module OctridevDigitalocean
 
   class ListTriggerExecutionsResponse
     include ::Enumerable
+
     FIELDS = {
       executions: 'executions',
       next_page_token: 'next_page_token'
@@ -250,6 +256,7 @@ module OctridevDigitalocean
 
   class ListTriggersResponse
     include ::Enumerable
+
     FIELDS = {
       triggers: 'triggers',
       next_page_token: 'next_page_token'
@@ -292,6 +299,7 @@ module OctridevDigitalocean
 
   class ListWebhookProvidersResponse
     include ::Enumerable
+
     FIELDS = {
       providers: 'providers'
     }.freeze

@@ -61,7 +61,7 @@ module OctridevDigitalocean
   module StickySessionsType
     COOKIES = 'cookies'
     NONE = 'none'
-    VALUES = ['cookies', 'none'].freeze
+    VALUES = %w[cookies none].freeze
     def self.from_value(value)
       value
     end

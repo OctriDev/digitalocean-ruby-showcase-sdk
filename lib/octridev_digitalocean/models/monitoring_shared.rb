@@ -36,7 +36,15 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :alerts, :compare, :description, :enabled, :entities, :tags, :type, :uuid, :value,
+    attr_reader :alerts,
+                :compare,
+                :description,
+                :enabled,
+                :entities,
+                :tags,
+                :type,
+                :uuid,
+                :value,
                 :window
 
     def initialize(**attributes)
@@ -60,7 +68,7 @@ module OctridevDigitalocean
   module AlertPolicyCompare
     GREATER_THAN = 'GreaterThan'
     LESS_THAN = 'LessThan'
-    VALUES = ['GreaterThan', 'LessThan'].freeze
+    VALUES = %w[GreaterThan LessThan].freeze
     def self.from_value(value)
       value
     end
@@ -149,7 +157,7 @@ module OctridevDigitalocean
     V_10_M = '10m'
     V_30_M = '30m'
     V_1_H = '1h'
-    VALUES = ['5m', '10m', '30m', '1h'].freeze
+    VALUES = %w[5m 10m 30m 1h].freeze
     def self.from_value(value)
       value
     end
@@ -207,7 +215,7 @@ module OctridevDigitalocean
   module AlertPolicyRequestCompare
     GREATER_THAN = 'GreaterThan'
     LESS_THAN = 'LessThan'
-    VALUES = ['GreaterThan', 'LessThan'].freeze
+    VALUES = %w[GreaterThan LessThan].freeze
     def self.from_value(value)
       value
     end
@@ -296,7 +304,7 @@ module OctridevDigitalocean
     V_10_M = '10m'
     V_30_M = '30m'
     V_1_H = '1h'
-    VALUES = ['5m', '10m', '30m', '1h'].freeze
+    VALUES = %w[5m 10m 30m 1h].freeze
     def self.from_value(value)
       value
     end
@@ -419,7 +427,7 @@ module OctridevDigitalocean
   module DestinationType
     OPENSEARCH_DBAAS = 'opensearch_dbaas'
     OPENSEARCH_EXT = 'opensearch_ext'
-    VALUES = ['opensearch_dbaas', 'opensearch_ext'].freeze
+    VALUES = %w[opensearch_dbaas opensearch_ext].freeze
     def self.from_value(value)
       value
     end
@@ -476,7 +484,7 @@ module OctridevDigitalocean
   module DestinationOmitCredentialsType
     OPENSEARCH_DBAAS = 'opensearch_dbaas'
     OPENSEARCH_EXT = 'opensearch_ext'
-    VALUES = ['opensearch_dbaas', 'opensearch_ext'].freeze
+    VALUES = %w[opensearch_dbaas opensearch_ext].freeze
     def self.from_value(value)
       value
     end
@@ -528,7 +536,7 @@ module OctridevDigitalocean
   module DestinationRequestType
     OPENSEARCH_DBAAS = 'opensearch_dbaas'
     OPENSEARCH_EXT = 'opensearch_ext'
-    VALUES = ['opensearch_dbaas', 'opensearch_ext'].freeze
+    VALUES = %w[opensearch_dbaas opensearch_ext].freeze
     def self.from_value(value)
       value
     end
@@ -600,6 +608,7 @@ module OctridevDigitalocean
 
   class ListSinks
     include ::Enumerable
+
     FIELDS = {
       sinks: 'sinks'
     }.freeze
@@ -676,7 +685,7 @@ module OctridevDigitalocean
   module MetricsStatus
     SUCCESS = 'success'
     ERROR = 'error'
-    VALUES = ['success', 'error'].freeze
+    VALUES = %w[success error].freeze
     def self.from_value(value)
       value
     end

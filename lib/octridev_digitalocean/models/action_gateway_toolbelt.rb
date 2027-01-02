@@ -78,7 +78,7 @@ module OctridevDigitalocean
   module ToolbeltStatus
     ACTIVE = 'active'
     DEPRECATED = 'deprecated'
-    VALUES = ['active', 'deprecated'].freeze
+    VALUES = %w[active deprecated].freeze
     def self.from_value(value)
       value
     end
@@ -94,8 +94,7 @@ module OctridevDigitalocean
       tools: 'tools'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Toolbelt name, unique among your team's active toolbelts.
@@ -293,7 +292,7 @@ module OctridevDigitalocean
   module ToolbeltSummaryStatus
     ACTIVE = 'active'
     DEPRECATED = 'deprecated'
-    VALUES = ['active', 'deprecated'].freeze
+    VALUES = %w[active deprecated].freeze
     def self.from_value(value)
       value
     end
@@ -313,8 +312,7 @@ module OctridevDigitalocean
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The provider-qualified, stable tool identifier
@@ -360,8 +358,7 @@ module OctridevDigitalocean
       tools: 'tools'
     }.freeze
     REQUIRED_FIELDS = %i[tools].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Tool slugs (`<provider>_<name>`) to add or remove,

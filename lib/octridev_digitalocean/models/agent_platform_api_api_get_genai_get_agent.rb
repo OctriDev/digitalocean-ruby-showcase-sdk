@@ -114,6 +114,7 @@ module OctridevDigitalocean
   # Child list for an agent
   class ApiGetChildrenOutput
     include ::Enumerable
+
     FIELDS = {
       children: 'children'
     }.freeze
@@ -288,6 +289,7 @@ module OctridevDigitalocean
   # Gets the full results of an evaluation run with all prompts.
   class ApiGetEvaluationRunResultsOutput
     include ::Enumerable
+
     FIELDS = {
       evaluation_run: 'evaluation_run',
       links: 'links',
@@ -379,8 +381,7 @@ module OctridevDigitalocean
       signed_url: 'signed_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The signed url for downloading the indexing job details
@@ -551,6 +552,7 @@ module OctridevDigitalocean
 
   class ApiGetModelEvaluationRunOutput
     include ::Enumerable
+
     FIELDS = {
       links: 'links',
       meta: 'meta',

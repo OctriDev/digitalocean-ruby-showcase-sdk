@@ -7,6 +7,7 @@ module OctridevDigitalocean
   # One page of connections.
   class ListConnectionsResponse
     include ::Enumerable
+
     FIELDS = {
       connections: 'connections',
       pagination: 'pagination'
@@ -54,6 +55,7 @@ module OctridevDigitalocean
   # Lists your team's MCP servers.
   class ListMcpServersResponse
     include ::Enumerable
+
     FIELDS = {
       mcp_servers: 'mcpServers'
     }.freeze
@@ -94,6 +96,7 @@ module OctridevDigitalocean
   # Lists an MCP server's discovered tools.
   class ListMcpServerToolsResponse
     include ::Enumerable
+
     FIELDS = {
       tools: 'tools'
     }.freeze
@@ -134,6 +137,7 @@ module OctridevDigitalocean
   # One page of output views.
   class ListOutputViewsResponse
     include ::Enumerable
+
     FIELDS = {
       views: 'views',
       tool_id: 'tool_id',
@@ -194,6 +198,7 @@ module OctridevDigitalocean
   # One page of provider health.
   class ListProviderHealthResponse
     include ::Enumerable
+
     FIELDS = {
       snapshot: 'snapshot',
       providers: 'providers',
@@ -248,6 +253,7 @@ module OctridevDigitalocean
   # Lists the catalog providers.
   class ListProvidersResponse
     include ::Enumerable
+
     FIELDS = {
       providers: 'providers'
     }.freeze
@@ -288,6 +294,7 @@ module OctridevDigitalocean
   # One page of sessions.
   class ListSessionsResponse
     include ::Enumerable
+
     FIELDS = {
       sessions: 'sessions',
       pagination: 'pagination'
@@ -335,6 +342,7 @@ module OctridevDigitalocean
   # One page of a toolbelt's providers.
   class ListToolbeltProvidersResponse
     include ::Enumerable
+
     FIELDS = {
       toolbelt: 'toolbelt',
       providers: 'providers',
@@ -388,6 +396,7 @@ module OctridevDigitalocean
   # One page of a toolbelt's members from one provider.
   class ListToolbeltProviderToolsResponse
     include ::Enumerable
+
     FIELDS = {
       tools: 'tools',
       pagination: 'pagination'
@@ -435,6 +444,7 @@ module OctridevDigitalocean
   # One page of tool health.
   class ListToolHealthResponse
     include ::Enumerable
+
     FIELDS = {
       snapshot: 'snapshot',
       tools: 'tools',
@@ -489,6 +499,7 @@ module OctridevDigitalocean
   # Lists the toolkits available to your team.
   class ListToolkitsResponse
     include ::Enumerable
+
     FIELDS = {
       version: 'version',
       toolkits: 'toolkits'
@@ -532,6 +543,7 @@ module OctridevDigitalocean
   # One page of the tool catalog.
   class ListToolsResponse
     include ::Enumerable
+
     FIELDS = {
       version: 'version',
       tools: 'tools',
@@ -589,6 +601,7 @@ module OctridevDigitalocean
   # One page of user IDs.
   class ListUsersResponse
     include ::Enumerable
+
     FIELDS = {
       user_ids: 'user_ids',
       pagination: 'pagination'

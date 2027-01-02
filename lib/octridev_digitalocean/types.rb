@@ -7,60 +7,88 @@
 module OctridevDigitalocean
   module AutoscalePoolConfig
   end
+
   module AutoscalePoolCreateConfig
   end
+
   module ChatCompletionRequestToolChoice
   end
+
   module CreateResponseRequestToolChoice
   end
+
   module DatabaseConfigConfig
   end
+
   module DatabaseConfigResponseConfig
   end
+
   module DropletsCreateResponse
   end
+
   module FloatingIpCreate
   end
+
   module FloatingIpDroplet
   end
+
   module Forbidden
   end
+
   module ImagesGetImageId
   end
+
   module ImagesPostAccountTransferCreate
   end
+
   module LoadBalancerCreate
   end
+
   module LoadBalancerCreateRequest
   end
+
   module LoadBalancerUpdate
   end
+
   module LoadBalancerUpdateRequest
   end
+
   module LogsinkUpdateConfig
   end
+
   module MessagesRequestContentBlockParam
   end
+
   module MessagesResponseContentBlock
   end
+
   module MessagesToolChoiceParam
   end
+
   module PartnerAttachmentUpdatable
   end
+
   module ReservedIpCreate
   end
+
   module ReservedIpDroplet
   end
+
   module ReservedIpv6Droplet
   end
+
   module ReservedIpv6ListReservedIpv6sItemDroplet
   end
+
   module SnapshotsGetSnapshotId
   end
+
   module SpansFilterValue
   end
+
   module SshKeysGetSshKeyIdentifier
   end
+
   module TracesFilterValue
   end
 end

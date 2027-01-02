@@ -14,8 +14,7 @@ module OctridevDigitalocean
       secret_key: 'secret_key'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :item_path
@@ -54,8 +53,7 @@ module OctridevDigitalocean
       region: 'region'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :item_path

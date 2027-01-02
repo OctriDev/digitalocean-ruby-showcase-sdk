@@ -12,8 +12,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique universal identifier for the current team.
@@ -112,7 +111,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     WARNING = 'warning'
     LOCKED = 'locked'
-    VALUES = ['active', 'warning', 'locked'].freeze
+    VALUES = %w[active warning locked].freeze
     def self.from_value(value)
       value
     end

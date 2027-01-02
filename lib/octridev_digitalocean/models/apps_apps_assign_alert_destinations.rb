@@ -79,8 +79,7 @@ module OctridevDigitalocean
       repo: 'repo'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the branch to use
@@ -171,8 +170,7 @@ module OctridevDigitalocean
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -197,6 +195,7 @@ module OctridevDigitalocean
 
   class AppsDeploymentsResponse
     include ::Enumerable
+
     FIELDS = {
       deployments: 'deployments',
       links: 'links',
@@ -248,8 +247,7 @@ module OctridevDigitalocean
       repo: 'repo'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the branch to use
@@ -286,8 +284,7 @@ module OctridevDigitalocean
       repo: 'repo'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the branch to use
@@ -323,8 +320,7 @@ module OctridevDigitalocean
       repo_clone_url: 'repo_clone_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the branch to use
@@ -355,8 +351,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether to automatically deploy new images. Can only be
@@ -447,7 +442,7 @@ module OctridevDigitalocean
     DOCKER_HUB = 'DOCKER_HUB'
     DOCR = 'DOCR'
     GHCR = 'GHCR'
-    VALUES = ['DOCKER_HUB', 'DOCR', 'GHCR'].freeze
+    VALUES = %w[DOCKER_HUB DOCR GHCR].freeze
     def self.from_value(value)
       value
     end
@@ -478,9 +473,20 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :bandwidth_allowance_gib, :cpu_type, :cpus, :deprecation_intent, :memory_bytes, :name,
-                :scalable, :single_instance_only, :slug, :tier_downgrade_to, :tier_slug,
-                :tier_upgrade_to, :usd_per_month, :usd_per_second
+    attr_reader :bandwidth_allowance_gib,
+                :cpu_type,
+                :cpus,
+                :deprecation_intent,
+                :memory_bytes,
+                :name,
+                :scalable,
+                :single_instance_only,
+                :slug,
+                :tier_downgrade_to,
+                :tier_slug,
+                :tier_upgrade_to,
+                :usd_per_month,
+                :usd_per_second
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -512,8 +518,7 @@ module OctridevDigitalocean
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :continent, :data_centers, :disabled, :flag, :label, :reason, :slug
@@ -540,6 +545,7 @@ module OctridevDigitalocean
 
   class AppsResponse
     include ::Enumerable
+
     FIELDS = {
       apps: 'apps',
       links: 'links',
@@ -589,8 +595,7 @@ module OctridevDigitalocean
       components: 'components'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :components
@@ -619,8 +624,7 @@ module OctridevDigitalocean
       skip_pin: 'skip_pin'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the deployment to rollback to.

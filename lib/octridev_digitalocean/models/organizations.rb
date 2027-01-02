@@ -11,8 +11,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[uuid name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A unique universal identifier for the newly created team.
@@ -119,6 +118,7 @@ module OctridevDigitalocean
 
   class ListTeams
     include ::Enumerable
+
     FIELDS = {
       teams: 'teams'
     }.freeze
@@ -216,7 +216,7 @@ module OctridevDigitalocean
   module OrganizationTeamStatus
     JOINED = 'joined'
     PENDING = 'pending'
-    VALUES = ['joined', 'pending'].freeze
+    VALUES = %w[joined pending].freeze
     def self.from_value(value)
       value
     end
@@ -310,7 +310,7 @@ module OctridevDigitalocean
   module TeamInvitationStatusStatus
     OK = 'ok'
     DAILY_INVITE_LIMIT_REACHED = 'daily_invite_limit_reached'
-    VALUES = ['ok', 'daily_invite_limit_reached'].freeze
+    VALUES = %w[ok daily_invite_limit_reached].freeze
     def self.from_value(value)
       value
     end

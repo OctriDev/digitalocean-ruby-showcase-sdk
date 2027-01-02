@@ -58,8 +58,8 @@ module OctridevDigitalocean
     FRIDAY = 'friday'
     SATURDAY = 'saturday'
     SUNDAY = 'sunday'
-    VALUES = [
-      'any', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'
+    VALUES = %w[
+      any monday tuesday wednesday thursday friday saturday sunday
     ].freeze
     def self.from_value(value)
       value
@@ -116,8 +116,8 @@ module OctridevDigitalocean
     FRIDAY = 'friday'
     SATURDAY = 'saturday'
     SUNDAY = 'sunday'
-    VALUES = [
-      'any', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'
+    VALUES = %w[
+      any monday tuesday wednesday thursday friday saturday sunday
     ].freeze
     def self.from_value(value)
       value

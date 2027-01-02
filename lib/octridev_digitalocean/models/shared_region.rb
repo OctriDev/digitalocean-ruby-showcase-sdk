@@ -13,8 +13,7 @@ module OctridevDigitalocean
       sizes: 'sizes'
     }.freeze
     REQUIRED_FIELDS = %i[name slug features available sizes].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The display name of the region. This will be a full name
@@ -68,9 +67,9 @@ module OctridevDigitalocean
     SGP1 = 'sgp1'
     TOR1 = 'tor1'
     SYD1 = 'syd1'
-    VALUES = [
-      'ams1', 'ams2', 'ams3', 'blr1', 'fra1', 'lon1', 'nyc1', 'nyc2', 'nyc3', 'sfo1', 'sfo2', 'sfo3',
-      'sgp1', 'tor1', 'syd1'
+    VALUES = %w[
+      ams1 ams2 ams3 blr1 fra1 lon1 nyc1 nyc2 nyc3 sfo1 sfo2 sfo3
+      sgp1 tor1 syd1
     ].freeze
     def self.from_value(value)
       value

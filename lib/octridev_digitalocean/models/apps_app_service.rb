@@ -137,8 +137,16 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :git, :github, :gitlab, :bitbucket, :image, :autoscaling, :cors, :health_check,
-                :liveness_health_check, :termination
+    attr_reader :git,
+                :github,
+                :gitlab,
+                :bitbucket,
+                :image,
+                :autoscaling,
+                :cors,
+                :health_check,
+                :liveness_health_check,
+                :termination
     # @return [String] The name. Must be unique across all components within the
     #   same app.
     attr_reader :name
@@ -210,7 +218,7 @@ module OctridevDigitalocean
   module AppServiceSpecProtocol
     HTTP = 'HTTP'
     HTTP2 = 'HTTP2'
-    VALUES = ['HTTP', 'HTTP2'].freeze
+    VALUES = %w[HTTP HTTP2].freeze
     def self.from_value(value)
       value
     end
@@ -227,8 +235,7 @@ module OctridevDigitalocean
       timeout_seconds: 'timeout_seconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of failed health checks before considered
@@ -276,8 +283,7 @@ module OctridevDigitalocean
       grace_period_seconds: 'grace_period_seconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of seconds to wait between selecting a

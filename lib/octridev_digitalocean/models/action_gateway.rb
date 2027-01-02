@@ -151,8 +151,7 @@ module OctridevDigitalocean
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] 1-based page number of this response.
@@ -327,9 +326,9 @@ module OctridevDigitalocean
     HEALTH_WINDOW_TWENTY_FOUR_HOURS = 'HEALTH_WINDOW_TWENTY_FOUR_HOURS'
     HEALTH_WINDOW_SEVEN_DAYS = 'HEALTH_WINDOW_SEVEN_DAYS'
     HEALTH_WINDOW_THIRTY_DAYS = 'HEALTH_WINDOW_THIRTY_DAYS'
-    VALUES = [
-      'HEALTH_WINDOW_ONE_HOUR', 'HEALTH_WINDOW_TWENTY_FOUR_HOURS', 'HEALTH_WINDOW_SEVEN_DAYS',
-      'HEALTH_WINDOW_THIRTY_DAYS'
+    VALUES = %w[
+      HEALTH_WINDOW_ONE_HOUR HEALTH_WINDOW_TWENTY_FOUR_HOURS HEALTH_WINDOW_SEVEN_DAYS
+      HEALTH_WINDOW_THIRTY_DAYS
     ].freeze
     def self.from_value(value)
       value
@@ -519,7 +518,7 @@ module OctridevDigitalocean
     DIGITALOCEAN_OAUTH = 'digitalocean_oauth'
     PRIVATE_OAUTH = 'private_oauth'
     TEAM_API_KEY = 'team_api_key'
-    VALUES = ['digitalocean_oauth', 'private_oauth', 'team_api_key'].freeze
+    VALUES = %w[digitalocean_oauth private_oauth team_api_key].freeze
     def self.from_value(value)
       value
     end
@@ -530,7 +529,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     REVOKED = 'revoked'
     EXPIRED = 'expired'
-    VALUES = ['pending', 'active', 'revoked', 'expired'].freeze
+    VALUES = %w[pending active revoked expired].freeze
     def self.from_value(value)
       value
     end

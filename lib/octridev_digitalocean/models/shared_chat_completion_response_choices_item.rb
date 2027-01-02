@@ -121,7 +121,7 @@ module OctridevDigitalocean
     LENGTH = 'length'
     TOOL_CALLS = 'tool_calls'
     CONTENT_FILTER = 'content_filter'
-    VALUES = ['stop', 'length', 'tool_calls', 'content_filter'].freeze
+    VALUES = %w[stop length tool_calls content_filter].freeze
     def self.from_value(value)
       value
     end
@@ -204,7 +204,7 @@ module OctridevDigitalocean
     DEVELOPER = 'developer'
     USER = 'user'
     ASSISTANT = 'assistant'
-    VALUES = ['developer', 'user', 'assistant'].freeze
+    VALUES = %w[developer user assistant].freeze
     def self.from_value(value)
       value
     end
@@ -310,8 +310,7 @@ module OctridevDigitalocean
       arguments: 'arguments'
     }.freeze
     REQUIRED_FIELDS = %i[name arguments].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to call.
@@ -394,8 +393,7 @@ module OctridevDigitalocean
       arguments: 'arguments'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to call.
@@ -476,8 +474,7 @@ module OctridevDigitalocean
       bytes: 'bytes'
     }.freeze
     REQUIRED_FIELDS = %i[token logprob bytes].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[bytes].freeze
 
     attr_reader :bytes
@@ -567,7 +564,7 @@ module OctridevDigitalocean
     USER = 'user'
     ASSISTANT = 'assistant'
     TOOL = 'tool'
-    VALUES = ['system', 'developer', 'user', 'assistant', 'tool'].freeze
+    VALUES = %w[system developer user assistant tool].freeze
     def self.from_value(value)
       value
     end

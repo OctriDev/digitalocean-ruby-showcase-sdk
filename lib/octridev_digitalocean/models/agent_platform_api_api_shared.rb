@@ -125,8 +125,18 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :functions, :if_case, :k_value, :logging_config, :max_tokens, :model_provider_key,
-                :project_id, :route_created_by, :route_uuid, :temperature, :top_p, :vpc_uuid,
+    attr_reader :functions,
+                :if_case,
+                :k_value,
+                :logging_config,
+                :max_tokens,
+                :model_provider_key,
+                :project_id,
+                :route_created_by,
+                :route_uuid,
+                :temperature,
+                :top_p,
+                :vpc_uuid,
                 :workspace
     # @return [ApiAnthropicAPIKeyInfo] Anthropic API Key Info
     attr_reader :anthropic_api_key
@@ -285,8 +295,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :description, :name, :url, :uuid
@@ -367,8 +376,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique identifier of the saved model evaluation preset that
@@ -407,11 +415,15 @@ module OctridevDigitalocean
       user_uuid: 'user_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :actor_id, :actor_ip, :actor_uuid, :context_urn, :origin_application, :user_id,
+    attr_reader :actor_id,
+                :actor_ip,
+                :actor_uuid,
+                :context_urn,
+                :origin_application,
+                :user_id,
                 :user_uuid
 
     def initialize(**attributes)
@@ -440,10 +452,10 @@ module OctridevDigitalocean
     BATCH_JOB_PHASE_FAILED = 'BATCH_JOB_PHASE_FAILED'
     BATCH_JOB_PHASE_ERROR = 'BATCH_JOB_PHASE_ERROR'
     BATCH_JOB_PHASE_CANCELLED = 'BATCH_JOB_PHASE_CANCELLED'
-    VALUES = [
-      'BATCH_JOB_PHASE_UNKNOWN', 'BATCH_JOB_PHASE_PENDING', 'BATCH_JOB_PHASE_RUNNING',
-      'BATCH_JOB_PHASE_SUCCEEDED', 'BATCH_JOB_PHASE_FAILED', 'BATCH_JOB_PHASE_ERROR',
-      'BATCH_JOB_PHASE_CANCELLED'
+    VALUES = %w[
+      BATCH_JOB_PHASE_UNKNOWN BATCH_JOB_PHASE_PENDING BATCH_JOB_PHASE_RUNNING
+      BATCH_JOB_PHASE_SUCCEEDED BATCH_JOB_PHASE_FAILED BATCH_JOB_PHASE_ERROR
+      BATCH_JOB_PHASE_CANCELLED
     ].freeze
     def self.from_value(value)
       value
@@ -462,11 +474,14 @@ module OctridevDigitalocean
       starting_message: 'starting_message'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :allowed_domains, :button_background_color, :logo, :primary_color, :secondary_color,
+    attr_reader :allowed_domains,
+                :button_background_color,
+                :logo,
+                :primary_color,
+                :secondary_color,
                 :starting_message
     # @return [String] Name of chatbot
     attr_reader :name
@@ -498,8 +513,7 @@ module OctridevDigitalocean
       sdk: 'sdk'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :curl, :javascript, :python, :sdk
@@ -529,7 +543,7 @@ module OctridevDigitalocean
     DOMAIN = 'DOMAIN'
     SUBDOMAINS = 'SUBDOMAINS'
     SITEMAP = 'SITEMAP'
-    VALUES = ['UNKNOWN', 'SCOPED', 'PATH', 'DOMAIN', 'SUBDOMAINS', 'SITEMAP'].freeze
+    VALUES = %w[UNKNOWN SCOPED PATH DOMAIN SUBDOMAINS SITEMAP].freeze
     def self.from_value(value)
       value
     end
@@ -608,9 +622,9 @@ module OctridevDigitalocean
     GUARDRAIL_TYPE_JAILBREAK = 'GUARDRAIL_TYPE_JAILBREAK'
     GUARDRAIL_TYPE_SENSITIVE_DATA = 'GUARDRAIL_TYPE_SENSITIVE_DATA'
     GUARDRAIL_TYPE_CONTENT_MODERATION = 'GUARDRAIL_TYPE_CONTENT_MODERATION'
-    VALUES = [
-      'GUARDRAIL_TYPE_UNKNOWN', 'GUARDRAIL_TYPE_JAILBREAK', 'GUARDRAIL_TYPE_SENSITIVE_DATA',
-      'GUARDRAIL_TYPE_CONTENT_MODERATION'
+    VALUES = %w[
+      GUARDRAIL_TYPE_UNKNOWN GUARDRAIL_TYPE_JAILBREAK GUARDRAIL_TYPE_SENSITIVE_DATA
+      GUARDRAIL_TYPE_CONTENT_MODERATION
     ].freeze
     def self.from_value(value)
       value

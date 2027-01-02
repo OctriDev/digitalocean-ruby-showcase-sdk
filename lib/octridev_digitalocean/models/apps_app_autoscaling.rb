@@ -10,8 +10,7 @@ module OctridevDigitalocean
       percent: 'percent'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The average target CPU utilization for the component.
@@ -119,8 +118,7 @@ module OctridevDigitalocean
       per_instance: 'per_instance'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The target number of requests per second per instance for
@@ -151,8 +149,7 @@ module OctridevDigitalocean
       p95_milliseconds: 'p95_milliseconds'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The p95 target request duration in milliseconds for the

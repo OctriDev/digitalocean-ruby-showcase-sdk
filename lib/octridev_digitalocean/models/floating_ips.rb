@@ -13,8 +13,7 @@ module OctridevDigitalocean
       sizes: 'sizes'
     }.freeze
     REQUIRED_FIELDS = %i[name slug features available sizes].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The display name of the region. This will be a full name
@@ -112,8 +111,7 @@ module OctridevDigitalocean
       droplet_id: 'droplet_id'
     }.freeze
     REQUIRED_FIELDS = %i[droplet_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The ID of the Droplet that the floating IP will be
@@ -144,8 +142,7 @@ module OctridevDigitalocean
       project_id: 'project_id'
     }.freeze
     REQUIRED_FIELDS = %i[region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The slug identifier for the region the floating IP will be
@@ -253,18 +250,17 @@ module OctridevDigitalocean
 
   module FloatingIpDroplet
     def self.from_hash(hash)
-      begin
-        return Droplet.from_hash(hash)
-      rescue ::StandardError
-        return hash if hash.is_a?(::Hash)
+      Droplet.from_hash(hash)
+    rescue ::StandardError
+      return hash if hash.is_a?(::Hash)
 
-        raise
-      end
+      raise
     end
   end
 
   class FloatingIpList
     include ::Enumerable
+
     FIELDS = {
       floating_ips: 'floating_ips',
       links: 'links',

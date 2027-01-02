@@ -9,8 +9,7 @@ module OctridevDigitalocean
       first: 'first'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI of the first page of the results.
@@ -39,8 +38,7 @@ module OctridevDigitalocean
       last: 'last'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI of the last page of the results.
@@ -69,8 +67,7 @@ module OctridevDigitalocean
       next_: 'next'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI of the next page of the results.
@@ -99,8 +96,7 @@ module OctridevDigitalocean
       prev: 'prev'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI of the previous page of the results.

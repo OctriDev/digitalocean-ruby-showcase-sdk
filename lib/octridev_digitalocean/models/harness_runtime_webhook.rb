@@ -9,8 +9,7 @@ module OctridevDigitalocean
       execution_id: 'execution_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The queued (or deduped-existing) execution. Absent when the
@@ -124,7 +123,7 @@ module OctridevDigitalocean
     GITHUB = 'github'
     GITLAB = 'gitlab'
     CUSTOM = 'custom'
-    VALUES = ['github', 'gitlab', 'custom'].freeze
+    VALUES = %w[github gitlab custom].freeze
     def self.from_value(value)
       value
     end
@@ -174,7 +173,7 @@ module OctridevDigitalocean
     HMAC_SHA256 = 'hmac-sha256'
     PLAINTEXT = 'plaintext'
     DO_SIGNATURE_V1 = 'do-signature-v1'
-    VALUES = ['hmac-sha256', 'plaintext', 'do-signature-v1'].freeze
+    VALUES = %w[hmac-sha256 plaintext do-signature-v1].freeze
     def self.from_value(value)
       value
     end

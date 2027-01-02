@@ -60,8 +60,7 @@ module OctridevDigitalocean
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Street address line 1
@@ -213,9 +212,9 @@ module OctridevDigitalocean
     PAYMENT = 'Payment'
     REFUND = 'Refund'
     REVERSAL = 'Reversal'
-    VALUES = [
-      'ACHFailure', 'Adjustment', 'AttemptFailed', 'Chargeback', 'Credit', 'CreditExpiration',
-      'Invoice', 'Payment', 'Refund', 'Reversal'
+    VALUES = %w[
+      ACHFailure Adjustment AttemptFailed Chargeback Credit CreditExpiration
+      Invoice Payment Refund Reversal
     ].freeze
     def self.from_value(value)
       value
@@ -224,6 +223,7 @@ module OctridevDigitalocean
 
   class BillingHistoryResponse
     include ::Enumerable
+
     FIELDS = {
       billing_history: 'billing_history',
       links: 'links',
@@ -272,6 +272,7 @@ module OctridevDigitalocean
 
   class BillingInsights
     include ::Enumerable
+
     FIELDS = {
       data_points: 'data_points',
       total_items: 'total_items',
@@ -322,6 +323,7 @@ module OctridevDigitalocean
 
   class Invoice
     include ::Enumerable
+
     FIELDS = {
       invoice_items: 'invoice_items',
       links: 'links',
@@ -381,8 +383,7 @@ module OctridevDigitalocean
       project_name: 'project_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the product being billed in the invoice item.
@@ -440,8 +441,7 @@ module OctridevDigitalocean
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The UUID of the invoice. The canonical reference for the
@@ -480,6 +480,7 @@ module OctridevDigitalocean
 
   class Invoices
     include ::Enumerable
+
     FIELDS = {
       invoices: 'invoices',
       invoice_preview: 'invoice_preview',

@@ -40,7 +40,7 @@ module OctridevDigitalocean
   module AppEgressTypeSpec
     AUTOASSIGN = 'AUTOASSIGN'
     DEDICATED_IP = 'DEDICATED_IP'
-    VALUES = ['AUTOASSIGN', 'DEDICATED_IP'].freeze
+    VALUES = %w[AUTOASSIGN DEDICATED_IP].freeze
     def self.from_value(value)
       value
     end

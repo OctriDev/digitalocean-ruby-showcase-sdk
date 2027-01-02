@@ -12,8 +12,7 @@ module OctridevDigitalocean
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Basic auth username.

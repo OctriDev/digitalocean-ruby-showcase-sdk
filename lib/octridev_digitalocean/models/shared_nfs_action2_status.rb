@@ -8,7 +8,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'IN_PROGRESS'
     COMPLETED = 'COMPLETED'
     ACTION_FAILED = 'ACTION_FAILED'
-    VALUES = ['IN_PROGRESS', 'COMPLETED', 'ACTION_FAILED'].freeze
+    VALUES = %w[IN_PROGRESS COMPLETED ACTION_FAILED].freeze
     def self.from_value(value)
       value
     end
@@ -19,8 +19,7 @@ module OctridevDigitalocean
       pages: 'pages'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[pages].freeze
 
     attr_reader :pages
@@ -78,6 +77,7 @@ module OctridevDigitalocean
   module RegionsArray
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevDigitalocean::RegionSlug.from_value(item) }
     end
   end
@@ -170,6 +170,7 @@ module OctridevDigitalocean
   module TagsArray
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
@@ -185,8 +186,7 @@ module OctridevDigitalocean
       destructive_hint: 'destructiveHint'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[open_world_hint destructive_hint].freeze
 
     # @return [String] Human-readable tool title.
@@ -225,8 +225,7 @@ module OctridevDigitalocean
       cancel: 'cancel'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] A boolean value indicating that the garbage collection
@@ -262,8 +261,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A globally unique name for the container registry. Must be

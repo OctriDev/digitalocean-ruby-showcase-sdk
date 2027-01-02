@@ -113,7 +113,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'in-progress'
     COMPLETED = 'completed'
     ERRORED = 'errored'
-    VALUES = ['in-progress', 'completed', 'errored'].freeze
+    VALUES = %w[in-progress completed errored].freeze
     def self.from_value(value)
       value
     end
@@ -159,6 +159,7 @@ module OctridevDigitalocean
 
   class ReservedIpActions
     include ::Enumerable
+
     FIELDS = {
       actions: 'actions',
       links: 'links',
@@ -240,7 +241,7 @@ module OctridevDigitalocean
   module ReservedIpActionTypeType
     ASSIGN = 'assign'
     UNASSIGN = 'unassign'
-    VALUES = ['assign', 'unassign'].freeze
+    VALUES = %w[assign unassign].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
 

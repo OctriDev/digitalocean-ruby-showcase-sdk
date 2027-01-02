@@ -9,8 +9,7 @@ module OctridevDigitalocean
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Optional human-readable label stored on the checkpoint; ""
@@ -81,8 +80,7 @@ module OctridevDigitalocean
       timezone: 'timezone'
     }.freeze
     REQUIRED_FIELDS = %i[cron_expr timezone].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :cron_expr
@@ -117,8 +115,7 @@ module OctridevDigitalocean
       resume_on_topoff: 'resume_on_topoff'
     }.freeze
     REQUIRED_FIELDS = %i[name config_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :config_id
@@ -158,8 +155,7 @@ module OctridevDigitalocean
       source_oci_ref: 'source_oci_ref'
     }.freeze
     REQUIRED_FIELDS = %i[name base_template source_oci_ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :source_oci_ref

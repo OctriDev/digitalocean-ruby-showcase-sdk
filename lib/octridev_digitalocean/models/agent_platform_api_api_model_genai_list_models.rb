@@ -347,8 +347,7 @@ module OctridevDigitalocean
       prefer: 'prefer'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] One of: none, cheapest, fastest
@@ -379,8 +378,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Short task description
@@ -571,8 +569,7 @@ module OctridevDigitalocean
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String default value (for type="dropdown", e.g. "medium")
@@ -625,11 +622,11 @@ module OctridevDigitalocean
     MODEL_USECASE_AUDIO = 'MODEL_USECASE_AUDIO'
     MODEL_USECASE_RERANKING = 'MODEL_USECASE_RERANKING'
     MODEL_USECASE_TEXT = 'MODEL_USECASE_TEXT'
-    VALUES = [
-      'MODEL_USECASE_UNKNOWN', 'MODEL_USECASE_AGENT', 'MODEL_USECASE_FINETUNED',
-      'MODEL_USECASE_KNOWLEDGEBASE', 'MODEL_USECASE_GUARDRAIL', 'MODEL_USECASE_REASONING',
-      'MODEL_USECASE_SERVERLESS', 'MODEL_USECASE_EVALUATION_JUDGE', 'MODEL_USECASE_CODING',
-      'MODEL_USECASE_AUDIO', 'MODEL_USECASE_RERANKING', 'MODEL_USECASE_TEXT'
+    VALUES = %w[
+      MODEL_USECASE_UNKNOWN MODEL_USECASE_AGENT MODEL_USECASE_FINETUNED
+      MODEL_USECASE_KNOWLEDGEBASE MODEL_USECASE_GUARDRAIL MODEL_USECASE_REASONING
+      MODEL_USECASE_SERVERLESS MODEL_USECASE_EVALUATION_JUDGE MODEL_USECASE_CODING
+      MODEL_USECASE_AUDIO MODEL_USECASE_RERANKING MODEL_USECASE_TEXT
     ].freeze
     def self.from_value(value)
       value
@@ -644,8 +641,7 @@ module OctridevDigitalocean
       patch: 'patch'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Major version number

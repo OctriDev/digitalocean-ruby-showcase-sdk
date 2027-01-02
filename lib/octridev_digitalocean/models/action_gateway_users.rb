@@ -9,7 +9,7 @@ module OctridevDigitalocean
     USER_ID = 'user_id'
     SESSION_COUNT = 'session_count'
     CONNECTION_COUNT = 'connection_count'
-    VALUES = ['created_at', 'user_id', 'session_count', 'connection_count'].freeze
+    VALUES = %w[created_at user_id session_count connection_count].freeze
     def self.from_value(value)
       value
     end
@@ -18,7 +18,7 @@ module OctridevDigitalocean
   module UsersListSortDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end

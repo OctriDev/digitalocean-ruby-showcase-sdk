@@ -191,7 +191,7 @@ module OctridevDigitalocean
     RUNNING = 'running'
     SUCCEEDED = 'succeeded'
     FAILED = 'failed'
-    VALUES = ['pending', 'running', 'succeeded', 'failed'].freeze
+    VALUES = %w[pending running succeeded failed].freeze
     def self.from_value(value)
       value
     end
@@ -200,7 +200,7 @@ module OctridevDigitalocean
   module TriggerKind
     WEBHOOK = 'webhook'
     CRON = 'cron'
-    VALUES = ['webhook', 'cron'].freeze
+    VALUES = %w[webhook cron].freeze
     def self.from_value(value)
       value
     end
@@ -210,7 +210,7 @@ module OctridevDigitalocean
     NONE = 'none'
     EMAIL = 'email'
     SLACK = 'slack'
-    VALUES = ['none', 'email', 'slack'].freeze
+    VALUES = %w[none email slack].freeze
     def self.from_value(value)
       value
     end
@@ -314,7 +314,7 @@ module OctridevDigitalocean
   module TriggerSessionMode
     FRESH = 'fresh'
     REUSE = 'reuse'
-    VALUES = ['fresh', 'reuse'].freeze
+    VALUES = %w[fresh reuse].freeze
     def self.from_value(value)
       value
     end
@@ -323,7 +323,7 @@ module OctridevDigitalocean
   module TriggerStatus
     ACTIVE = 'active'
     PAUSED = 'paused'
-    VALUES = ['active', 'paused'].freeze
+    VALUES = %w[active paused].freeze
     def self.from_value(value)
       value
     end

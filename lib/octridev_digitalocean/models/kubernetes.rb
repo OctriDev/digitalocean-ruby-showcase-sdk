@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AvailableUpgrades
     include ::Enumerable
+
     FIELDS = {
       available_upgrade_versions: 'available_upgrade_versions'
     }.freeze
@@ -50,8 +51,7 @@ module OctridevDigitalocean
       allowed_addresses: 'allowed_addresses'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the control plane firewall is enabled.
@@ -85,8 +85,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the CoreDNS Cluster Proportional
@@ -189,8 +188,7 @@ module OctridevDigitalocean
       volume_snapshots: 'volume_snapshots'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] A list of IDs for associated load balancers to
@@ -228,8 +226,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the NFS CSI plugin is enabled.
@@ -260,8 +257,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the Peer-to-peer OCI registry component
@@ -293,8 +289,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the RDMA shared device plugin is
@@ -326,8 +321,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the routing-agent component is enabled.
@@ -361,8 +355,7 @@ module OctridevDigitalocean
       client_id: 'client_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether SSO authentication is enabled for the
@@ -434,8 +427,7 @@ module OctridevDigitalocean
       groups: 'groups'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The username for the cluster admin user.

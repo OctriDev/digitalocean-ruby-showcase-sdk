@@ -49,9 +49,9 @@ module OctridevDigitalocean
     EVALUATION_WINDOW_15_M = 'EVALUATION_WINDOW_15M'
     EVALUATION_WINDOW_30_M = 'EVALUATION_WINDOW_30M'
     EVALUATION_WINDOW_1_H = 'EVALUATION_WINDOW_1H'
-    VALUES = [
-      'EVALUATION_WINDOW_1M', 'EVALUATION_WINDOW_5M', 'EVALUATION_WINDOW_10M', 'EVALUATION_WINDOW_15M',
-      'EVALUATION_WINDOW_30M', 'EVALUATION_WINDOW_1H'
+    VALUES = %w[
+      EVALUATION_WINDOW_1M EVALUATION_WINDOW_5M EVALUATION_WINDOW_10M EVALUATION_WINDOW_15M
+      EVALUATION_WINDOW_30M EVALUATION_WINDOW_1H
     ].freeze
     def self.from_value(value)
       value
@@ -133,7 +133,7 @@ module OctridevDigitalocean
   module AlertInstanceSeverity
     WARNING = 'warning'
     CRITICAL = 'critical'
-    VALUES = ['warning', 'critical'].freeze
+    VALUES = %w[warning critical].freeze
     def self.from_value(value)
       value
     end
@@ -142,7 +142,7 @@ module OctridevDigitalocean
   module AlertInstanceStatus
     ACTIVE = 'active'
     RESOLVED = 'resolved'
-    VALUES = ['active', 'resolved'].freeze
+    VALUES = %w[active resolved].freeze
     def self.from_value(value)
       value
     end
@@ -240,7 +240,7 @@ module OctridevDigitalocean
   module AlertRuleStatus
     ALERT_RULE_STATUS_ACTIVE = 'ALERT_RULE_STATUS_ACTIVE'
     ALERT_RULE_STATUS_PAUSED = 'ALERT_RULE_STATUS_PAUSED'
-    VALUES = ['ALERT_RULE_STATUS_ACTIVE', 'ALERT_RULE_STATUS_PAUSED'].freeze
+    VALUES = %w[ALERT_RULE_STATUS_ACTIVE ALERT_RULE_STATUS_PAUSED].freeze
     def self.from_value(value)
       value
     end
@@ -404,7 +404,7 @@ module OctridevDigitalocean
   module AlertRuleRequestStatus
     ALERT_RULE_STATUS_ACTIVE = 'ALERT_RULE_STATUS_ACTIVE'
     ALERT_RULE_STATUS_PAUSED = 'ALERT_RULE_STATUS_PAUSED'
-    VALUES = ['ALERT_RULE_STATUS_ACTIVE', 'ALERT_RULE_STATUS_PAUSED'].freeze
+    VALUES = %w[ALERT_RULE_STATUS_ACTIVE ALERT_RULE_STATUS_PAUSED].freeze
     def self.from_value(value)
       value
     end
@@ -522,9 +522,9 @@ module OctridevDigitalocean
     RE_ALERT_DURATION_1_H = 'RE_ALERT_DURATION_1H'
     RE_ALERT_DURATION_4_H = 'RE_ALERT_DURATION_4H'
     RE_ALERT_DURATION_NEVER = 'RE_ALERT_DURATION_NEVER'
-    VALUES = [
-      'RE_ALERT_DURATION_30M', 'RE_ALERT_DURATION_1H', 'RE_ALERT_DURATION_4H',
-      'RE_ALERT_DURATION_NEVER'
+    VALUES = %w[
+      RE_ALERT_DURATION_30M RE_ALERT_DURATION_1H RE_ALERT_DURATION_4H
+      RE_ALERT_DURATION_NEVER
     ].freeze
     def self.from_value(value)
       value
@@ -585,10 +585,10 @@ module OctridevDigitalocean
     THRESHOLD_OPERATOR_GREATER_THAN = 'THRESHOLD_OPERATOR_GREATER_THAN'
     THRESHOLD_OPERATOR_GREATER_THAN_OR_EQUAL = 'THRESHOLD_OPERATOR_GREATER_THAN_OR_EQUAL'
     THRESHOLD_OPERATOR_NOT_EQUAL = 'THRESHOLD_OPERATOR_NOT_EQUAL'
-    VALUES = [
-      'THRESHOLD_OPERATOR_EQUAL', 'THRESHOLD_OPERATOR_LESS_THAN_OR_EQUAL',
-      'THRESHOLD_OPERATOR_LESS_THAN', 'THRESHOLD_OPERATOR_GREATER_THAN',
-      'THRESHOLD_OPERATOR_GREATER_THAN_OR_EQUAL', 'THRESHOLD_OPERATOR_NOT_EQUAL'
+    VALUES = %w[
+      THRESHOLD_OPERATOR_EQUAL THRESHOLD_OPERATOR_LESS_THAN_OR_EQUAL
+      THRESHOLD_OPERATOR_LESS_THAN THRESHOLD_OPERATOR_GREATER_THAN
+      THRESHOLD_OPERATOR_GREATER_THAN_OR_EQUAL THRESHOLD_OPERATOR_NOT_EQUAL
     ].freeze
     def self.from_value(value)
       value

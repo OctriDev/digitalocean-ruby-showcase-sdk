@@ -57,7 +57,7 @@ module OctridevDigitalocean
   module HealthMetricsDataStatus
     HEALTH_DATA_STATUS_AVAILABLE = 'HEALTH_DATA_STATUS_AVAILABLE'
     HEALTH_DATA_STATUS_NO_DATA = 'HEALTH_DATA_STATUS_NO_DATA'
-    VALUES = ['HEALTH_DATA_STATUS_AVAILABLE', 'HEALTH_DATA_STATUS_NO_DATA'].freeze
+    VALUES = %w[HEALTH_DATA_STATUS_AVAILABLE HEALTH_DATA_STATUS_NO_DATA].freeze
     def self.from_value(value)
       value
     end

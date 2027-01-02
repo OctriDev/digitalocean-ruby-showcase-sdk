@@ -76,7 +76,7 @@ module OctridevDigitalocean
     DEFAULT = 'DEFAULT'
     PRIMARY = 'PRIMARY'
     ALIAS = 'ALIAS'
-    VALUES = ['UNSPECIFIED', 'DEFAULT', 'PRIMARY', 'ALIAS'].freeze
+    VALUES = %w[UNSPECIFIED DEFAULT PRIMARY ALIAS].freeze
     def self.from_value(value)
       value
     end
@@ -88,8 +88,7 @@ module OctridevDigitalocean
       txt_value: 'txt_value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :txt_name, :txt_value

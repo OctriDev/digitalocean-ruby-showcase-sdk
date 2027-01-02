@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class GetImageActionsResponse
     include ::Enumerable
+
     FIELDS = {
       actions: 'actions',
       links: 'links',
@@ -87,7 +88,7 @@ module OctridevDigitalocean
   module ImageActionBaseType
     CONVERT = 'convert'
     TRANSFER = 'transfer'
-    VALUES = ['convert', 'transfer'].freeze
+    VALUES = %w[convert transfer].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
 

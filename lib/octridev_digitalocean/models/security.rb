@@ -11,8 +11,7 @@ module OctridevDigitalocean
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The URN for the affected resource.
@@ -42,6 +41,7 @@ module OctridevDigitalocean
 
   class AffectedResources
     include ::Enumerable
+
     FIELDS = {
       affected_resources: 'affected_resources'
     }.freeze
@@ -120,8 +120,7 @@ module OctridevDigitalocean
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :step, :title, :description
@@ -259,7 +258,7 @@ module OctridevDigitalocean
     HIGH = 'HIGH'
     MEDIUM = 'MEDIUM'
     LOW = 'LOW'
-    VALUES = ['CRITICAL', 'HIGH', 'MEDIUM', 'LOW'].freeze
+    VALUES = %w[CRITICAL HIGH MEDIUM LOW].freeze
     def self.from_value(value)
       value
     end
@@ -271,7 +270,7 @@ module OctridevDigitalocean
     FAILED = 'FAILED'
     CSPM_NOT_ENABLED = 'CSPM_NOT_ENABLED'
     SCAN_NOT_RUN = 'SCAN_NOT_RUN'
-    VALUES = ['IN_PROGRESS', 'COMPLETED', 'FAILED', 'CSPM_NOT_ENABLED', 'SCAN_NOT_RUN'].freeze
+    VALUES = %w[IN_PROGRESS COMPLETED FAILED CSPM_NOT_ENABLED SCAN_NOT_RUN].freeze
     def self.from_value(value)
       value
     end
@@ -311,6 +310,7 @@ module OctridevDigitalocean
 
   class Scans
     include ::Enumerable
+
     FIELDS = {
       scans: 'scans',
       links: 'links',
@@ -360,7 +360,7 @@ module OctridevDigitalocean
     MEDIUM = 'MEDIUM'
     HIGH = 'HIGH'
     CRITICAL = 'CRITICAL'
-    VALUES = ['LOW', 'MEDIUM', 'HIGH', 'CRITICAL'].freeze
+    VALUES = %w[LOW MEDIUM HIGH CRITICAL].freeze
     def self.from_value(value)
       value
     end
@@ -444,8 +444,7 @@ module OctridevDigitalocean
       resource_type: 'resource_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unique identifier for the suppressed resource.
@@ -484,8 +483,7 @@ module OctridevDigitalocean
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :page, :pages, :total
@@ -516,8 +514,7 @@ module OctridevDigitalocean
       last: 'last'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :first, :prev, :next_, :last
@@ -617,8 +614,7 @@ module OctridevDigitalocean
       tier_coverage: 'tier_coverage'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :tier_coverage

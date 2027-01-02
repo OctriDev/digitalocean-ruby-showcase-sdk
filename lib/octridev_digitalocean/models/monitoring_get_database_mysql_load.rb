@@ -56,8 +56,7 @@ module OctridevDigitalocean
       values: 'values'
     }.freeze
     REQUIRED_FIELDS = %i[metric values].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] An object containing the metric's labels. These labels are
@@ -91,7 +90,7 @@ module OctridevDigitalocean
     AVG = 'avg'
     MAX = 'max'
     MIN = 'min'
-    VALUES = ['avg', 'max', 'min'].freeze
+    VALUES = %w[avg max min].freeze
     def self.from_value(value)
       value
     end
@@ -100,7 +99,7 @@ module OctridevDigitalocean
   module MonitoringGetDatabaseMysqlLoadAggregate
     AVG = 'avg'
     MAX = 'max'
-    VALUES = ['avg', 'max'].freeze
+    VALUES = %w[avg max].freeze
     def self.from_value(value)
       value
     end
@@ -110,7 +109,7 @@ module OctridevDigitalocean
     LOAD1 = 'load1'
     LOAD5 = 'load5'
     LOAD15 = 'load15'
-    VALUES = ['load1', 'load5', 'load15'].freeze
+    VALUES = %w[load1 load5 load15].freeze
     def self.from_value(value)
       value
     end
@@ -121,7 +120,7 @@ module OctridevDigitalocean
     INSERT = 'insert'
     UPDATE = 'update'
     DELETE = 'delete'
-    VALUES = ['select', 'insert', 'update', 'delete'].freeze
+    VALUES = %w[select insert update delete].freeze
     def self.from_value(value)
       value
     end
@@ -132,7 +131,7 @@ module OctridevDigitalocean
     FETCH = 'fetch'
     UPDATE = 'update'
     DELETE = 'delete'
-    VALUES = ['insert', 'fetch', 'update', 'delete'].freeze
+    VALUES = %w[insert fetch update delete].freeze
     def self.from_value(value)
       value
     end
@@ -141,7 +140,7 @@ module OctridevDigitalocean
   module MonitoringGetDropletBandwidthMetricsDirection
     INBOUND = 'inbound'
     OUTBOUND = 'outbound'
-    VALUES = ['inbound', 'outbound'].freeze
+    VALUES = %w[inbound outbound].freeze
     def self.from_value(value)
       value
     end
@@ -150,7 +149,7 @@ module OctridevDigitalocean
   module MonitoringGetDropletBandwidthMetricsInterface
     PRIVATE = 'private'
     PUBLIC = 'public'
-    VALUES = ['private', 'public'].freeze
+    VALUES = %w[private public].freeze
     def self.from_value(value)
       value
     end
@@ -158,6 +157,7 @@ module OctridevDigitalocean
 
   class MonitoringListAlertPolicyResponse
     include ::Enumerable
+
     FIELDS = {
       policies: 'policies',
       links: 'links',
@@ -204,6 +204,7 @@ module OctridevDigitalocean
 
   class MonitoringListDestinations
     include ::Enumerable
+
     FIELDS = {
       destinations: 'destinations'
     }.freeze
@@ -248,8 +249,7 @@ module OctridevDigitalocean
       password: 'password'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :username, :password
@@ -335,8 +335,7 @@ module OctridevDigitalocean
       retention_days: 'retention_days'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A unique identifier for a configuration.
@@ -378,8 +377,7 @@ module OctridevDigitalocean
       password: 'password'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :username, :password
@@ -457,8 +455,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[urn].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The uniform resource name (URN) for the resource in the
@@ -561,8 +558,7 @@ module OctridevDigitalocean
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[channel url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Slack channel to notify of an alert trigger.

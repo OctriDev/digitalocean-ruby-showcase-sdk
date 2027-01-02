@@ -11,8 +11,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Agent id
@@ -163,8 +162,7 @@ module OctridevDigitalocean
       output_schema: 'output_schema'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Agent id
@@ -282,8 +280,12 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :agent_log_insights_enabled, :model_router_uuid, :provide_citations, :reasoning_effort,
-                :router_preset_slug, :thinking_token_budget
+    attr_reader :agent_log_insights_enabled,
+                :model_router_uuid,
+                :provide_citations,
+                :reasoning_effort,
+                :router_preset_slug,
+                :thinking_token_budget
     # @return [Array_of_String] Optional list of allowed domains for the chatbot -
     #   Must use fully qualified domain name (FQDN) such as example.com
     attr_reader :allowed_domains
@@ -410,8 +412,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Anthropic API key

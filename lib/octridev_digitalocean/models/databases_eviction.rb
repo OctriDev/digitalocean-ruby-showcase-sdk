@@ -11,8 +11,8 @@ module OctridevDigitalocean
     VOLATILE_LRU = 'volatile_lru'
     VOLATILE_RANDOM = 'volatile_random'
     VOLATILE_TTL = 'volatile_ttl'
-    VALUES = [
-      'noeviction', 'allkeys_lru', 'allkeys_random', 'volatile_lru', 'volatile_random', 'volatile_ttl'
+    VALUES = %w[
+      noeviction allkeys_lru allkeys_random volatile_lru volatile_random volatile_ttl
     ].freeze
     def self.from_value(value)
       value

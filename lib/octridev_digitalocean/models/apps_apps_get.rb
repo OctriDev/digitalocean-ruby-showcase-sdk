@@ -9,8 +9,7 @@ module OctridevDigitalocean
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A websocket URL that allows sending/receiving console input
@@ -82,7 +81,7 @@ module OctridevDigitalocean
     RUN = 'RUN'
     RUN_RESTARTED = 'RUN_RESTARTED'
     AUTOSCALE_EVENT = 'AUTOSCALE_EVENT'
-    VALUES = ['UNSPECIFIED', 'BUILD', 'DEPLOY', 'RUN', 'RUN_RESTARTED', 'AUTOSCALE_EVENT'].freeze
+    VALUES = %w[UNSPECIFIED BUILD DEPLOY RUN RUN_RESTARTED AUTOSCALE_EVENT].freeze
     def self.from_value(value)
       value
     end
@@ -90,13 +89,13 @@ module OctridevDigitalocean
 
   class AppsGetLogsResponse
     include ::Enumerable
+
     FIELDS = {
       historic_urls: 'historic_urls',
       live_url: 'live_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :historic_urls

@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllCdnEndpoints
     include ::Enumerable
+
     FIELDS = {
       endpoints: 'endpoints',
       links: 'links',
@@ -115,9 +116,9 @@ module OctridevDigitalocean
     V_60 = 60
     V_600 = 600
     V_3600 = 3600
-    V_86400 = 86400
-    V_604800 = 604800
-    VALUES = [60, 600, 3600, 86400, 604800].freeze
+    V_86400 = 86_400
+    V_604800 = 604_800
+    VALUES = [60, 600, 3600, 86_400, 604_800].freeze
     def self.from_value(value)
       value
     end
@@ -175,9 +176,9 @@ module OctridevDigitalocean
     V_60 = 60
     V_600 = 600
     V_3600 = 3600
-    V_86400 = 86400
-    V_604800 = 604800
-    VALUES = [60, 600, 3600, 86400, 604800].freeze
+    V_86400 = 86_400
+    V_604800 = 604_800
+    VALUES = [60, 600, 3600, 86_400, 604_800].freeze
     def self.from_value(value)
       value
     end
@@ -220,8 +221,7 @@ module OctridevDigitalocean
       files: 'files'
     }.freeze
     REQUIRED_FIELDS = %i[files].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of strings containing the path to the
@@ -293,9 +293,9 @@ module OctridevDigitalocean
     V_60 = 60
     V_600 = 600
     V_3600 = 3600
-    V_86400 = 86400
-    V_604800 = 604800
-    VALUES = [60, 600, 3600, 86400, 604800].freeze
+    V_86400 = 86_400
+    V_604800 = 604_800
+    VALUES = [60, 600, 3600, 86_400, 604_800].freeze
     def self.from_value(value)
       value
     end

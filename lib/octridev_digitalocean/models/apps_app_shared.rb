@@ -63,9 +63,22 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :active_deployment, :created_at, :default_ingress, :domains, :id,
-                :in_progress_deployment, :last_deployment_created_at, :live_domain, :live_url,
-                :live_url_base, :owner_uuid, :region, :tier_slug, :updated_at, :dedicated_ips, :vpc
+    attr_reader :active_deployment,
+                :created_at,
+                :default_ingress,
+                :domains,
+                :id,
+                :in_progress_deployment,
+                :last_deployment_created_at,
+                :live_domain,
+                :live_url,
+                :live_url_base,
+                :owner_uuid,
+                :region,
+                :tier_slug,
+                :updated_at,
+                :dedicated_ips,
+                :vpc
     # @return [AppsDeployment] The most recent pending deployment. For CreateApp
     #   and UpdateApp transactions this is guaranteed to reflect the associated
     #   deployment.
@@ -160,7 +173,7 @@ module OctridevDigitalocean
     KAFKA = 'KAFKA'
     OPENSEARCH = 'OPENSEARCH'
     VALKEY = 'VALKEY'
-    VALUES = ['UNSET', 'MYSQL', 'PG', 'REDIS', 'MONGODB', 'KAFKA', 'OPENSEARCH', 'VALKEY'].freeze
+    VALUES = %w[UNSET MYSQL PG REDIS MONGODB KAFKA OPENSEARCH VALKEY].freeze
     def self.from_value(value)
       value
     end
@@ -263,7 +276,7 @@ module OctridevDigitalocean
     SUCCEEDED = 'SUCCEEDED'
     FAILED = 'FAILED'
     CANCELED = 'CANCELED'
-    VALUES = ['UNKNOWN', 'PENDING', 'IN_PROGRESS', 'SUCCEEDED', 'FAILED', 'CANCELED'].freeze
+    VALUES = %w[UNKNOWN PENDING IN_PROGRESS SUCCEEDED FAILED CANCELED].freeze
     def self.from_value(value)
       value
     end
@@ -273,7 +286,7 @@ module OctridevDigitalocean
     UNKNOWN = 'UNKNOWN'
     DEPLOYMENT = 'DEPLOYMENT'
     AUTOSCALING = 'AUTOSCALING'
-    VALUES = ['UNKNOWN', 'DEPLOYMENT', 'AUTOSCALING'].freeze
+    VALUES = %w[UNKNOWN DEPLOYMENT AUTOSCALING].freeze
     def self.from_value(value)
       value
     end
@@ -281,6 +294,7 @@ module OctridevDigitalocean
 
   class AppEvents
     include ::Enumerable
+
     FIELDS = {
       events: 'events',
       links: 'links'
@@ -370,7 +384,7 @@ module OctridevDigitalocean
     SERVICE = 'SERVICE'
     WORKER = 'WORKER'
     JOB = 'JOB'
-    VALUES = ['SERVICE', 'WORKER', 'JOB'].freeze
+    VALUES = %w[SERVICE WORKER JOB].freeze
     def self.from_value(value)
       value
     end
@@ -378,6 +392,7 @@ module OctridevDigitalocean
 
   class AppInstances
     include ::Enumerable
+
     FIELDS = {
       instances: 'instances'
     }.freeze
@@ -423,8 +438,7 @@ module OctridevDigitalocean
       offline_page_url: 'offline_page_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether maintenance mode should be enabled for
@@ -542,10 +556,10 @@ module OctridevDigitalocean
     REGION_CONFLICT = 'region_conflict'
     STATIC_SITE_REQUIRES_REBUILD = 'static_site_requires_rebuild'
     IMAGE_SOURCE_MISSING_DIGEST = 'image_source_missing_digest'
-    VALUES = [
-      'incompatible_phase', 'incompatible_result', 'exceeded_revision_limit', 'app_pinned',
-      'database_config_conflict', 'region_conflict', 'static_site_requires_rebuild',
-      'image_source_missing_digest'
+    VALUES = %w[
+      incompatible_phase incompatible_result exceeded_revision_limit app_pinned
+      database_config_conflict region_conflict static_site_requires_rebuild
+      image_source_missing_digest
     ].freeze
     def self.from_value(value)
       value
@@ -558,8 +572,7 @@ module OctridevDigitalocean
       preserve_path_prefix: 'preserve_path_prefix'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] (Deprecated - Use Ingress Rules instead). An HTTP path

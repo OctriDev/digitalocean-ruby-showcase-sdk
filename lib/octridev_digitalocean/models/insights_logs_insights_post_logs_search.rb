@@ -50,7 +50,7 @@ module OctridevDigitalocean
   module LogsFieldRefScope
     FIELD_SCOPE_RESOURCE = 'FIELD_SCOPE_RESOURCE'
     FIELD_SCOPE_ATTRIBUTES = 'FIELD_SCOPE_ATTRIBUTES'
-    VALUES = ['FIELD_SCOPE_RESOURCE', 'FIELD_SCOPE_ATTRIBUTES'].freeze
+    VALUES = %w[FIELD_SCOPE_RESOURCE FIELD_SCOPE_ATTRIBUTES].freeze
     def self.from_value(value)
       value
     end
@@ -111,9 +111,9 @@ module OctridevDigitalocean
     FILTER_OPERATOR_EXISTS = 'FILTER_OPERATOR_EXISTS'
     FILTER_OPERATOR_GTE = 'FILTER_OPERATOR_GTE'
     FILTER_OPERATOR_LTE = 'FILTER_OPERATOR_LTE'
-    VALUES = [
-      'FILTER_OPERATOR_EQ', 'FILTER_OPERATOR_NEQ', 'FILTER_OPERATOR_IN', 'FILTER_OPERATOR_EXISTS',
-      'FILTER_OPERATOR_GTE', 'FILTER_OPERATOR_LTE'
+    VALUES = %w[
+      FILTER_OPERATOR_EQ FILTER_OPERATOR_NEQ FILTER_OPERATOR_IN FILTER_OPERATOR_EXISTS
+      FILTER_OPERATOR_GTE FILTER_OPERATOR_LTE
     ].freeze
     def self.from_value(value)
       value
@@ -190,8 +190,7 @@ module OctridevDigitalocean
       query: 'query'
     }.freeze
     REQUIRED_FIELDS = %i[query].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The search string.
@@ -278,8 +277,7 @@ module OctridevDigitalocean
       values: 'values'
     }.freeze
     REQUIRED_FIELDS = %i[values].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :values
@@ -307,8 +305,7 @@ module OctridevDigitalocean
       values: 'values'
     }.freeze
     REQUIRED_FIELDS = %i[values].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :values
@@ -473,7 +470,7 @@ module OctridevDigitalocean
   module LogsOrderByDirection
     SORT_DIRECTION_ASC = 'SORT_DIRECTION_ASC'
     SORT_DIRECTION_DESC = 'SORT_DIRECTION_DESC'
-    VALUES = ['SORT_DIRECTION_ASC', 'SORT_DIRECTION_DESC'].freeze
+    VALUES = %w[SORT_DIRECTION_ASC SORT_DIRECTION_DESC].freeze
     def self.from_value(value)
       value
     end
@@ -487,8 +484,7 @@ module OctridevDigitalocean
       cursor: 'cursor'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Maximum number of results to return. Defaults to 100 and
@@ -522,8 +518,7 @@ module OctridevDigitalocean
       next_cursor: 'next_cursor'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether more results are available.

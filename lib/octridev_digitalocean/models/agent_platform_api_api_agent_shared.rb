@@ -10,8 +10,7 @@ module OctridevDigitalocean
       api_key: 'api_key'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Api key
@@ -88,8 +87,7 @@ module OctridevDigitalocean
       agent_chatbot_identifier: 'agent_chatbot_identifier'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Agent chatbot identifier
@@ -122,8 +120,7 @@ module OctridevDigitalocean
       route_name: 'route_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the child agent
@@ -224,8 +221,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Description of the function
@@ -284,8 +280,19 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :agent_uuid, :created_at, :default_response, :description, :guardrail_uuid,
-                :is_attached, :is_default, :metadata, :name, :priority, :type, :updated_at, :uuid
+    attr_reader :agent_uuid,
+                :created_at,
+                :default_response,
+                :description,
+                :guardrail_uuid,
+                :is_attached,
+                :is_default,
+                :metadata,
+                :name,
+                :priority,
+                :type,
+                :updated_at,
+                :uuid
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -311,8 +318,7 @@ module OctridevDigitalocean
       priority: 'priority'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Guardrail uuid
@@ -347,8 +353,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the guardrail is deleted
@@ -385,8 +390,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Deletet at date / time

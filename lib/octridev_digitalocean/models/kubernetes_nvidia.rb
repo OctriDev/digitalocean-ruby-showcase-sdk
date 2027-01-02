@@ -12,8 +12,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the Nvidia GPU Device Plugin is enabled.
@@ -44,8 +43,7 @@ module OctridevDigitalocean
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Indicates whether the NVIDIA GPU DRA Driver is enabled.

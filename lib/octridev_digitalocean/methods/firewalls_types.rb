@@ -11,8 +11,7 @@ module OctridevDigitalocean
           droplet_ids: 'droplet_ids'
         }.freeze
         REQUIRED_FIELDS = %i[droplet_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array containing the IDs of the Droplets to be
@@ -42,8 +41,7 @@ module OctridevDigitalocean
           droplet_ids: 'droplet_ids'
         }.freeze
         REQUIRED_FIELDS = %i[droplet_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_Integer] An array containing the IDs of the Droplets to be

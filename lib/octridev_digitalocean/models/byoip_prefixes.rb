@@ -11,8 +11,7 @@ module OctridevDigitalocean
       note: 'note'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the validation
@@ -108,8 +107,7 @@ module OctridevDigitalocean
       signature: 'signature'
     }.freeze
     REQUIRED_FIELDS = %i[prefix region signature].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The IP prefix in CIDR notation to bring
@@ -144,8 +142,7 @@ module OctridevDigitalocean
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the BYOIP prefix
@@ -207,6 +204,7 @@ module OctridevDigitalocean
 
   class ByoipPrefixList
     include ::Enumerable
+
     FIELDS = {
       byoip_prefixes: 'byoip_prefixes',
       links: 'links',
@@ -253,6 +251,7 @@ module OctridevDigitalocean
 
   class ByoipPrefixListResources
     include ::Enumerable
+
     FIELDS = {
       ips: 'ips',
       links: 'links',
@@ -345,8 +344,7 @@ module OctridevDigitalocean
       advertise: 'advertise'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the BYOIP prefix should be advertised

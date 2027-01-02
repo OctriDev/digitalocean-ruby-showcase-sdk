@@ -7,6 +7,7 @@ module OctridevDigitalocean
   # One page of matching providers.
   class SearchProvidersResponse
     include ::Enumerable
+
     FIELDS = {
       providers: 'providers',
       next_page_token: 'next_page_token'
@@ -53,6 +54,7 @@ module OctridevDigitalocean
   # One page of matching sessions.
   class SearchSessionsResponse
     include ::Enumerable
+
     FIELDS = {
       sessions: 'sessions',
       next_page_token: 'next_page_token'
@@ -99,6 +101,7 @@ module OctridevDigitalocean
   # One page of matching toolbelts.
   class SearchToolbeltsResponse
     include ::Enumerable
+
     FIELDS = {
       toolbelts: 'toolbelts',
       next_page_token: 'next_page_token'
@@ -145,6 +148,7 @@ module OctridevDigitalocean
   # One page of matching tools.
   class SearchToolsResponse
     include ::Enumerable
+
     FIELDS = {
       tools: 'tools',
       next_page_token: 'next_page_token'

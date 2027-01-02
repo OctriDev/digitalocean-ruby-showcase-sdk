@@ -163,6 +163,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :invoices) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -186,10 +187,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :invoices) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << InvoicesListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -264,6 +267,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :invoice_items) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -289,10 +293,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :invoice_items) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << InvoicesGetByUuidPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -490,6 +496,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :data_points) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -519,10 +526,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :data_points) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << BillingInsightsListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

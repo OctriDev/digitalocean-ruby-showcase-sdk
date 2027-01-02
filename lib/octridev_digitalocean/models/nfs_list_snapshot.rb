@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class NfsSnapshotListResponse
     include ::Enumerable
+
     FIELDS = {
       snapshots: 'snapshots'
     }.freeze
@@ -102,7 +103,7 @@ module OctridevDigitalocean
     ACTIVE = 'ACTIVE'
     FAILED = 'FAILED'
     DELETED = 'DELETED'
-    VALUES = ['UNKNOWN', 'CREATING', 'ACTIVE', 'FAILED', 'DELETED'].freeze
+    VALUES = %w[UNKNOWN CREATING ACTIVE FAILED DELETED].freeze
     def self.from_value(value)
       value
     end

@@ -173,9 +173,9 @@ module OctridevDigitalocean
     DELETE_CUSTOM_MODEL_STATUS_UNSPECIFIED = 'DELETE_CUSTOM_MODEL_STATUS_UNSPECIFIED'
     DELETE_CUSTOM_MODEL_STATUS_SUCCESS = 'DELETE_CUSTOM_MODEL_STATUS_SUCCESS'
     DELETE_CUSTOM_MODEL_STATUS_FAIL = 'DELETE_CUSTOM_MODEL_STATUS_FAIL'
-    VALUES = [
-      'DELETE_CUSTOM_MODEL_STATUS_UNSPECIFIED', 'DELETE_CUSTOM_MODEL_STATUS_SUCCESS',
-      'DELETE_CUSTOM_MODEL_STATUS_FAIL'
+    VALUES = %w[
+      DELETE_CUSTOM_MODEL_STATUS_UNSPECIFIED DELETE_CUSTOM_MODEL_STATUS_SUCCESS
+      DELETE_CUSTOM_MODEL_STATUS_FAIL
     ].freeze
     def self.from_value(value)
       value
@@ -217,8 +217,7 @@ module OctridevDigitalocean
       knowledge_base_uuid: 'knowledge_base_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Data source id
@@ -250,8 +249,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The id of the deleted knowledge base
@@ -375,9 +373,9 @@ module OctridevDigitalocean
     DELETE_MODEL_EVALUATION_RUN_STATUS_UNSPECIFIED = 'DELETE_MODEL_EVALUATION_RUN_STATUS_UNSPECIFIED'
     DELETE_MODEL_EVALUATION_RUN_STATUS_SUCCESS = 'DELETE_MODEL_EVALUATION_RUN_STATUS_SUCCESS'
     DELETE_MODEL_EVALUATION_RUN_STATUS_FAIL = 'DELETE_MODEL_EVALUATION_RUN_STATUS_FAIL'
-    VALUES = [
-      'DELETE_MODEL_EVALUATION_RUN_STATUS_UNSPECIFIED', 'DELETE_MODEL_EVALUATION_RUN_STATUS_SUCCESS',
-      'DELETE_MODEL_EVALUATION_RUN_STATUS_FAIL'
+    VALUES = %w[
+      DELETE_MODEL_EVALUATION_RUN_STATUS_UNSPECIFIED DELETE_MODEL_EVALUATION_RUN_STATUS_SUCCESS
+      DELETE_MODEL_EVALUATION_RUN_STATUS_FAIL
     ].freeze
     def self.from_value(value)
       value
@@ -390,8 +388,7 @@ module OctridevDigitalocean
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The id of the deleted model router
@@ -455,8 +452,7 @@ module OctridevDigitalocean
       scenario_set_uuid: 'scenario_set_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] UUID of the deleted scenario set.
@@ -519,8 +515,7 @@ module OctridevDigitalocean
       run_uuid: 'run_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] UUID of the deleted run.
@@ -549,8 +544,7 @@ module OctridevDigitalocean
       workspace_uuid: 'workspace_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Workspace

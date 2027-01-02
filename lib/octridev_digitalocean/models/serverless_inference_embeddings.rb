@@ -54,7 +54,7 @@ module OctridevDigitalocean
   module EmbeddingsRequestEncodingFormat
     FLOAT = 'float'
     BASE64 = 'base64'
-    VALUES = ['float', 'base64'].freeze
+    VALUES = %w[float base64].freeze
     def self.from_value(value)
       value
     end
@@ -126,8 +126,7 @@ module OctridevDigitalocean
       total_tokens: 'total_tokens'
     }.freeze
     REQUIRED_FIELDS = %i[prompt_tokens total_tokens].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of input tokens used for the embedding.

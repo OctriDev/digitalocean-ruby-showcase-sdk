@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllClusters
     include ::Enumerable
+
     FIELDS = {
       kubernetes_clusters: 'kubernetes_clusters',
       links: 'links',
@@ -52,6 +53,7 @@ module OctridevDigitalocean
 
   class AllNodePools
     include ::Enumerable
+
     FIELDS = {
       node_pools: 'node_pools'
     }.freeze

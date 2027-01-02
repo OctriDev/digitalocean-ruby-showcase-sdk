@@ -42,6 +42,7 @@ module OctridevDigitalocean
 
   class StatusMessagesResponse
     include ::Enumerable
+
     FIELDS = {
       messages: 'messages'
     }.freeze

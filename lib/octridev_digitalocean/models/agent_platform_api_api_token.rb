@@ -12,8 +12,7 @@ module OctridevDigitalocean
       total_cost: 'total_cost'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Cost of input tokens.
@@ -51,12 +50,15 @@ module OctridevDigitalocean
       total_judge_tokens: 'total_judge_tokens'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :total_candidate_input_tokens, :total_candidate_output_tokens, :total_candidate_tokens,
-                :total_judge_input_tokens, :total_judge_output_tokens, :total_judge_tokens
+    attr_reader :total_candidate_input_tokens,
+                :total_candidate_output_tokens,
+                :total_candidate_tokens,
+                :total_judge_input_tokens,
+                :total_judge_output_tokens,
+                :total_judge_tokens
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

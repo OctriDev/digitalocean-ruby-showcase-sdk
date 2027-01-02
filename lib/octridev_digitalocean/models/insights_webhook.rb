@@ -13,8 +13,7 @@ module OctridevDigitalocean
       password: 'password'
     }.freeze
     REQUIRED_FIELDS = %i[username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Basic auth username.
@@ -89,8 +88,7 @@ module OctridevDigitalocean
       token: 'token'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Bearer token value sent in the Authorization header.
@@ -291,8 +289,7 @@ module OctridevDigitalocean
       secret: 'secret'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Shared secret used to sign webhook payloads. Write-only

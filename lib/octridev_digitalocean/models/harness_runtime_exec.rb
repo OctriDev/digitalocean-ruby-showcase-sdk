@@ -60,8 +60,7 @@ module OctridevDigitalocean
       duration_ms: 'duration_ms'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The guest process's exit code. Non-zero is still a 200

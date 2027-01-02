@@ -73,7 +73,7 @@ module OctridevDigitalocean
   module SnapshotsResourceType
     DROPLET = 'droplet'
     VOLUME = 'volume'
-    VALUES = ['droplet', 'volume'].freeze
+    VALUES = %w[droplet volume].freeze
     def self.from_value(value)
       value
     end

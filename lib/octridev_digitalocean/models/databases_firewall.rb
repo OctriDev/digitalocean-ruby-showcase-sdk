@@ -64,7 +64,7 @@ module OctridevDigitalocean
     IP_ADDR = 'ip_addr'
     TAG = 'tag'
     APP = 'app'
-    VALUES = ['droplet', 'k8s', 'ip_addr', 'tag', 'app'].freeze
+    VALUES = %w[droplet k8s ip_addr tag app].freeze
     def self.from_value(value)
       value
     end
@@ -121,7 +121,7 @@ module OctridevDigitalocean
     IP_ADDR = 'ip_addr'
     TAG = 'tag'
     APP = 'app'
-    VALUES = ['droplet', 'k8s', 'ip_addr', 'tag', 'app'].freeze
+    VALUES = %w[droplet k8s ip_addr tag app].freeze
     def self.from_value(value)
       value
     end
@@ -129,6 +129,7 @@ module OctridevDigitalocean
 
   class FirewallRulesResponse
     include ::Enumerable
+
     FIELDS = {
       rules: 'rules'
     }.freeze

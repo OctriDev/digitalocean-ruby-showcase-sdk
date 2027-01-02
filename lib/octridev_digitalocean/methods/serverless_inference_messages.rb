@@ -150,27 +150,30 @@ module OctridevDigitalocean
         request_options: nil,
         &block
       )
-        return enum_for(
-          __method__,
-          config: config,
-          model: model,
-          max_tokens: max_tokens,
-          messages: messages,
-          system: system,
-          stop_sequences: stop_sequences,
-          temperature: temperature,
-          top_p: top_p,
-          top_k: top_k,
-          tools: tools,
-          tool_choice: tool_choice,
-          metadata: metadata,
-          reasoning_effort: reasoning_effort,
-          speed: speed,
-          thinking: thinking,
-          request_options: request_options
-        ) unless block
+        unless block
+          return enum_for(
+            __method__,
+            config: config,
+            model: model,
+            max_tokens: max_tokens,
+            messages: messages,
+            system: system,
+            stop_sequences: stop_sequences,
+            temperature: temperature,
+            top_p: top_p,
+            top_k: top_k,
+            tools: tools,
+            tool_choice: tool_choice,
+            metadata: metadata,
+            reasoning_effort: reasoning_effort,
+            speed: speed,
+            thinking: thinking,
+            request_options: request_options
+          )
+        end
         SdkClient.stream(
-          'POST', '/v1/messages',
+          'POST',
+          '/v1/messages',
           config: config,
           body: {
             'model' => model,
@@ -192,7 +195,7 @@ module OctridevDigitalocean
           content_type: 'application/json',
           operation_id: 'inference_create_messages_stream',
           stream_format: :sse,
-          stream_media_type: "text/event-stream",
+          stream_media_type: 'text/event-stream',
           request_options: request_options,
           errors: {
             '400' => ::OctridevDigitalocean::MessagesCreateErrorResponse,
@@ -203,6 +206,7 @@ module OctridevDigitalocean
           error_frames: true
         ).each do |ev|
           break if ev.data == '[DONE]'
+
           decoded = JSON.parse(ev.data)
           block.call(SdkClient.decode_event(decoded, ::OctridevDigitalocean::MessagesStreamEvent))
         end

@@ -100,9 +100,9 @@ module OctridevDigitalocean
     MESSAGE_DELTA = 'message_delta'
     MESSAGE_STOP = 'message_stop'
     PING = 'ping'
-    VALUES = [
-      'message_start', 'content_block_start', 'content_block_delta', 'content_block_stop',
-      'message_delta', 'message_stop', 'ping'
+    VALUES = %w[
+      message_start content_block_start content_block_delta content_block_stop
+      message_delta message_stop ping
     ].freeze
     def self.from_value(value)
       value
@@ -112,7 +112,7 @@ module OctridevDigitalocean
   module MessagesStreamEventUsageSpeed
     STANDARD = 'standard'
     FAST = 'fast'
-    VALUES = ['standard', 'fast'].freeze
+    VALUES = %w[standard fast].freeze
     def self.from_value(value)
       value
     end
@@ -125,8 +125,7 @@ module OctridevDigitalocean
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Thinking mode discriminator (for example enabled or
@@ -190,7 +189,8 @@ module OctridevDigitalocean
   module MessagesToolChoiceParam
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return MessagesToolChoiceParamObject.from_hash(hash)
+
+      MessagesToolChoiceParamObject.from_hash(hash)
     end
   end
 
@@ -198,7 +198,7 @@ module OctridevDigitalocean
     AUTO = 'auto'
     ANY = 'any'
     TOOL = 'tool'
-    VALUES = ['auto', 'any', 'tool'].freeze
+    VALUES = %w[auto any tool].freeze
     def self.from_value(value)
       value
     end
@@ -212,8 +212,7 @@ module OctridevDigitalocean
       input_schema: 'input_schema'
     }.freeze
     REQUIRED_FIELDS = %i[name input_schema].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Tool name referenced in `tool_use` blocks.
@@ -245,6 +244,7 @@ module OctridevDigitalocean
   # Result for a prior `tool_use` block, returned to the model.
   class MessagesToolResultBlockParam
     include MessagesRequestContentBlockParam
+
     FIELDS = {
       type: 'type',
       tool_use_id: 'tool_use_id',
@@ -297,6 +297,7 @@ module OctridevDigitalocean
   # Tool invocation block in a request message (from the model or a prior turn).
   class MessagesToolUseBlockParam
     include MessagesRequestContentBlockParam
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -398,7 +399,7 @@ module OctridevDigitalocean
   module MessagesUsageSpeed
     STANDARD = 'standard'
     FAST = 'fast'
-    VALUES = ['standard', 'fast'].freeze
+    VALUES = %w[standard fast].freeze
     def self.from_value(value)
       value
     end

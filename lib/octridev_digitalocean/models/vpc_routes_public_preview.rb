@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllVpcRoutes
     include ::Enumerable
+
     FIELDS = {
       routes: 'routes',
       links: 'links',
@@ -52,6 +53,7 @@ module OctridevDigitalocean
 
   class AllVpcSubnetRoutes
     include ::Enumerable
+
     FIELDS = {
       routes: 'routes',
       links: 'links',
@@ -152,7 +154,7 @@ module OctridevDigitalocean
   module RouteType
     STATIC = 'STATIC'
     DYNAMIC = 'DYNAMIC'
-    VALUES = ['STATIC', 'DYNAMIC'].freeze
+    VALUES = %w[STATIC DYNAMIC].freeze
     def self.from_value(value)
       value
     end
@@ -164,8 +166,7 @@ module OctridevDigitalocean
       target_urns: 'target_urns'
     }.freeze
     REQUIRED_FIELDS = %i[destination_cidr target_urns].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A valid IPv4 CIDR accepted by the VPC routing product.
@@ -198,8 +199,7 @@ module OctridevDigitalocean
       target_urns: 'target_urns'
     }.freeze
     REQUIRED_FIELDS = %i[target_urns].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The URNs of supported next-hop resources. Droplet

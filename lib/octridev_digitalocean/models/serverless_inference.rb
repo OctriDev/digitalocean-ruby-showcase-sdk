@@ -62,8 +62,7 @@ module OctridevDigitalocean
       revised_prompt: 'revised_prompt'
     }.freeze
     REQUIRED_FIELDS = %i[b64_json].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The base64-encoded JSON of the generated image.
@@ -167,7 +166,7 @@ module OctridevDigitalocean
     TRANSPARENT = 'transparent'
     OPAQUE = 'opaque'
     AUTO = 'auto'
-    VALUES = ['transparent', 'opaque', 'auto'].freeze
+    VALUES = %w[transparent opaque auto].freeze
     def self.from_value(value)
       value
     end
@@ -177,7 +176,7 @@ module OctridevDigitalocean
     PNG = 'png'
     WEBP = 'webp'
     JPEG = 'jpeg'
-    VALUES = ['png', 'webp', 'jpeg'].freeze
+    VALUES = %w[png webp jpeg].freeze
     def self.from_value(value)
       value
     end
@@ -188,7 +187,7 @@ module OctridevDigitalocean
     MEDIUM = 'medium'
     HIGH = 'high'
     AUTO = 'auto'
-    VALUES = ['low', 'medium', 'high', 'auto'].freeze
+    VALUES = %w[low medium high auto].freeze
     def self.from_value(value)
       value
     end
@@ -199,7 +198,7 @@ module OctridevDigitalocean
     V_1024_X1536 = '1024x1536'
     V_1536_X1024 = '1536x1024'
     AUTO = 'auto'
-    VALUES = ['1024x1024', '1024x1536', '1536x1024', 'auto'].freeze
+    VALUES = %w[1024x1024 1024x1536 1536x1024 auto].freeze
     def self.from_value(value)
       value
     end
@@ -216,6 +215,7 @@ module OctridevDigitalocean
   # Response listing available models.
   class ListModelsResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       data: 'data'
@@ -326,8 +326,7 @@ module OctridevDigitalocean
       cached_tokens: 'cached_tokens'
     }.freeze
     REQUIRED_FIELDS = %i[cached_tokens].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of tokens that were retrieved from the cache.
@@ -358,8 +357,7 @@ module OctridevDigitalocean
       tool_output_tokens: 'tool_output_tokens'
     }.freeze
     REQUIRED_FIELDS = %i[reasoning_tokens tool_output_tokens].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of reasoning tokens.

@@ -81,8 +81,7 @@ module OctridevDigitalocean
       self_: 'self'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A URI that can be used to retrieve the resource.
@@ -164,7 +163,7 @@ module OctridevDigitalocean
     ASSIGNED = 'assigned'
     ALREADY_ASSIGNED = 'already_assigned'
     SERVICE_DOWN = 'service_down'
-    VALUES = ['ok', 'not_found', 'assigned', 'already_assigned', 'service_down'].freeze
+    VALUES = %w[ok not_found assigned already_assigned service_down].freeze
     def self.from_value(value)
       value
     end
@@ -172,6 +171,7 @@ module OctridevDigitalocean
 
   class ResourcesList
     include ::Enumerable
+
     FIELDS = {
       resources: 'resources',
       links: 'links',

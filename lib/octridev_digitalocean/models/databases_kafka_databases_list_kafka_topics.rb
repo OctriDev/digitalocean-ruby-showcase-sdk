@@ -11,7 +11,7 @@ module OctridevDigitalocean
     IZ4 = 'Iz4'
     ZSTD = 'zstd'
     UNCOMPRESSED = 'uncompressed'
-    VALUES = ['producer', 'gzip', 'snappy', 'Iz4', 'zstd', 'uncompressed'].freeze
+    VALUES = %w[producer gzip snappy Iz4 zstd uncompressed].freeze
     def self.from_value(value)
       value
     end
@@ -75,7 +75,7 @@ module OctridevDigitalocean
   module KafkaTopicConfigMessageTimestampType
     CREATE_TIME = 'create_time'
     LOG_APPEND_TIME = 'log_append_time'
-    VALUES = ['create_time', 'log_append_time'].freeze
+    VALUES = %w[create_time log_append_time].freeze
     def self.from_value(value)
       value
     end
@@ -87,8 +87,7 @@ module OctridevDigitalocean
       offset: 'offset'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the consumer group.
@@ -193,6 +192,7 @@ module OctridevDigitalocean
 
   class KafkaTopics
     include ::Enumerable
+
     FIELDS = {
       topics: 'topics'
     }.freeze
@@ -282,7 +282,7 @@ module OctridevDigitalocean
     CONFIGURING = 'configuring'
     DELETING = 'deleting'
     UNKNOWN = 'unknown'
-    VALUES = ['active', 'configuring', 'deleting', 'unknown'].freeze
+    VALUES = %w[active configuring deleting unknown].freeze
     def self.from_value(value)
       value
     end

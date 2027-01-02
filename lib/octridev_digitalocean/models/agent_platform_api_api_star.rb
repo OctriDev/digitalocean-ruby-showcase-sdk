@@ -12,8 +12,7 @@ module OctridevDigitalocean
       success_threshold_pct: 'success_threshold_pct'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :metric_uuid, :name
@@ -50,8 +49,7 @@ module OctridevDigitalocean
       threshold: 'threshold'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :metric_name, :metric_uuid, :threshold

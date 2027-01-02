@@ -65,8 +65,7 @@ module OctridevDigitalocean
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The new name for the add-on resource.
@@ -95,8 +94,7 @@ module OctridevDigitalocean
           plan_slug: 'plan_slug'
         }.freeze
         REQUIRED_FIELDS = %i[plan_slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The slug identifier for the new plan to apply to the add-on

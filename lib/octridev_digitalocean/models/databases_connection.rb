@@ -15,8 +15,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -69,8 +68,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -123,8 +121,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -177,8 +174,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -486,6 +482,7 @@ module OctridevDigitalocean
 
   class ConnectionPools
     include ::Enumerable
+
     FIELDS = {
       pools: 'pools'
     }.freeze
@@ -531,8 +528,7 @@ module OctridevDigitalocean
       user: 'user'
     }.freeze
     REQUIRED_FIELDS = %i[mode size db].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The PGBouncer transaction mode for the connection pool. The

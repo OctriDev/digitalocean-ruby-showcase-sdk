@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllDomainRecordsResponse
     include ::Enumerable
+
     FIELDS = {
       domain_records: 'domain_records',
       links: 'links',
@@ -96,8 +97,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -161,8 +161,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -225,8 +224,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [String] The type of the DNS record. For example: A, CNAME, TXT, ...
@@ -288,8 +286,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data flags tag].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -353,8 +350,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -418,8 +414,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type data priority].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -483,8 +478,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data flags tag].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -547,8 +541,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [String] The type of the DNS record. For example: A, CNAME, TXT, ...
@@ -642,8 +635,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type ttl].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.

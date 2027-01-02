@@ -66,7 +66,7 @@ module OctridevDigitalocean
     CONFIGURING = 'CONFIGURING'
     ACTIVE = 'ACTIVE'
     ERROR = 'ERROR'
-    VALUES = ['UNKNOWN', 'PENDING', 'CONFIGURING', 'ACTIVE', 'ERROR'].freeze
+    VALUES = %w[UNKNOWN PENDING CONFIGURING ACTIVE ERROR].freeze
     def self.from_value(value)
       value
     end
@@ -151,8 +151,7 @@ module OctridevDigitalocean
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -181,7 +180,7 @@ module OctridevDigitalocean
     RUNNING = 'RUNNING'
     ERROR = 'ERROR'
     SUCCESS = 'SUCCESS'
-    VALUES = ['UNKNOWN', 'PENDING', 'RUNNING', 'ERROR', 'SUCCESS'].freeze
+    VALUES = %w[UNKNOWN PENDING RUNNING ERROR SUCCESS].freeze
     def self.from_value(value)
       value
     end
@@ -193,8 +192,7 @@ module OctridevDigitalocean
       channel: 'channel'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :url, :channel
@@ -267,7 +265,7 @@ module OctridevDigitalocean
     UNSPECIFIED_OPERATOR = 'UNSPECIFIED_OPERATOR'
     GREATER_THAN = 'GREATER_THAN'
     LESS_THAN = 'LESS_THAN'
-    VALUES = ['UNSPECIFIED_OPERATOR', 'GREATER_THAN', 'LESS_THAN'].freeze
+    VALUES = %w[UNSPECIFIED_OPERATOR GREATER_THAN LESS_THAN].freeze
     def self.from_value(value)
       value
     end
@@ -292,12 +290,12 @@ module OctridevDigitalocean
     FUNCTIONS_GB_RATE_PER_SECOND = 'FUNCTIONS_GB_RATE_PER_SECOND'
     REQUESTS_PER_SECOND = 'REQUESTS_PER_SECOND'
     REQUEST_DURATION_P95_MS = 'REQUEST_DURATION_P95_MS'
-    VALUES = [
-      'UNSPECIFIED_RULE', 'CPU_UTILIZATION', 'MEM_UTILIZATION', 'RESTART_COUNT', 'DEPLOYMENT_FAILED',
-      'DEPLOYMENT_LIVE', 'DOMAIN_FAILED', 'DOMAIN_LIVE', 'AUTOSCALE_FAILED', 'AUTOSCALE_SUCCEEDED',
-      'FUNCTIONS_ACTIVATION_COUNT', 'FUNCTIONS_AVERAGE_DURATION_MS', 'FUNCTIONS_ERROR_RATE_PER_MINUTE',
-      'FUNCTIONS_AVERAGE_WAIT_TIME_MS', 'FUNCTIONS_ERROR_COUNT', 'FUNCTIONS_GB_RATE_PER_SECOND',
-      'REQUESTS_PER_SECOND', 'REQUEST_DURATION_P95_MS'
+    VALUES = %w[
+      UNSPECIFIED_RULE CPU_UTILIZATION MEM_UTILIZATION RESTART_COUNT DEPLOYMENT_FAILED
+      DEPLOYMENT_LIVE DOMAIN_FAILED DOMAIN_LIVE AUTOSCALE_FAILED AUTOSCALE_SUCCEEDED
+      FUNCTIONS_ACTIVATION_COUNT FUNCTIONS_AVERAGE_DURATION_MS FUNCTIONS_ERROR_RATE_PER_MINUTE
+      FUNCTIONS_AVERAGE_WAIT_TIME_MS FUNCTIONS_ERROR_COUNT FUNCTIONS_GB_RATE_PER_SECOND
+      REQUESTS_PER_SECOND REQUEST_DURATION_P95_MS
     ].freeze
     def self.from_value(value)
       value
@@ -310,8 +308,8 @@ module OctridevDigitalocean
     TEN_MINUTES = 'TEN_MINUTES'
     THIRTY_MINUTES = 'THIRTY_MINUTES'
     ONE_HOUR = 'ONE_HOUR'
-    VALUES = [
-      'UNSPECIFIED_WINDOW', 'FIVE_MINUTES', 'TEN_MINUTES', 'THIRTY_MINUTES', 'ONE_HOUR'
+    VALUES = %w[
+      UNSPECIFIED_WINDOW FIVE_MINUTES TEN_MINUTES THIRTY_MINUTES ONE_HOUR
     ].freeze
     def self.from_value(value)
       value

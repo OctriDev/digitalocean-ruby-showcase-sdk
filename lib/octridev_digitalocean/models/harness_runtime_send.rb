@@ -9,8 +9,7 @@ module OctridevDigitalocean
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = %i[text].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The user message to deliver into the session. Required and
@@ -40,8 +39,7 @@ module OctridevDigitalocean
       run_id: 'run_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The run id the input was attributed to. Clients can

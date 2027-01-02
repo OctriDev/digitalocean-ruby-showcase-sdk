@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class ApiListAgentAPIKeysOutput
     include ::Enumerable
+
     FIELDS = {
       api_key_infos: 'api_key_infos',
       links: 'links',
@@ -58,6 +59,7 @@ module OctridevDigitalocean
   # List of Agents that linked to a specific Anthropic Key
   class ApiListAgentsByAnthropicKeyOutput
     include ::Enumerable
+
     FIELDS = {
       agents: 'agents',
       links: 'links',
@@ -109,6 +111,7 @@ module OctridevDigitalocean
   # List of Agents that are linked to a specific OpenAI Key
   class ApiListAgentsByOpenAIKeyOutput
     include ::Enumerable
+
     FIELDS = {
       agents: 'agents',
       links: 'links',
@@ -159,6 +162,7 @@ module OctridevDigitalocean
 
   class ApiListAgentsByWorkspaceOutput
     include ::Enumerable
+
     FIELDS = {
       agents: 'agents',
       links: 'links',
@@ -210,6 +214,7 @@ module OctridevDigitalocean
   # List of Agents
   class ApiListAgentsOutputPublic
     include ::Enumerable
+
     FIELDS = {
       agents: 'agents',
       links: 'links',
@@ -262,6 +267,7 @@ module OctridevDigitalocean
   # List of agent versions
   class ApiListAgentVersionsOutput
     include ::Enumerable
+
     FIELDS = {
       agent_versions: 'agent_versions',
       links: 'links',
@@ -315,6 +321,7 @@ module OctridevDigitalocean
   # for a specific agent.
   class ApiListAnthropicAPIKeysOutput
     include ::Enumerable
+
     FIELDS = {
       api_key_infos: 'api_key_infos',
       links: 'links',
@@ -367,6 +374,7 @@ module OctridevDigitalocean
   # Response containing a list of custom models (public)
   class ApiListCustomModelsOutputPublic
     include ::Enumerable
+
     FIELDS = {
       links: 'links',
       max_threshold: 'max_threshold',
@@ -423,6 +431,7 @@ module OctridevDigitalocean
   # Output for listing evaluation datasets.
   class ApiListEvaluationDatasetsOutput
     include ::Enumerable
+
     FIELDS = {
       evaluation_datasets: 'evaluation_datasets'
     }.freeze
@@ -462,6 +471,7 @@ module OctridevDigitalocean
 
   class ApiListEvaluationMetricsOutput
     include ::Enumerable
+
     FIELDS = {
       metrics: 'metrics'
     }.freeze
@@ -500,6 +510,7 @@ module OctridevDigitalocean
 
   class ApiListEvaluationRunsByTestCaseOutput
     include ::Enumerable
+
     FIELDS = {
       evaluation_runs: 'evaluation_runs'
     }.freeze
@@ -539,6 +550,7 @@ module OctridevDigitalocean
 
   class ApiListEvaluationTestCasesByWorkspaceOutput
     include ::Enumerable
+
     FIELDS = {
       evaluation_test_cases: 'evaluation_test_cases'
     }.freeze
@@ -577,6 +589,7 @@ module OctridevDigitalocean
 
   class ApiListEvaluationTestCasesOutput
     include ::Enumerable
+
     FIELDS = {
       evaluation_test_cases: 'evaluation_test_cases'
     }.freeze
@@ -617,6 +630,7 @@ module OctridevDigitalocean
 
   class ApiListIndexingJobDataSourcesOutput
     include ::Enumerable
+
     FIELDS = {
       indexed_data_sources: 'indexed_data_sources'
     }.freeze

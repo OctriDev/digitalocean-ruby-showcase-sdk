@@ -40,7 +40,7 @@ module OctridevDigitalocean
   module ApprovalDecisionDecision
     APPROVE = 'approve'
     DENY = 'deny'
-    VALUES = ['approve', 'deny'].freeze
+    VALUES = %w[approve deny].freeze
     def self.from_value(value)
       value
     end
@@ -89,7 +89,7 @@ module OctridevDigitalocean
   module ApprovalDecisionResponseStatus
     APPROVED = 'approved'
     DENIED = 'denied'
-    VALUES = ['approved', 'denied'].freeze
+    VALUES = %w[approved denied].freeze
     def self.from_value(value)
       value
     end
@@ -249,10 +249,10 @@ module OctridevDigitalocean
     RENDER_REQUIRED = 'render_required'
     UNSUPPORTED_MEDIA_TYPE = 'unsupported_media_type'
     VIEW_MATERIALIZATION_FAILED = 'view_materialization_failed'
-    VALUES = [
-      'invalid_argument', 'unauthorized', 'forbidden', 'rate_limited', 'not_found', 'timeout',
-      'upstream_error', 'output_too_large', 'execution_failed', 'unavailable', 'canceled',
-      'render_required', 'unsupported_media_type', 'view_materialization_failed'
+    VALUES = %w[
+      invalid_argument unauthorized forbidden rate_limited not_found timeout
+      upstream_error output_too_large execution_failed unavailable canceled
+      render_required unsupported_media_type view_materialization_failed
     ].freeze
     def self.from_value(value)
       value
@@ -266,9 +266,9 @@ module OctridevDigitalocean
     NARROW_OUTPUT = 'narrow_output'
     CONTACT_SUPPORT = 'contact_support'
     VERIFY_PROVIDER_STATE = 'verify_provider_state'
-    VALUES = [
-      'fix_args', 'refresh_auth', 'retry_later', 'narrow_output', 'contact_support',
-      'verify_provider_state'
+    VALUES = %w[
+      fix_args refresh_auth retry_later narrow_output contact_support
+      verify_provider_state
     ].freeze
     def self.from_value(value)
       value
@@ -280,8 +280,7 @@ module OctridevDigitalocean
       code: 'code'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Python source to run. The sandbox provides
@@ -314,8 +313,7 @@ module OctridevDigitalocean
       exit_code: 'exit_code'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :stdout
@@ -526,6 +524,7 @@ module OctridevDigitalocean
 
   class ListSessionToolsResponse
     include ::Enumerable
+
     FIELDS = {
       version: 'version',
       tools: 'tools',
@@ -579,8 +578,7 @@ module OctridevDigitalocean
       known_fields: 'known_fields'
     }.freeze
     REQUIRED_FIELDS = %i[use_case].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A normalized English description of one complete use case:

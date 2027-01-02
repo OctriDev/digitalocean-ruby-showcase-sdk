@@ -54,8 +54,19 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :cause, :cloned_from, :created_at, :id, :jobs, :functions, :phase,
-                :phase_last_updated_at, :progress, :services, :static_sites, :tier_slug, :updated_at,
+    attr_reader :cause,
+                :cloned_from,
+                :created_at,
+                :id,
+                :jobs,
+                :functions,
+                :phase,
+                :phase_last_updated_at,
+                :progress,
+                :services,
+                :static_sites,
+                :tier_slug,
+                :updated_at,
                 :workers
     # @return [AppSpec] The desired configuration of an application.
     attr_reader :spec
@@ -85,8 +96,7 @@ module OctridevDigitalocean
       namespace: 'namespace'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -120,8 +130,7 @@ module OctridevDigitalocean
       source_commit_hash: 'source_commit_hash'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :source_commit_hash
@@ -154,9 +163,9 @@ module OctridevDigitalocean
     SUPERSEDED = 'SUPERSEDED'
     ERROR = 'ERROR'
     CANCELED = 'CANCELED'
-    VALUES = [
-      'UNKNOWN', 'PENDING_BUILD', 'BUILDING', 'PENDING_DEPLOY', 'DEPLOYING', 'ACTIVE', 'SUPERSEDED',
-      'ERROR', 'CANCELED'
+    VALUES = %w[
+      UNKNOWN PENDING_BUILD BUILDING PENDING_DEPLOY DEPLOYING ACTIVE SUPERSEDED
+      ERROR CANCELED
     ].freeze
     def self.from_value(value)
       value
@@ -184,7 +193,12 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :error_steps, :pending_steps, :running_steps, :steps, :success_steps, :summary_steps,
+    attr_reader :error_steps,
+                :pending_steps,
+                :running_steps,
+                :steps,
+                :success_steps,
+                :summary_steps,
                 :total_steps
 
     def initialize(**attributes)
@@ -259,8 +273,7 @@ module OctridevDigitalocean
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -289,7 +302,7 @@ module OctridevDigitalocean
     RUNNING = 'RUNNING'
     ERROR = 'ERROR'
     SUCCESS = 'SUCCESS'
-    VALUES = ['UNKNOWN', 'PENDING', 'RUNNING', 'ERROR', 'SUCCESS'].freeze
+    VALUES = %w[UNKNOWN PENDING RUNNING ERROR SUCCESS].freeze
     def self.from_value(value)
       value
     end
@@ -333,8 +346,7 @@ module OctridevDigitalocean
       source_commit_hash: 'source_commit_hash'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :source_commit_hash
@@ -363,8 +375,7 @@ module OctridevDigitalocean
       source_commit_hash: 'source_commit_hash'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :source_commit_hash
@@ -393,8 +404,7 @@ module OctridevDigitalocean
       source_commit_hash: 'source_commit_hash'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :source_commit_hash

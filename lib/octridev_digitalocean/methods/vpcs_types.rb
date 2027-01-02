@@ -14,8 +14,7 @@ module OctridevDigitalocean
           ip_range: 'ip_range'
         }.freeze
         REQUIRED_FIELDS = %i[name region].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC. Must be unique and may only contain
@@ -60,8 +59,7 @@ module OctridevDigitalocean
           default: 'default'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC. Must be unique and may only contain
@@ -104,8 +102,7 @@ module OctridevDigitalocean
           default: 'default'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC. Must be unique and may only contain
@@ -147,8 +144,7 @@ module OctridevDigitalocean
           vpc_id: 'vpc_id'
         }.freeze
         REQUIRED_FIELDS = %i[name vpc_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC peering. Must be unique and may only
@@ -180,8 +176,7 @@ module OctridevDigitalocean
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the VPC peering. Must be unique within the team

@@ -9,7 +9,7 @@ module OctridevDigitalocean
     OHR = 'ohr'
     OHP = 'ohp'
     OHS = 'ohs'
-    VALUES = ['agent', 'ohr', 'ohp', 'ohs'].freeze
+    VALUES = %w[agent ohr ohp ohs].freeze
     def self.from_value(value)
       value
     end
@@ -123,7 +123,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -133,7 +133,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -144,7 +144,7 @@ module OctridevDigitalocean
     DEGRADED = 'degraded'
     UNSUPPORTED = 'unsupported'
     UNVERIFIED = 'unverified'
-    VALUES = ['exact', 'degraded', 'unsupported', 'unverified'].freeze
+    VALUES = %w[exact degraded unsupported unverified].freeze
     def self.from_value(value)
       value
     end

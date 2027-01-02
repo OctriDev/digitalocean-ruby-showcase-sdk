@@ -67,6 +67,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :partner_attachments) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -90,10 +91,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :partner_attachments) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << PartnerAttachmentsListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -367,6 +370,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :remote_routes) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -392,10 +396,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :remote_routes) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << PartnerAttachmentsListRemoteRoutesPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

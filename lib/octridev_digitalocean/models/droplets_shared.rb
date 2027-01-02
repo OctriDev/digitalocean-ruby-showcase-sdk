@@ -7,7 +7,7 @@ module OctridevDigitalocean
   module DropletSnapshotType
     SNAPSHOT = 'snapshot'
     BACKUP = 'backup'
-    VALUES = ['snapshot', 'backup'].freeze
+    VALUES = %w[snapshot backup].freeze
     def self.from_value(value)
       value
     end
@@ -15,6 +15,7 @@ module OctridevDigitalocean
 
   class DropletsSupportedBackupPolicies
     include ::Enumerable
+
     FIELDS = {
       supported_policies: 'supported_policies'
     }.freeze
@@ -85,6 +86,7 @@ module OctridevDigitalocean
 
   class NeighborDroplets
     include ::Enumerable
+
     FIELDS = {
       droplets: 'droplets'
     }.freeze
@@ -123,12 +125,12 @@ module OctridevDigitalocean
 
   class NeighborIds
     include ::Enumerable
+
     FIELDS = {
       neighbor_ids: 'neighbor_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Array_of_Integer] An array of arrays. Each array will
@@ -169,8 +171,7 @@ module OctridevDigitalocean
       volume_snapshots: 'volume_snapshots'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of unique identifiers for the floating
@@ -216,8 +217,7 @@ module OctridevDigitalocean
       possible_days: 'possible_days'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the Droplet backup plan.

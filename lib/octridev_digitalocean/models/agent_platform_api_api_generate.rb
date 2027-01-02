@@ -10,8 +10,7 @@ module OctridevDigitalocean
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The oauth2 url
@@ -44,8 +43,7 @@ module OctridevDigitalocean
       num_scenarios: 'num_scenarios'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Optional model to use for generation. Platform default when

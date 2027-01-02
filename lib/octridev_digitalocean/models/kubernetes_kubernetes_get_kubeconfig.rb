@@ -7,7 +7,7 @@ module OctridevDigitalocean
   module KubernetesGetKubeconfigType
     TOKEN = 'token'
     SSO = 'sso'
-    VALUES = ['token', 'sso'].freeze
+    VALUES = %w[token sso].freeze
     def self.from_value(value)
       value
     end
@@ -283,7 +283,7 @@ module OctridevDigitalocean
   module KubernetesNodePoolGpuPartitionGpuPartitionMode
     AMD_PARTITION_MODE_SPX_NPS1 = 'AMD_PARTITION_MODE_SPX_NPS1'
     AMD_PARTITION_MODE_DPX_NPS2 = 'AMD_PARTITION_MODE_DPX_NPS2'
-    VALUES = ['AMD_PARTITION_MODE_SPX_NPS1', 'AMD_PARTITION_MODE_DPX_NPS2'].freeze
+    VALUES = %w[AMD_PARTITION_MODE_SPX_NPS1 AMD_PARTITION_MODE_DPX_NPS2].freeze
     def self.from_value(value)
       value
     end
@@ -373,8 +373,7 @@ module OctridevDigitalocean
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The slug identifier for the type of Droplet used as workers
@@ -450,7 +449,7 @@ module OctridevDigitalocean
     NO_SCHEDULE = 'NoSchedule'
     PREFER_NO_SCHEDULE = 'PreferNoSchedule'
     NO_EXECUTE = 'NoExecute'
-    VALUES = ['NoSchedule', 'PreferNoSchedule', 'NoExecute'].freeze
+    VALUES = %w[NoSchedule PreferNoSchedule NoExecute].freeze
     def self.from_value(value)
       value
     end

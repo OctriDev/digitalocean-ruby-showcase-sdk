@@ -10,8 +10,7 @@ module OctridevDigitalocean
       version_hash: 'version_hash'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Agent unique identifier

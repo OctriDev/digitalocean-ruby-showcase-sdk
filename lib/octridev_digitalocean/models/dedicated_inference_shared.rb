@@ -50,7 +50,7 @@ module OctridevDigitalocean
     NEW = 'new'
     PROVISIONING = 'provisioning'
     ACTIVE = 'active'
-    VALUES = ['new', 'provisioning', 'active'].freeze
+    VALUES = %w[new provisioning active].freeze
     def self.from_value(value)
       value
     end
@@ -63,8 +63,7 @@ module OctridevDigitalocean
       accelerator_slug: 'accelerator_slug'
     }.freeze
     REQUIRED_FIELDS = %i[scale type accelerator_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of accelerator instances.
@@ -94,6 +93,7 @@ module OctridevDigitalocean
 
   class AcceleratorsList
     include ::Enumerable
+
     FIELDS = {
       accelerators: 'accelerators',
       links: 'links',
@@ -143,8 +143,7 @@ module OctridevDigitalocean
       pages: 'pages'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] Pagination links (first, prev, next, last).
@@ -173,8 +172,7 @@ module OctridevDigitalocean
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = %i[total].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Total number of results.
@@ -200,6 +198,7 @@ module OctridevDigitalocean
 
   class AllDedicatedInferences
     include ::Enumerable
+
     FIELDS = {
       dedicated_inferences: 'dedicated_inferences',
       links: 'links',
@@ -252,8 +251,7 @@ module OctridevDigitalocean
       cert: 'cert'
     }.freeze
     REQUIRED_FIELDS = %i[cert].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Base64-encoded CA certificate.
@@ -283,8 +281,7 @@ module OctridevDigitalocean
       private_endpoint_fqdn: 'private_endpoint_fqdn'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Public FQDN of the Dedicated Inference instance.
@@ -388,7 +385,7 @@ module OctridevDigitalocean
     UPDATING = 'updating'
     DELETING = 'deleting'
     ERROR = 'error'
-    VALUES = ['active', 'new', 'provisioning', 'updating', 'deleting', 'error'].freeze
+    VALUES = %w[active new provisioning updating deleting error].freeze
     def self.from_value(value)
       value
     end
@@ -566,8 +563,7 @@ module OctridevDigitalocean
       is_gated_model: 'is_gated_model'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :gpu_slugs, :model_slug, :model_name
@@ -596,6 +592,7 @@ module OctridevDigitalocean
   # Supported GPU and model configurations for Dedicated Inference.
   class DedicatedInferenceGpuModelConfigsResponse
     include ::Enumerable
+
     FIELDS = {
       gpu_model_configs: 'gpu_model_configs'
     }.freeze

@@ -51,6 +51,7 @@ module OctridevDigitalocean
     include ReservedIpDroplet
     include ReservedIpv6ListReservedIpv6sItemDroplet
     include ReservedIpv6Droplet
+
     FIELDS = {
       id: 'id',
       name: 'name',
@@ -208,7 +209,7 @@ module OctridevDigitalocean
     ACTIVE = 'active'
     OFF = 'off'
     ARCHIVE = 'archive'
-    VALUES = ['new', 'active', 'off', 'archive'].freeze
+    VALUES = %w[new active off archive].freeze
     def self.from_value(value)
       value
     end
@@ -284,7 +285,7 @@ module OctridevDigitalocean
   module DropletBackupPolicyPlan
     DAILY = 'daily'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'weekly'].freeze
+    VALUES = %w[daily weekly].freeze
     def self.from_value(value)
       value
     end
@@ -298,7 +299,7 @@ module OctridevDigitalocean
     THU = 'THU'
     FRI = 'FRI'
     SAT = 'SAT'
-    VALUES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'].freeze
+    VALUES = %w[SUN MON TUE WED THU FRI SAT].freeze
     def self.from_value(value)
       value
     end
@@ -370,7 +371,7 @@ module OctridevDigitalocean
   module DropletBackupPolicyRequestPlan
     DAILY = 'daily'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'weekly'].freeze
+    VALUES = %w[daily weekly].freeze
     def self.from_value(value)
       value
     end
@@ -384,7 +385,7 @@ module OctridevDigitalocean
     THU = 'THU'
     FRI = 'FRI'
     SAT = 'SAT'
-    VALUES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'].freeze
+    VALUES = %w[SUN MON TUE WED THU FRI SAT].freeze
     def self.from_value(value)
       value
     end

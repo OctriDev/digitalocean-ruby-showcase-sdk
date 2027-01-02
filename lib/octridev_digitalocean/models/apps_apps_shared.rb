@@ -11,8 +11,7 @@ module OctridevDigitalocean
       regex: 'regex'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[exact prefix].freeze
 
     # @return [String] Exact string match. Only 1 of `exact`, `prefix`, or `regex`

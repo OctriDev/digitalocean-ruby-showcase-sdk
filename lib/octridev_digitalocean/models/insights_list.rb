@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class ListAlertInstancesResponse
     include ::Enumerable
+
     FIELDS = {
       alert_instances: 'alert_instances',
       links: 'links',

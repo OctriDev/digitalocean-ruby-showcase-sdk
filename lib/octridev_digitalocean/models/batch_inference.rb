@@ -12,8 +12,7 @@ module OctridevDigitalocean
       failed: 'failed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total, :completed, :failed
@@ -43,8 +42,7 @@ module OctridevDigitalocean
       line: 'line'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[line].freeze
 
     attr_reader :code, :message
@@ -122,8 +120,14 @@ module OctridevDigitalocean
       expires_at cancelled_at failed_at
     ].freeze
 
-    attr_reader :provider, :completion_window, :created_at, :in_progress_at, :finalizing_at,
-                :completed_at, :cancelled_at, :failed_at
+    attr_reader :provider,
+                :completion_window,
+                :created_at,
+                :in_progress_at,
+                :finalizing_at,
+                :completed_at,
+                :cancelled_at,
+                :failed_at
     # @return [String] Unique identifier for the batch job.
     attr_reader :batch_id
     # @return [BatchStatus] Lifecycle status. Terminal states: `completed`,
@@ -178,7 +182,7 @@ module OctridevDigitalocean
   module BatchProvider
     OPENAI = 'openai'
     ANTHROPIC = 'anthropic'
-    VALUES = ['openai', 'anthropic'].freeze
+    VALUES = %w[openai anthropic].freeze
     def self.from_value(value)
       value
     end
@@ -193,9 +197,9 @@ module OctridevDigitalocean
     EXPIRED = 'expired'
     CANCELLING = 'cancelling'
     CANCELLED = 'cancelled'
-    VALUES = [
-      'validating', 'in_progress', 'finalizing', 'completed', 'failed', 'expired', 'cancelling',
-      'cancelled'
+    VALUES = %w[
+      validating in_progress finalizing completed failed expired cancelling
+      cancelled
     ].freeze
     def self.from_value(value)
       value
@@ -289,7 +293,7 @@ module OctridevDigitalocean
   module BatchCreateRequestProvider
     OPENAI = 'openai'
     ANTHROPIC = 'anthropic'
-    VALUES = ['openai', 'anthropic'].freeze
+    VALUES = %w[openai anthropic].freeze
     def self.from_value(value)
       value
     end
@@ -301,8 +305,7 @@ module OctridevDigitalocean
       file_name: 'file_name'
     }.freeze
     REQUIRED_FIELDS = %i[file_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The file you plan to upload. Must end with `.jsonl`
@@ -370,6 +373,7 @@ module OctridevDigitalocean
   # Cursor-paginated list of batch inference jobs.
   class BatchListResponse
     include ::Enumerable
+
     FIELDS = {
       object: 'object',
       data: 'data',
@@ -485,9 +489,9 @@ module OctridevDigitalocean
     EXPIRED = 'expired'
     CANCELLING = 'cancelling'
     CANCELLED = 'cancelled'
-    VALUES = [
-      'validating', 'in_progress', 'finalizing', 'completed', 'failed', 'expired', 'cancelling',
-      'cancelled'
+    VALUES = %w[
+      validating in_progress finalizing completed failed expired cancelling
+      cancelled
     ].freeze
     def self.from_value(value)
       value

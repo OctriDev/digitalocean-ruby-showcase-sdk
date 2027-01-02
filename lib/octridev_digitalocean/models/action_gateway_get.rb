@@ -7,6 +7,7 @@ module OctridevDigitalocean
   # Reports an actor's limits.
   class GetActorLimitsResponse
     include ::Enumerable
+
     FIELDS = {
       configured_limits: 'configured_limits',
       effective_limits: 'effective_limits'
@@ -96,6 +97,7 @@ module OctridevDigitalocean
   # Returns one toolbelt version and a page of member details.
   class GetToolbeltResponse
     include ::Enumerable
+
     FIELDS = {
       toolbelt: 'toolbelt',
       tool_details: 'tool_details',

@@ -231,7 +231,7 @@ module OctridevDigitalocean
     CONSUME = 'consume'
     PRODUCE = 'produce'
     PRODUCECONSUME = 'produceconsume'
-    VALUES = ['admin', 'consume', 'produce', 'produceconsume'].freeze
+    VALUES = %w[admin consume produce produceconsume].freeze
     def self.from_value(value)
       value
     end
@@ -241,7 +241,7 @@ module OctridevDigitalocean
     READ_ONLY = 'readOnly'
     READ_WRITE = 'readWrite'
     DB_ADMIN = 'dbAdmin'
-    VALUES = ['readOnly', 'readWrite', 'dbAdmin'].freeze
+    VALUES = %w[readOnly readWrite dbAdmin].freeze
     def self.from_value(value)
       value
     end
@@ -253,7 +253,7 @@ module OctridevDigitalocean
     READ = 'read'
     READWRITE = 'readwrite'
     WRITE = 'write'
-    VALUES = ['deny', 'admin', 'read', 'readwrite', 'write'].freeze
+    VALUES = %w[deny admin read readwrite write].freeze
     def self.from_value(value)
       value
     end
@@ -404,7 +404,7 @@ module OctridevDigitalocean
     CONSUME = 'consume'
     PRODUCE = 'produce'
     PRODUCECONSUME = 'produceconsume'
-    VALUES = ['admin', 'consume', 'produce', 'produceconsume'].freeze
+    VALUES = %w[admin consume produce produceconsume].freeze
     def self.from_value(value)
       value
     end
@@ -416,7 +416,7 @@ module OctridevDigitalocean
     READ = 'read'
     READWRITE = 'readwrite'
     WRITE = 'write'
-    VALUES = ['deny', 'admin', 'read', 'readwrite', 'write'].freeze
+    VALUES = %w[deny admin read readwrite write].freeze
     def self.from_value(value)
       value
     end

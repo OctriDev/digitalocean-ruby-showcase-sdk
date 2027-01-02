@@ -89,7 +89,7 @@ module OctridevDigitalocean
     CHANNEL_TYPE_EMAIL = 'CHANNEL_TYPE_EMAIL'
     CHANNEL_TYPE_SLACK = 'CHANNEL_TYPE_SLACK'
     CHANNEL_TYPE_WEBHOOK = 'CHANNEL_TYPE_WEBHOOK'
-    VALUES = ['CHANNEL_TYPE_EMAIL', 'CHANNEL_TYPE_SLACK', 'CHANNEL_TYPE_WEBHOOK'].freeze
+    VALUES = %w[CHANNEL_TYPE_EMAIL CHANNEL_TYPE_SLACK CHANNEL_TYPE_WEBHOOK].freeze
     def self.from_value(value)
       value
     end
@@ -139,7 +139,7 @@ module OctridevDigitalocean
   module NotificationChannelBindingNotifyOnItem
     SEVERITY_WARNING = 'SEVERITY_WARNING'
     SEVERITY_CRITICAL = 'SEVERITY_CRITICAL'
-    VALUES = ['SEVERITY_WARNING', 'SEVERITY_CRITICAL'].freeze
+    VALUES = %w[SEVERITY_WARNING SEVERITY_CRITICAL].freeze
     def self.from_value(value)
       value
     end
@@ -248,8 +248,7 @@ module OctridevDigitalocean
       rule_count: 'rule_count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of alert rules that reference this channel.

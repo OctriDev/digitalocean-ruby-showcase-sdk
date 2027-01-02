@@ -10,8 +10,7 @@ module OctridevDigitalocean
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[slug type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The slug identifier for the 1-Click application.
@@ -39,6 +38,7 @@ module OctridevDigitalocean
 
   class OneClicksAll
     include ::Enumerable
+
     FIELDS = {
       v1_clicks: '1_clicks'
     }.freeze
@@ -81,8 +81,7 @@ module OctridevDigitalocean
       cluster_uuid: 'cluster_uuid'
     }.freeze
     REQUIRED_FIELDS = %i[addon_slugs cluster_uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of 1-Click Application slugs to be
@@ -115,8 +114,7 @@ module OctridevDigitalocean
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A message about the result of the request.
@@ -143,7 +141,7 @@ module OctridevDigitalocean
   module OneClicksListType
     DROPLET = 'droplet'
     KUBERNETES = 'kubernetes'
-    VALUES = ['droplet', 'kubernetes'].freeze
+    VALUES = %w[droplet kubernetes].freeze
     def self.from_value(value)
       value
     end

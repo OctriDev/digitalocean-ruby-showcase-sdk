@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllVpcSubnets
     include ::Enumerable
+
     FIELDS = {
       vpc_subnet: 'vpc_subnet',
       links: 'links',
@@ -147,7 +148,7 @@ module OctridevDigitalocean
     REGULAR = 'REGULAR'
     MANAGED = 'MANAGED'
     OVERLAY = 'OVERLAY'
-    VALUES = ['REGULAR', 'MANAGED', 'OVERLAY'].freeze
+    VALUES = %w[REGULAR MANAGED OVERLAY].freeze
     def self.from_value(value)
       value
     end
@@ -159,8 +160,7 @@ module OctridevDigitalocean
       ip_range: 'ip_range'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The human-readable name of the VPC subnet.
@@ -189,6 +189,7 @@ module OctridevDigitalocean
 
   class VpcSubnetMembers
     include ::Enumerable
+
     FIELDS = {
       members: 'members',
       links: 'links',
@@ -276,8 +277,8 @@ module OctridevDigitalocean
     NAT_GATEWAY = 'nat_gateway'
     APP = 'app'
     NFS_SHARE = 'nfs_share'
-    VALUES = [
-      'droplet', 'loadbalancer', 'kubernetes', 'dbaas', 'nat_gateway', 'app', 'nfs_share'
+    VALUES = %w[
+      droplet loadbalancer kubernetes dbaas nat_gateway app nfs_share
     ].freeze
     def self.from_value(value)
       value
@@ -291,8 +292,7 @@ module OctridevDigitalocean
       resources: 'resources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of members in the VPC subnet.
@@ -323,8 +323,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The new human-readable name of the VPC subnet.

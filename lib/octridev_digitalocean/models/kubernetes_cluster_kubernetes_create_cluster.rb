@@ -12,8 +12,8 @@ module OctridevDigitalocean
     DELETED = 'deleted'
     UPGRADING = 'upgrading'
     DELETING = 'deleting'
-    VALUES = [
-      'running', 'provisioning', 'degraded', 'error', 'deleted', 'upgrading', 'deleting'
+    VALUES = %w[
+      running provisioning degraded error deleted upgrading deleting
     ].freeze
     def self.from_value(value)
       value
@@ -26,8 +26,7 @@ module OctridevDigitalocean
       registries: 'registries'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array containing the UUIDs of Kubernetes
@@ -59,8 +58,7 @@ module OctridevDigitalocean
       cluster_uuids: 'cluster_uuids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array containing the UUIDs of Kubernetes

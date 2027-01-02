@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllCertificates
     include ::Enumerable
+
     FIELDS = {
       certificates: 'certificates',
       links: 'links',
@@ -121,7 +122,7 @@ module OctridevDigitalocean
     PENDING = 'pending'
     VERIFIED = 'verified'
     ERROR = 'error'
-    VALUES = ['pending', 'verified', 'error'].freeze
+    VALUES = %w[pending verified error].freeze
     def self.from_value(value)
       value
     end
@@ -130,7 +131,7 @@ module OctridevDigitalocean
   module CertificateType
     CUSTOM = 'custom'
     LETS_ENCRYPT = 'lets_encrypt'
-    VALUES = ['custom', 'lets_encrypt'].freeze
+    VALUES = %w[custom lets_encrypt].freeze
     def self.from_value(value)
       value
     end
@@ -177,7 +178,7 @@ module OctridevDigitalocean
   module CertificateCreateBaseType
     CUSTOM = 'custom'
     LETS_ENCRYPT = 'lets_encrypt'
-    VALUES = ['custom', 'lets_encrypt'].freeze
+    VALUES = %w[custom lets_encrypt].freeze
     def self.from_value(value)
       value
     end

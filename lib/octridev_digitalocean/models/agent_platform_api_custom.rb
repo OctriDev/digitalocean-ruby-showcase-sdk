@@ -70,8 +70,7 @@ module OctridevDigitalocean
       public_endpoint_fqdn: 'public_endpoint_fqdn'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Private FQDN for the deployment
@@ -156,9 +155,9 @@ module OctridevDigitalocean
     SOURCE_TYPE_SPACES_BUCKET = 'SOURCE_TYPE_SPACES_BUCKET'
     SOURCE_TYPE_SDK_UPLOAD = 'SOURCE_TYPE_SDK_UPLOAD'
     SOURCE_TYPE_FINE_TUNING = 'SOURCE_TYPE_FINE_TUNING'
-    VALUES = [
-      'SOURCE_TYPE_UNSPECIFIED', 'SOURCE_TYPE_HUGGINGFACE', 'SOURCE_TYPE_SPACES_BUCKET',
-      'SOURCE_TYPE_SDK_UPLOAD', 'SOURCE_TYPE_FINE_TUNING'
+    VALUES = %w[
+      SOURCE_TYPE_UNSPECIFIED SOURCE_TYPE_HUGGINGFACE SOURCE_TYPE_SPACES_BUCKET
+      SOURCE_TYPE_SDK_UPLOAD SOURCE_TYPE_FINE_TUNING
     ].freeze
     def self.from_value(value)
       value
@@ -171,8 +170,7 @@ module OctridevDigitalocean
       tags: 'tags'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] List of tag strings

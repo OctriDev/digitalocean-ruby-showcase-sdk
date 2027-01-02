@@ -11,8 +11,7 @@ module OctridevDigitalocean
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = %i[to].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] One or more recipient email addresses, separated by commas,
@@ -140,10 +139,10 @@ module OctridevDigitalocean
     FILTER_OPERATOR_LESS_THAN_OR_EQUAL = 'FILTER_OPERATOR_LESS_THAN_OR_EQUAL'
     FILTER_OPERATOR_GREATER_THAN = 'FILTER_OPERATOR_GREATER_THAN'
     FILTER_OPERATOR_GREATER_THAN_OR_EQUAL = 'FILTER_OPERATOR_GREATER_THAN_OR_EQUAL'
-    VALUES = [
-      'FILTER_OPERATOR_EQUAL', 'FILTER_OPERATOR_NOT_EQUAL', 'FILTER_OPERATOR_LESS_THAN',
-      'FILTER_OPERATOR_LESS_THAN_OR_EQUAL', 'FILTER_OPERATOR_GREATER_THAN',
-      'FILTER_OPERATOR_GREATER_THAN_OR_EQUAL'
+    VALUES = %w[
+      FILTER_OPERATOR_EQUAL FILTER_OPERATOR_NOT_EQUAL FILTER_OPERATOR_LESS_THAN
+      FILTER_OPERATOR_LESS_THAN_OR_EQUAL FILTER_OPERATOR_GREATER_THAN
+      FILTER_OPERATOR_GREATER_THAN_OR_EQUAL
     ].freeze
     def self.from_value(value)
       value
@@ -158,8 +157,7 @@ module OctridevDigitalocean
       configured: 'configured'
     }.freeze
     REQUIRED_FIELDS = %i[configured].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the secret is configured.

@@ -93,7 +93,7 @@ module OctridevDigitalocean
     AUTO = 'auto'
     V_1536_X1024 = '1536x1024'
     V_1024_X1536 = '1024x1536'
-    VALUES = ['auto', '1536x1024', '1024x1536'].freeze
+    VALUES = %w[auto 1536x1024 1024x1536].freeze
     def self.from_value(value)
       value
     end
@@ -142,8 +142,7 @@ module OctridevDigitalocean
       include_usage: 'include_usage'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] If set, an additional chunk will be streamed before the
@@ -309,7 +308,7 @@ module OctridevDigitalocean
     SYSTEM = 'system'
     TOOL = 'tool'
     DEVELOPER = 'developer'
-    VALUES = ['user', 'assistant', 'system', 'tool', 'developer'].freeze
+    VALUES = %w[user assistant system tool developer].freeze
     def self.from_value(value)
       value
     end
@@ -328,8 +327,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the function to call.
@@ -392,7 +390,8 @@ module OctridevDigitalocean
   module CreateResponseRequestToolChoice
     def self.from_hash(hash)
       return CreateResponseRequestToolChoicePreset.from_value(hash) if hash.is_a?(::String)
-      return CreateResponseRequestToolChoiceFunction.from_hash(hash)
+
+      CreateResponseRequestToolChoiceFunction.from_hash(hash)
     end
   end
 
@@ -400,7 +399,7 @@ module OctridevDigitalocean
     NONE = 'none'
     AUTO = 'auto'
     REQUIRED = 'required'
-    VALUES = ['none', 'auto', 'required'].freeze
+    VALUES = %w[none auto required].freeze
     def self.from_value(value)
       value
     end
@@ -660,7 +659,7 @@ module OctridevDigitalocean
   module CreateResponseResponseOutputItemContentItemType
     REASONING_TEXT = 'reasoning_text'
     OUTPUT_TEXT = 'output_text'
-    VALUES = ['reasoning_text', 'output_text'].freeze
+    VALUES = %w[reasoning_text output_text].freeze
     def self.from_value(value)
       value
     end
@@ -670,7 +669,7 @@ module OctridevDigitalocean
     REASONING = 'reasoning'
     MESSAGE = 'message'
     FUNCTION_CALL = 'function_call'
-    VALUES = ['reasoning', 'message', 'function_call'].freeze
+    VALUES = %w[reasoning message function_call].freeze
     def self.from_value(value)
       value
     end

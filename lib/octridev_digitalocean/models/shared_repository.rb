@@ -10,8 +10,7 @@ module OctridevDigitalocean
       compressed_size_bytes: 'compressed_size_bytes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The digest of the blob
@@ -95,6 +94,7 @@ module OctridevDigitalocean
 
   class RepositoryManifests
     include ::Enumerable
+
     FIELDS = {
       manifests: 'manifests',
       links: 'links',
@@ -191,6 +191,7 @@ module OctridevDigitalocean
 
   class RepositoryTags
     include ::Enumerable
+
     FIELDS = {
       tags: 'tags',
       links: 'links',

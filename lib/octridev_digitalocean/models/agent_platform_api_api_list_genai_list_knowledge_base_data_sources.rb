@@ -7,6 +7,7 @@ module OctridevDigitalocean
   # A list of knowledge base data sources
   class ApiListKnowledgeBaseDataSourcesOutput
     include ::Enumerable
+
     FIELDS = {
       knowledge_base_data_sources: 'knowledge_base_data_sources',
       links: 'links',
@@ -59,6 +60,7 @@ module OctridevDigitalocean
   # Indexing jobs
   class ApiListKnowledgeBaseIndexingJobsOutput
     include ::Enumerable
+
     FIELDS = {
       jobs: 'jobs',
       links: 'links',
@@ -111,6 +113,7 @@ module OctridevDigitalocean
   # List of knowledge bases
   class ApiListKnowledgeBasesOutput
     include ::Enumerable
+
     FIELDS = {
       knowledge_bases: 'knowledge_bases',
       links: 'links',
@@ -162,6 +165,7 @@ module OctridevDigitalocean
 
   class ApiListModelAPIKeysOutput
     include ::Enumerable
+
     FIELDS = {
       api_key_infos: 'api_key_infos',
       links: 'links',
@@ -213,6 +217,7 @@ module OctridevDigitalocean
 
   class ApiListModelCatalogOutput
     include ::Enumerable
+
     FIELDS = {
       available_availability: 'available_availability',
       available_badges: 'available_badges',
@@ -287,6 +292,7 @@ module OctridevDigitalocean
 
   class ApiListModelEvaluationMetricsOutput
     include ::Enumerable
+
     FIELDS = {
       metrics: 'metrics'
     }.freeze
@@ -326,6 +332,7 @@ module OctridevDigitalocean
 
   class ApiListModelEvaluationPresetsOutput
     include ::Enumerable
+
     FIELDS = {
       presets: 'presets'
     }.freeze
@@ -366,6 +373,7 @@ module OctridevDigitalocean
 
   class ApiListModelEvaluationRunsOutput
     include ::Enumerable
+
     FIELDS = {
       available_candidate_types: 'available_candidate_types',
       available_statuses: 'available_statuses',
@@ -434,6 +442,7 @@ module OctridevDigitalocean
   # List of model router presets
   class ApiListModelRouterPresetsOutput
     include ::Enumerable
+
     FIELDS = {
       links: 'links',
       meta: 'meta',
@@ -486,6 +495,7 @@ module OctridevDigitalocean
   # List of model routers
   class ApiListModelRoutersOutput
     include ::Enumerable
+
     FIELDS = {
       links: 'links',
       meta: 'meta',
@@ -538,6 +548,7 @@ module OctridevDigitalocean
   # List of model router task presets
   class ApiListModelRouterTaskPresetsOutput
     include ::Enumerable
+
     FIELDS = {
       links: 'links',
       meta: 'meta',
@@ -590,6 +601,7 @@ module OctridevDigitalocean
   # A list of models
   class ApiListModelsOutputPublic
     include ::Enumerable
+
     FIELDS = {
       links: 'links',
       meta: 'meta',
@@ -643,6 +655,7 @@ module OctridevDigitalocean
   # specific agent.
   class ApiListOpenAIAPIKeysOutput
     include ::Enumerable
+
     FIELDS = {
       api_key_infos: 'api_key_infos',
       links: 'links',

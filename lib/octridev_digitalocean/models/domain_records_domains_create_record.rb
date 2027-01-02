@@ -18,8 +18,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data priority port flags tag].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -83,8 +82,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = %i[type name data flags tag].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[priority port weight flags tag].freeze
 
     # @return [Integer] A unique identifier for each domain record.
@@ -144,7 +142,7 @@ module OctridevDigitalocean
     SOA = 'SOA'
     SRV = 'SRV'
     TXT = 'TXT'
-    VALUES = ['A', 'AAAA', 'CAA', 'CNAME', 'MX', 'NS', 'SOA', 'SRV', 'TXT'].freeze
+    VALUES = %w[A AAAA CAA CNAME MX NS SOA SRV TXT].freeze
     def self.from_value(value)
       value
     end

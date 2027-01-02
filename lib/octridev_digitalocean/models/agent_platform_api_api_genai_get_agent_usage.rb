@@ -106,7 +106,7 @@ module OctridevDigitalocean
     SORT_DIRECTION_UNSPECIFIED = 'SORT_DIRECTION_UNSPECIFIED'
     SORT_DIRECTION_ASC = 'SORT_DIRECTION_ASC'
     SORT_DIRECTION_DESC = 'SORT_DIRECTION_DESC'
-    VALUES = ['SORT_DIRECTION_UNSPECIFIED', 'SORT_DIRECTION_ASC', 'SORT_DIRECTION_DESC'].freeze
+    VALUES = %w[SORT_DIRECTION_UNSPECIFIED SORT_DIRECTION_ASC SORT_DIRECTION_DESC].freeze
     def self.from_value(value)
       value
     end
@@ -120,8 +120,7 @@ module OctridevDigitalocean
       region: 'region'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :item_path
@@ -309,8 +308,7 @@ module OctridevDigitalocean
       usage_type: 'usage_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :tokens, :usage_type

@@ -53,7 +53,7 @@ module OctridevDigitalocean
     AVRO = 'AVRO'
     JSON = 'JSON'
     PROTOBUF = 'PROTOBUF'
-    VALUES = ['AVRO', 'JSON', 'PROTOBUF'].freeze
+    VALUES = %w[AVRO JSON PROTOBUF].freeze
     def self.from_value(value)
       value
     end

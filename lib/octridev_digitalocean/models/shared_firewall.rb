@@ -11,8 +11,7 @@ module OctridevDigitalocean
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :droplet_id, :removing, :status
@@ -113,7 +112,7 @@ module OctridevDigitalocean
     WAITING = 'waiting'
     SUCCEEDED = 'succeeded'
     FAILED = 'failed'
-    VALUES = ['waiting', 'succeeded', 'failed'].freeze
+    VALUES = %w[waiting succeeded failed].freeze
     def self.from_value(value)
       value
     end
@@ -269,7 +268,7 @@ module OctridevDigitalocean
   module FirewallRulesInboundRulesItemAction
     ALLOW = 'allow'
     DENY = 'deny'
-    VALUES = ['allow', 'deny'].freeze
+    VALUES = %w[allow deny].freeze
     def self.from_value(value)
       value
     end
@@ -279,7 +278,7 @@ module OctridevDigitalocean
     TCP = 'tcp'
     UDP = 'udp'
     ICMP = 'icmp'
-    VALUES = ['tcp', 'udp', 'icmp'].freeze
+    VALUES = %w[tcp udp icmp].freeze
     def self.from_value(value)
       value
     end
@@ -288,7 +287,7 @@ module OctridevDigitalocean
   module FirewallRulesOutboundRulesItemAction
     ALLOW = 'allow'
     DENY = 'deny'
-    VALUES = ['allow', 'deny'].freeze
+    VALUES = %w[allow deny].freeze
     def self.from_value(value)
       value
     end
@@ -298,7 +297,7 @@ module OctridevDigitalocean
     TCP = 'tcp'
     UDP = 'udp'
     ICMP = 'icmp'
-    VALUES = ['tcp', 'udp', 'icmp'].freeze
+    VALUES = %w[tcp udp icmp].freeze
     def self.from_value(value)
       value
     end

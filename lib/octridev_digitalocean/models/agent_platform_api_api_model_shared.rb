@@ -198,8 +198,8 @@ module OctridevDigitalocean
     MODEL_BILLING_MODE_UNSPECIFIED = 'MODEL_BILLING_MODE_UNSPECIFIED'
     MODEL_BILLING_MODE_INTERACTIVE = 'MODEL_BILLING_MODE_INTERACTIVE'
     MODEL_BILLING_MODE_BATCH = 'MODEL_BILLING_MODE_BATCH'
-    VALUES = [
-      'MODEL_BILLING_MODE_UNSPECIFIED', 'MODEL_BILLING_MODE_INTERACTIVE', 'MODEL_BILLING_MODE_BATCH'
+    VALUES = %w[
+      MODEL_BILLING_MODE_UNSPECIFIED MODEL_BILLING_MODE_INTERACTIVE MODEL_BILLING_MODE_BATCH
     ].freeze
     def self.from_value(value)
       value
@@ -250,7 +250,12 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :availability, :capabilities, :name, :parameter_count, :provider, :short_description,
+    attr_reader :availability,
+                :capabilities,
+                :name,
+                :parameter_count,
+                :provider,
+                :short_description,
                 :type
     # @return [Array_of_String] Badges for models
     attr_reader :badges
@@ -338,7 +343,12 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :availability, :capabilities, :name, :parameter_count, :provider, :short_description,
+    attr_reader :availability,
+                :capabilities,
+                :name,
+                :parameter_count,
+                :provider,
+                :short_description,
                 :type
     # @return [Array_of_String] Badges for models
     attr_reader :badges
@@ -394,8 +404,8 @@ module OctridevDigitalocean
     MODEL_CATALOG_SORT_BY_CREATED_AT = 'MODEL_CATALOG_SORT_BY_CREATED_AT'
     MODEL_CATALOG_SORT_BY_NAME = 'MODEL_CATALOG_SORT_BY_NAME'
     MODEL_CATALOG_SORT_BY_PRICE = 'MODEL_CATALOG_SORT_BY_PRICE'
-    VALUES = [
-      'MODEL_CATALOG_SORT_BY_CREATED_AT', 'MODEL_CATALOG_SORT_BY_NAME', 'MODEL_CATALOG_SORT_BY_PRICE'
+    VALUES = %w[
+      MODEL_CATALOG_SORT_BY_CREATED_AT MODEL_CATALOG_SORT_BY_NAME MODEL_CATALOG_SORT_BY_PRICE
     ].freeze
     def self.from_value(value)
       value
@@ -409,8 +419,7 @@ module OctridevDigitalocean
       endpoint: 'endpoint'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Capabilities supported by this endpoint (e.g.

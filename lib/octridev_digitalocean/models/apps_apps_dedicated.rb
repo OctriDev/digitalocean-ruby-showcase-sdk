@@ -43,7 +43,7 @@ module OctridevDigitalocean
     ASSIGNING = 'ASSIGNING'
     ASSIGNED = 'ASSIGNED'
     REMOVED = 'REMOVED'
-    VALUES = ['UNKNOWN', 'ASSIGNING', 'ASSIGNED', 'REMOVED'].freeze
+    VALUES = %w[UNKNOWN ASSIGNING ASSIGNED REMOVED].freeze
     def self.from_value(value)
       value
     end

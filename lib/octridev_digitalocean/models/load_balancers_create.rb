@@ -241,8 +241,7 @@ module OctridevDigitalocean
       droplet_ids: 'droplet_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Integer] An array containing the IDs of the Droplets
@@ -272,8 +271,7 @@ module OctridevDigitalocean
       tag: 'tag'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of a Droplet tag corresponding to Droplets
@@ -303,8 +301,7 @@ module OctridevDigitalocean
       ip: 'ip'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] An optional IP address to assign to the load balancer from

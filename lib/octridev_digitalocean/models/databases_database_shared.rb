@@ -9,8 +9,7 @@ module OctridevDigitalocean
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the database.
@@ -112,8 +111,7 @@ module OctridevDigitalocean
       backup_interval_hours: 'backup_interval_hours'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The hour of the day when the backup is scheduled (in UTC).
@@ -143,6 +141,7 @@ module OctridevDigitalocean
 
   class DatabaseBackups
     include ::Enumerable
+
     FIELDS = {
       backups: 'backups',
       scheduled_backup_time: 'scheduled_backup_time',
@@ -199,8 +198,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] This is provided as a convenience and should be able to be
@@ -250,8 +248,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] This is provided as a convenience and should be able to be
@@ -300,8 +297,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -354,8 +350,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -408,8 +403,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -462,8 +456,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -513,8 +506,7 @@ module OctridevDigitalocean
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = %i[day hour].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The day of the week on which to apply maintenance updates.

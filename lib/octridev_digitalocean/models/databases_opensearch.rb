@@ -7,6 +7,7 @@ module OctridevDigitalocean
   class OpensearchAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       http_max_content_length_bytes: 'http_max_content_length_bytes',
       http_max_header_size_bytes: 'http_max_header_size_bytes',
@@ -51,8 +52,7 @@ module OctridevDigitalocean
       keep_index_refresh_interval: 'keep_index_refresh_interval'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Maximum content length for HTTP requests to the OpenSearch
@@ -216,8 +216,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] This is provided as a convenience and should be able to be
@@ -352,7 +351,7 @@ module OctridevDigitalocean
     OPEN = 'open'
     CLOSE = 'close'
     NONE = 'none'
-    VALUES = ['unknown', 'open', 'close', 'none'].freeze
+    VALUES = %w[unknown open close none].freeze
     def self.from_value(value)
       value
     end
@@ -403,6 +402,7 @@ module OctridevDigitalocean
 
   class OpensearchIndexes
     include ::Enumerable
+
     FIELDS = {
       indexes: 'indexes'
     }.freeze
@@ -441,6 +441,7 @@ module OctridevDigitalocean
 
   class OpensearchLogsink
     include LogsinkUpdateConfig
+
     FIELDS = {
       url: 'url',
       index_prefix: 'index_prefix',
@@ -449,8 +450,7 @@ module OctridevDigitalocean
       ca: 'ca'
     }.freeze
     REQUIRED_FIELDS = %i[url index_prefix].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Opensearch connection URL

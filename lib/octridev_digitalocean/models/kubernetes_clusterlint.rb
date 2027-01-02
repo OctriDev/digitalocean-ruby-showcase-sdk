@@ -12,8 +12,7 @@ module OctridevDigitalocean
       exclude_checks: 'exclude_checks'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of check groups that will be run when
@@ -55,8 +54,7 @@ module OctridevDigitalocean
       namespace: 'namespace'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the object
@@ -129,6 +127,7 @@ module OctridevDigitalocean
 
   class ClusterlintResults
     include ::Enumerable
+
     FIELDS = {
       run_id: 'run_id',
       requested_at: 'requested_at',
@@ -187,8 +186,7 @@ module OctridevDigitalocean
       run_id: 'run_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] ID of the clusterlint run that can be used later to fetch

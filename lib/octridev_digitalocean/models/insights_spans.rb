@@ -81,7 +81,7 @@ module OctridevDigitalocean
     LTE = 'lte'
     IN = 'in'
     EXISTS = 'exists'
-    VALUES = ['eq', 'neq', 'gt', 'gte', 'lt', 'lte', 'in', 'exists'].freeze
+    VALUES = %w[eq neq gt gte lt lte in exists].freeze
     def self.from_value(value)
       value
     end
@@ -93,7 +93,7 @@ module OctridevDigitalocean
     OR = 'or'
     NOT = 'not'
     TEXT_SEARCH = 'text_search'
-    VALUES = ['condition', 'and', 'or', 'not', 'text_search'].freeze
+    VALUES = %w[condition and or not text_search].freeze
     def self.from_value(value)
       value
     end
@@ -144,7 +144,7 @@ module OctridevDigitalocean
   module SpansFilterFieldScope
     RESOURCE = 'resource'
     ATTRIBUTES = 'attributes'
-    VALUES = ['resource', 'attributes'].freeze
+    VALUES = %w[resource attributes].freeze
     def self.from_value(value)
       value
     end
@@ -192,7 +192,8 @@ module OctridevDigitalocean
       return hash if hash.is_a?(::Numeric)
       return hash if [true, false].include?(hash)
       return hash if hash.is_a?(::Array)
-      return SpansFilterValueObject.from_hash(hash)
+
+      SpansFilterValueObject.from_hash(hash)
     end
   end
 
@@ -201,7 +202,7 @@ module OctridevDigitalocean
     NUMBER = 'number'
     BOOL = 'bool'
     STRING_ARRAY = 'string_array'
-    VALUES = ['string', 'number', 'bool', 'string_array'].freeze
+    VALUES = %w[string number bool string_array].freeze
     def self.from_value(value)
       value
     end
@@ -251,7 +252,7 @@ module OctridevDigitalocean
   module SpansOrderByDirection
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -263,8 +264,7 @@ module OctridevDigitalocean
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Maximum number of spans to return. Defaults to 100 and
@@ -295,8 +295,7 @@ module OctridevDigitalocean
       has_more: 'hasMore'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether more spans matched than were returned in this
@@ -426,8 +425,7 @@ module OctridevDigitalocean
       absolute: 'absolute'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A relative time. Use `now` for the current time, a bare

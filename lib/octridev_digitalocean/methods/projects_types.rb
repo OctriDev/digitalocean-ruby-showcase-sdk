@@ -171,7 +171,7 @@ module OctridevDigitalocean
         DEVELOPMENT = 'Development'
         STAGING = 'Staging'
         PRODUCTION = 'Production'
-        VALUES = ['Development', 'Staging', 'Production'].freeze
+        VALUES = %w[Development Staging Production].freeze
         def self.from_value(value)
           value
         end
@@ -181,7 +181,7 @@ module OctridevDigitalocean
         DEVELOPMENT = 'Development'
         STAGING = 'Staging'
         PRODUCTION = 'Production'
-        VALUES = ['Development', 'Staging', 'Production'].freeze
+        VALUES = %w[Development Staging Production].freeze
         def self.from_value(value)
           value
         end
@@ -191,7 +191,7 @@ module OctridevDigitalocean
         DEVELOPMENT = 'Development'
         STAGING = 'Staging'
         PRODUCTION = 'Production'
-        VALUES = ['Development', 'Staging', 'Production'].freeze
+        VALUES = %w[Development Staging Production].freeze
         def self.from_value(value)
           value
         end

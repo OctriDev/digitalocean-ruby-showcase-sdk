@@ -7,6 +7,7 @@ module OctridevDigitalocean
   module TagsArrayRead
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
@@ -288,6 +289,7 @@ module OctridevDigitalocean
 
   class Volumes
     include ::Enumerable
+
     FIELDS = {
       volumes: 'volumes',
       links: 'links',
@@ -445,8 +447,7 @@ module OctridevDigitalocean
       snapshot_id: 'snapshot_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the volume snapshot from which to
@@ -473,6 +474,7 @@ module OctridevDigitalocean
 
   class VolumeSnapshots
     include ::Enumerable
+
     FIELDS = {
       snapshots: 'snapshots',
       links: 'links',
@@ -614,8 +616,7 @@ module OctridevDigitalocean
       filesystem_type: 'filesystem_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the filesystem type to be used on the volume.

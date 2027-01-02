@@ -10,8 +10,7 @@ module OctridevDigitalocean
       base_template: 'base_template'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :source_oci_ref, :base_template

@@ -47,7 +47,7 @@ module OctridevDigitalocean
     AVRO = 'AVRO'
     JSON = 'JSON'
     PROTOBUF = 'PROTOBUF'
-    VALUES = ['AVRO', 'JSON', 'PROTOBUF'].freeze
+    VALUES = %w[AVRO JSON PROTOBUF].freeze
     def self.from_value(value)
       value
     end
@@ -94,8 +94,7 @@ module OctridevDigitalocean
       regions: 'regions'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of strings containing the names of
@@ -131,8 +130,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -185,8 +183,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -322,7 +319,7 @@ module OctridevDigitalocean
     RESIZING = 'resizing'
     MIGRATING = 'migrating'
     FORKING = 'forking'
-    VALUES = ['creating', 'online', 'resizing', 'migrating', 'forking'].freeze
+    VALUES = %w[creating online resizing migrating forking].freeze
     def self.from_value(value)
       value
     end
@@ -372,8 +369,7 @@ module OctridevDigitalocean
       versions: 'versions'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of strings containing the names of

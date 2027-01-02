@@ -77,8 +77,7 @@ module OctridevDigitalocean
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The usage percentage of the chunk.

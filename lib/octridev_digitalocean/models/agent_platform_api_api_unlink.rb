@@ -79,8 +79,7 @@ module OctridevDigitalocean
       parent_agent_uuid: 'parent_agent_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Routed agent id

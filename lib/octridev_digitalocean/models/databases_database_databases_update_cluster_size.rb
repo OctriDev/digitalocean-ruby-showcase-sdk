@@ -80,8 +80,13 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = %i[tags db_names users].freeze
 
-    attr_reader :connection, :private_connection, :standby_connection, :standby_private_connection,
-                :users, :maintenance_window, :rules
+    attr_reader :connection,
+                :private_connection,
+                :standby_connection,
+                :standby_private_connection,
+                :users,
+                :maintenance_window,
+                :rules
     # @return [String] A unique ID that can be used to identify and reference a
     #   database cluster.
     attr_reader :id
@@ -184,9 +189,9 @@ module OctridevDigitalocean
     OPENSEARCH = 'opensearch'
     ADVANCED_PG = 'advanced_pg'
     ADVANCED_MYSQL = 'advanced_mysql'
-    VALUES = [
-      'pg', 'mysql', 'redis', 'valkey', 'mongodb', 'kafka', 'opensearch', 'advanced_pg',
-      'advanced_mysql'
+    VALUES = %w[
+      pg mysql redis valkey mongodb kafka opensearch advanced_pg
+      advanced_mysql
     ].freeze
     def self.from_value(value)
       value
@@ -199,7 +204,7 @@ module OctridevDigitalocean
     RESIZING = 'resizing'
     MIGRATING = 'migrating'
     FORKING = 'forking'
-    VALUES = ['creating', 'online', 'resizing', 'migrating', 'forking'].freeze
+    VALUES = %w[creating online resizing migrating forking].freeze
     def self.from_value(value)
       value
     end
@@ -212,8 +217,7 @@ module OctridevDigitalocean
       storage_size_mib: 'storage_size_mib'
     }.freeze
     REQUIRED_FIELDS = %i[size num_nodes].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A slug identifier representing desired the size of the
@@ -280,6 +284,7 @@ module OctridevDigitalocean
 
   class DatabaseClusters
     include ::Enumerable
+
     FIELDS = {
       databases: 'databases'
     }.freeze
@@ -425,8 +430,7 @@ module OctridevDigitalocean
       ssl: 'ssl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A connection string in the format accepted by the `psql`
@@ -498,8 +502,7 @@ module OctridevDigitalocean
       sizes: 'sizes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :num_nodes
@@ -533,8 +536,7 @@ module OctridevDigitalocean
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = %i[day hour].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The day of the week on which to apply maintenance updates.
@@ -573,8 +575,7 @@ module OctridevDigitalocean
       hour: 'hour'
     }.freeze
     REQUIRED_FIELDS = %i[day hour].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The day of the week on which to apply maintenance updates.

@@ -81,7 +81,7 @@ module OctridevDigitalocean
   module CheckpointKind
     EXPLICIT = 'explicit'
     IMPLICIT = 'implicit'
-    VALUES = ['explicit', 'implicit'].freeze
+    VALUES = %w[explicit implicit].freeze
     def self.from_value(value)
       value
     end
@@ -91,7 +91,7 @@ module OctridevDigitalocean
     PENDING = 'PENDING'
     READY = 'READY'
     FAILED = 'FAILED'
-    VALUES = ['PENDING', 'READY', 'FAILED'].freeze
+    VALUES = %w[PENDING READY FAILED].freeze
     def self.from_value(value)
       value
     end

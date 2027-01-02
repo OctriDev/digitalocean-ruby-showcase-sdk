@@ -10,8 +10,7 @@ module OctridevDigitalocean
       service_cnames: 'service_cnames'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] An array of custom CNAMEs for the database

@@ -100,7 +100,7 @@ module OctridevDigitalocean
     RUNNING = 'running'
     DRAINING = 'draining'
     DELETING = 'deleting'
-    VALUES = ['provisioning', 'running', 'draining', 'deleting'].freeze
+    VALUES = %w[provisioning running draining deleting].freeze
     def self.from_value(value)
       value
     end

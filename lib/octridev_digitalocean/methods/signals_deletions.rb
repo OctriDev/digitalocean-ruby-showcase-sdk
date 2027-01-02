@@ -69,10 +69,13 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :edges) || []
             break if items.empty?
+
             items.each { |item| y << item }
             break unless SdkClient.page_value(page, :page_info, :has_next_page)
+
             next_cursor = SdkClient.page_value(page, :page_info, :end_cursor)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -95,10 +98,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :edges) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :page_info, :end_cursor)
             has_more = SdkClient.page_value(page, :page_info, :has_next_page) && !next_cursor.nil?
             y << SignalsListDeletionsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end

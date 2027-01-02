@@ -40,6 +40,7 @@ module OctridevDigitalocean
 
   class DefinitionsListSessionsResponse
     include ::Enumerable
+
     FIELDS = {
       sessions: 'sessions',
       next_page_token: 'next_page_token'

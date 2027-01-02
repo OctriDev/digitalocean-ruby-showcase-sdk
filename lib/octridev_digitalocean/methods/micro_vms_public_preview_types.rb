@@ -11,8 +11,7 @@ module OctridevDigitalocean
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A name for the checkpoint. If you omit it, a name such as

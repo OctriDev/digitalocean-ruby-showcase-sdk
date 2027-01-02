@@ -171,7 +171,7 @@ module OctridevDigitalocean
   module SessionToolsReferencesItemKind
     SESSION_TOOL_REFERENCE_KIND_TOOL = 'SESSION_TOOL_REFERENCE_KIND_TOOL'
     SESSION_TOOL_REFERENCE_KIND_TOOLBELT = 'SESSION_TOOL_REFERENCE_KIND_TOOLBELT'
-    VALUES = ['SESSION_TOOL_REFERENCE_KIND_TOOL', 'SESSION_TOOL_REFERENCE_KIND_TOOLBELT'].freeze
+    VALUES = %w[SESSION_TOOL_REFERENCE_KIND_TOOL SESSION_TOOL_REFERENCE_KIND_TOOLBELT].freeze
     def self.from_value(value)
       value
     end
@@ -258,8 +258,7 @@ module OctridevDigitalocean
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[metrics logs traces].freeze
 
     # @return [Boolean] Accepted and stored for parity with the Insights schema.
@@ -295,8 +294,7 @@ module OctridevDigitalocean
       vpc_uuid: 'vpcUuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] UUID of a VPC owned by your team, in a region that supports
@@ -409,7 +407,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -419,7 +417,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end

@@ -67,7 +67,7 @@ module OctridevDigitalocean
     NOUL = 'noul'
     CHOICE = 'choice'
     SCORE = 'score'
-    VALUES = ['noul', 'choice', 'score'].freeze
+    VALUES = %w[noul choice score].freeze
     def self.from_value(value)
       value
     end
@@ -128,7 +128,7 @@ module OctridevDigitalocean
     NOUL = 'noul'
     CHOICE = 'choice'
     SCORE = 'score'
-    VALUES = ['noul', 'choice', 'score'].freeze
+    VALUES = %w[noul choice score].freeze
     def self.from_value(value)
       value
     end
@@ -227,8 +227,7 @@ module OctridevDigitalocean
       output_tokens: 'output_tokens'
     }.freeze
     REQUIRED_FIELDS = %i[input_tokens output_tokens].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of input tokens consumed by the request.

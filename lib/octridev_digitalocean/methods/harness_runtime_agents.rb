@@ -81,9 +81,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :configs) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -108,10 +110,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :configs) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << HarnessListConfigsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -149,7 +153,7 @@ module OctridevDigitalocean
         Validation.validate_length('name', name, min: 1, max: 64)
         Validation.validate_pattern('name', name, '^[A-Za-z0-9]([A-Za-z0-9._-]{0,62}[A-Za-z0-9])?$')
 
-        Validation.validate_length('manifest_yaml', manifest_yaml, max: 524288)
+        Validation.validate_length('manifest_yaml', manifest_yaml, max: 524_288)
 
         SdkClient.request(
           'POST',
@@ -392,9 +396,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :sessions) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -421,10 +427,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :sessions) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << HarnessListConfigSessionsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -550,9 +558,11 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :sessions) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_page_token)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -581,10 +591,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :sessions) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_page_token)
             has_more = !next_cursor.nil?
             y << HarnessListSessionsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end

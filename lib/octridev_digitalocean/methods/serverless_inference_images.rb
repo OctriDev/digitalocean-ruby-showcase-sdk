@@ -148,24 +148,27 @@ module OctridevDigitalocean
         request_options: nil,
         &block
       )
-        return enum_for(
-          __method__,
-          config: config,
-          prompt: prompt,
-          model: model,
-          n: n,
-          moderation: moderation,
-          background: background,
-          output_format: output_format,
-          output_compression: output_compression,
-          quality: quality,
-          size: size,
-          partial_images: partial_images,
-          user: user,
-          request_options: request_options
-        ) unless block
+        unless block
+          return enum_for(
+            __method__,
+            config: config,
+            prompt: prompt,
+            model: model,
+            n: n,
+            moderation: moderation,
+            background: background,
+            output_format: output_format,
+            output_compression: output_compression,
+            quality: quality,
+            size: size,
+            partial_images: partial_images,
+            user: user,
+            request_options: request_options
+          )
+        end
         SdkClient.stream(
-          'POST', '/v1/images/generations',
+          'POST',
+          '/v1/images/generations',
           config: config,
           body: {
             'prompt' => prompt,
@@ -186,7 +189,7 @@ module OctridevDigitalocean
           content_type: 'application/json',
           operation_id: 'inference_create_image_stream',
           stream_format: :sse,
-          stream_media_type: "text/event-stream",
+          stream_media_type: 'text/event-stream',
           request_options: request_options,
           errors: {
             '401' => ::OctridevDigitalocean::ApiError,
@@ -196,6 +199,7 @@ module OctridevDigitalocean
           error_frames: true
         ).each do |ev|
           break if ev.data == '[DONE]'
+
           decoded = JSON.parse(ev.data)
           block.call(SdkClient.decode_event(decoded, ::OctridevDigitalocean::ImageGenPartialImageEvent))
         end

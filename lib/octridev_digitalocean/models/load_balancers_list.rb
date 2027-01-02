@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllLoadBalancers
     include ::Enumerable
+
     FIELDS = {
       load_balancers: 'load_balancers',
       links: 'links',
@@ -58,8 +59,7 @@ module OctridevDigitalocean
       certificate_id: 'certificate_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] FQDN to associate with a Global load balancer.
@@ -194,7 +194,7 @@ module OctridevDigitalocean
     HTTP3 = 'http3'
     TCP = 'tcp'
     UDP = 'udp'
-    VALUES = ['http', 'https', 'http2', 'http3', 'tcp', 'udp'].freeze
+    VALUES = %w[http https http2 http3 tcp udp].freeze
     def self.from_value(value)
       value
     end
@@ -206,7 +206,7 @@ module OctridevDigitalocean
     HTTP2 = 'http2'
     TCP = 'tcp'
     UDP = 'udp'
-    VALUES = ['http', 'https', 'http2', 'tcp', 'udp'].freeze
+    VALUES = %w[http https http2 tcp udp].freeze
     def self.from_value(value)
       value
     end
@@ -218,8 +218,7 @@ module OctridevDigitalocean
       is_enabled: 'is_enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] A boolean flag to enable CDN caching.
@@ -306,7 +305,7 @@ module OctridevDigitalocean
     HTTP = 'http'
     HTTPS = 'https'
     HTTP2 = 'http2'
-    VALUES = ['http', 'https', 'http2'].freeze
+    VALUES = %w[http https http2].freeze
     def self.from_value(value)
       value
     end
@@ -375,7 +374,7 @@ module OctridevDigitalocean
     HTTP = 'http'
     HTTPS = 'https'
     TCP = 'tcp'
-    VALUES = ['http', 'https', 'tcp'].freeze
+    VALUES = %w[http https tcp].freeze
     def self.from_value(value)
       value
     end
@@ -389,8 +388,7 @@ module OctridevDigitalocean
       allow: 'allow'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] the rules for denying traffic to the load balancer

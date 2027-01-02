@@ -434,7 +434,7 @@ module OctridevDigitalocean
         ELASTICSEARCH = 'elasticsearch'
         OPENSEARCH = 'opensearch'
         DATADOG = 'datadog'
-        VALUES = ['rsyslog', 'elasticsearch', 'opensearch', 'datadog'].freeze
+        VALUES = %w[rsyslog elasticsearch opensearch datadog].freeze
         def self.from_value(value)
           value
         end
@@ -448,9 +448,9 @@ module OctridevDigitalocean
         FORWARD_TRANSITIVE = 'FORWARD_TRANSITIVE'
         FULL = 'FULL'
         FULL_TRANSITIVE = 'FULL_TRANSITIVE'
-        VALUES = [
-          'NONE', 'BACKWARD', 'BACKWARD_TRANSITIVE', 'FORWARD', 'FORWARD_TRANSITIVE', 'FULL',
-          'FULL_TRANSITIVE'
+        VALUES = %w[
+          NONE BACKWARD BACKWARD_TRANSITIVE FORWARD FORWARD_TRANSITIVE FULL
+          FULL_TRANSITIVE
         ].freeze
         def self.from_value(value)
           value
@@ -467,9 +467,9 @@ module OctridevDigitalocean
         OPENSEARCH = 'opensearch'
         ADVANCED_PG = 'advanced_pg'
         ADVANCED_MYSQL = 'advanced_mysql'
-        VALUES = [
-          'pg', 'mysql', 'redis', 'valkey', 'mongodb', 'kafka', 'opensearch', 'advanced_pg',
-          'advanced_mysql'
+        VALUES = %w[
+          pg mysql redis valkey mongodb kafka opensearch advanced_pg
+          advanced_mysql
         ].freeze
         def self.from_value(value)
           value
@@ -484,9 +484,9 @@ module OctridevDigitalocean
         FORWARD_TRANSITIVE = 'FORWARD_TRANSITIVE'
         FULL = 'FULL'
         FULL_TRANSITIVE = 'FULL_TRANSITIVE'
-        VALUES = [
-          'NONE', 'BACKWARD', 'BACKWARD_TRANSITIVE', 'FORWARD', 'FORWARD_TRANSITIVE', 'FULL',
-          'FULL_TRANSITIVE'
+        VALUES = %w[
+          NONE BACKWARD BACKWARD_TRANSITIVE FORWARD FORWARD_TRANSITIVE FULL
+          FULL_TRANSITIVE
         ].freeze
         def self.from_value(value)
           value
@@ -497,7 +497,7 @@ module OctridevDigitalocean
         AVRO = 'AVRO'
         JSON = 'JSON'
         PROTOBUF = 'PROTOBUF'
-        VALUES = ['AVRO', 'JSON', 'PROTOBUF'].freeze
+        VALUES = %w[AVRO JSON PROTOBUF].freeze
         def self.from_value(value)
           value
         end

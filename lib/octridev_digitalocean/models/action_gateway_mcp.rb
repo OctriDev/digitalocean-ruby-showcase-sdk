@@ -109,7 +109,7 @@ module OctridevDigitalocean
     NONE = 'none'
     SECRET = 'secret'
     CONNECTION = 'connection'
-    VALUES = ['none', 'secret', 'connection'].freeze
+    VALUES = %w[none secret connection].freeze
     def self.from_value(value)
       value
     end
@@ -120,7 +120,7 @@ module OctridevDigitalocean
     OK = 'ok'
     FAILED = 'failed'
     UNSUPPORTED_PROTOCOL = 'unsupported_protocol'
-    VALUES = ['pending', 'ok', 'failed', 'unsupported_protocol'].freeze
+    VALUES = %w[pending ok failed unsupported_protocol].freeze
     def self.from_value(value)
       value
     end
@@ -236,7 +236,7 @@ module OctridevDigitalocean
     NONE = 'none'
     SECRET = 'secret'
     CONNECTION = 'connection'
-    VALUES = ['none', 'secret', 'connection'].freeze
+    VALUES = %w[none secret connection].freeze
     def self.from_value(value)
       value
     end
@@ -290,8 +290,7 @@ module OctridevDigitalocean
       user_id: 'user_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Required for a server registered with `credentialRefSource`
@@ -329,8 +328,7 @@ module OctridevDigitalocean
       quarantine_reason: 'quarantineReason'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Tool name as the server reports it, normalized to the
@@ -375,8 +373,7 @@ module OctridevDigitalocean
       user_id: 'user_id'
     }.freeze
     REQUIRED_FIELDS = %i[enabled_tool_slugs].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The complete set of tool slugs
@@ -412,8 +409,7 @@ module OctridevDigitalocean
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Replaces the stored description; empty clears it. At most

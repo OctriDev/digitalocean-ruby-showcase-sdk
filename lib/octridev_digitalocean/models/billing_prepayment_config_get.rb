@@ -101,8 +101,7 @@ module OctridevDigitalocean
       month_to_date_balance: 'month_to_date_balance'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Current prepayment balance. Decimal dollars, e.g.
@@ -176,8 +175,7 @@ module OctridevDigitalocean
       count: 'count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Amount of the charge
@@ -251,8 +249,7 @@ module OctridevDigitalocean
       amount: 'amount'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the charge

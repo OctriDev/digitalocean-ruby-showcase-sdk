@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class AllCheckpoints
     include ::Enumerable
+
     FIELDS = {
       checkpoints: 'checkpoints',
       links: 'links',
@@ -52,6 +53,7 @@ module OctridevDigitalocean
 
   class AllMicrovms
     include ::Enumerable
+
     FIELDS = {
       microvms: 'microvms',
       links: 'links',
@@ -172,9 +174,9 @@ module OctridevDigitalocean
     CHECKPOINT_FAILED = 'CHECKPOINT_FAILED'
     CHECKPOINT_DELETING = 'CHECKPOINT_DELETING'
     CHECKPOINT_DELETED = 'CHECKPOINT_DELETED'
-    VALUES = [
-      'CHECKPOINT_CREATING', 'CHECKPOINT_AVAILABLE', 'CHECKPOINT_FAILED', 'CHECKPOINT_DELETING',
-      'CHECKPOINT_DELETED'
+    VALUES = %w[
+      CHECKPOINT_CREATING CHECKPOINT_AVAILABLE CHECKPOINT_FAILED CHECKPOINT_DELETING
+      CHECKPOINT_DELETED
     ].freeze
     def self.from_value(value)
       value
@@ -224,8 +226,7 @@ module OctridevDigitalocean
       cwd: 'cwd'
     }.freeze
     REQUIRED_FIELDS = %i[argv].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The command and its arguments.
@@ -261,8 +262,7 @@ module OctridevDigitalocean
       truncated: 'truncated'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The command's standard output. Bytes that are not valid
@@ -410,7 +410,7 @@ module OctridevDigitalocean
   module MicrovmHttpProtocol
     HTTP = 'http'
     HTTP2 = 'http2'
-    VALUES = ['http', 'http2'].freeze
+    VALUES = %w[http http2].freeze
     def self.from_value(value)
       value
     end
@@ -419,7 +419,7 @@ module OctridevDigitalocean
   module MicrovmNetworking
     PUBLIC = 'public'
     VPC = 'vpc'
-    VALUES = ['public', 'vpc'].freeze
+    VALUES = %w[public vpc].freeze
     def self.from_value(value)
       value
     end
@@ -435,9 +435,9 @@ module OctridevDigitalocean
     TERMINATED = 'terminated'
     FAILED = 'failed'
     UNKNOWN = 'unknown'
-    VALUES = [
-      'creating', 'running', 'pausing', 'paused', 'resuming', 'terminating', 'terminated', 'failed',
-      'unknown'
+    VALUES = %w[
+      creating running pausing paused resuming terminating terminated failed
+      unknown
     ].freeze
     def self.from_value(value)
       value
@@ -452,8 +452,7 @@ module OctridevDigitalocean
       idle_timeout: 'idle_timeout'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether auto-pause is on. Always `true`.
@@ -621,7 +620,7 @@ module OctridevDigitalocean
   module MicrovmCreateRequestHttpProtocol
     HTTP = 'http'
     HTTP2 = 'http2'
-    VALUES = ['http', 'http2'].freeze
+    VALUES = %w[http http2].freeze
     def self.from_value(value)
       value
     end
@@ -630,7 +629,7 @@ module OctridevDigitalocean
   module MicrovmCreateRequestNetworking
     PUBLIC = 'public'
     VPC = 'vpc'
-    VALUES = ['public', 'vpc'].freeze
+    VALUES = %w[public vpc].freeze
     def self.from_value(value)
       value
     end
@@ -643,8 +642,7 @@ module OctridevDigitalocean
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A service-defined error code.

@@ -126,7 +126,7 @@ module OctridevDigitalocean
     PENDING = 'pending'
     DELETED = 'deleted'
     RETIRED = 'retired'
-    VALUES = ['NEW', 'available', 'pending', 'deleted', 'retired'].freeze
+    VALUES = %w[NEW available pending deleted retired].freeze
     def self.from_value(value)
       value
     end
@@ -138,7 +138,7 @@ module OctridevDigitalocean
     BACKUP = 'backup'
     CUSTOM = 'custom'
     ADMIN = 'admin'
-    VALUES = ['base', 'snapshot', 'backup', 'custom', 'admin'].freeze
+    VALUES = %w[base snapshot backup custom admin].freeze
     def self.from_value(value)
       value
     end

@@ -11,8 +11,7 @@ module OctridevDigitalocean
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to enable signals collection for this source.
@@ -41,8 +40,7 @@ module OctridevDigitalocean
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether to enable signals collection for this environment.

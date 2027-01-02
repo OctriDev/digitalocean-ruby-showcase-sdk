@@ -634,7 +634,7 @@ module OctridevDigitalocean
   module DropletsListType
     DROPLETS = 'droplets'
     GPUS = 'gpus'
-    VALUES = ['droplets', 'gpus'].freeze
+    VALUES = %w[droplets gpus].freeze
     def self.from_value(value)
       value
     end

@@ -49,8 +49,7 @@ module OctridevDigitalocean
       sql_mode: 'sql_mode'
     }.freeze
     REQUIRED_FIELDS = %i[sql_mode].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A string specifying the configured SQL modes for the MySQL
@@ -81,8 +80,7 @@ module OctridevDigitalocean
       max_background_workers: 'max_background_workers'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of background workers for timescaledb
@@ -111,6 +109,7 @@ module OctridevDigitalocean
 
   class Users
     include ::Enumerable
+
     FIELDS = {
       users: 'users'
     }.freeze
@@ -150,6 +149,7 @@ module OctridevDigitalocean
   class ValkeyAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       valkey_maxmemory_policy: 'valkey_maxmemory_policy',
       valkey_pubsub_client_output_buffer_limit: 'valkey_pubsub_client_output_buffer_limit',
@@ -259,7 +259,7 @@ module OctridevDigitalocean
   module ValkeyAdvancedConfigValkeyAclChannelsDefault
     ALLCHANNELS = 'allchannels'
     RESETCHANNELS = 'resetchannels'
-    VALUES = ['allchannels', 'resetchannels'].freeze
+    VALUES = %w[allchannels resetchannels].freeze
     def self.from_value(value)
       value
     end
@@ -268,7 +268,7 @@ module OctridevDigitalocean
   module ValkeyAdvancedConfigValkeyPersistence
     OFF = 'off'
     RDB = 'rdb'
-    VALUES = ['off', 'rdb'].freeze
+    VALUES = %w[off rdb].freeze
     def self.from_value(value)
       value
     end

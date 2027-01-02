@@ -9,8 +9,7 @@ module OctridevDigitalocean
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = %i[total].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of objects returned by the request.
@@ -72,8 +71,7 @@ module OctridevDigitalocean
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Number of objects returned by the request.

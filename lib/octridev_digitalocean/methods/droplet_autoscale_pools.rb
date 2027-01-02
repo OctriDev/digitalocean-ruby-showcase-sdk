@@ -76,6 +76,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :autoscale_pools) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -101,10 +102,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :autoscale_pools) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << AutoscalepoolsListPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -376,6 +379,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :droplets) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -401,10 +405,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :droplets) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << AutoscalepoolsListMembersPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end
@@ -484,6 +490,7 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :history) || []
             break if items.empty?
+
             items.each { |item| y << item }
             page_number += 1
           end
@@ -509,10 +516,12 @@ module OctridevDigitalocean
             )
             items = SdkClient.page_value(page, :history) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             y << AutoscalepoolsListHistoryPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

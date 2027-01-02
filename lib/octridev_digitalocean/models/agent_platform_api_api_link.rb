@@ -16,8 +16,7 @@ module OctridevDigitalocean
       output_schema: 'output_schema'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Agent id
@@ -171,8 +170,7 @@ module OctridevDigitalocean
       route_name: 'route_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :if_case
@@ -208,8 +206,7 @@ module OctridevDigitalocean
       parent_agent_uuid: 'parent_agent_uuid'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Routed agent id

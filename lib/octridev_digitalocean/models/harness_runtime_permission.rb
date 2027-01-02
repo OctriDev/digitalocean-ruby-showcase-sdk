@@ -45,7 +45,7 @@ module OctridevDigitalocean
   module PermissionFilesystemMode
     READ_ONLY = 'read-only'
     WORKSPACE_WRITE = 'workspace-write'
-    VALUES = ['read-only', 'workspace-write'].freeze
+    VALUES = %w[read-only workspace-write].freeze
     def self.from_value(value)
       value
     end
@@ -89,7 +89,7 @@ module OctridevDigitalocean
   module PermissionNetworkDefault
     ALLOW = 'allow'
     DENY = 'deny'
-    VALUES = ['allow', 'deny'].freeze
+    VALUES = %w[allow deny].freeze
     def self.from_value(value)
       value
     end
@@ -149,7 +149,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -158,7 +158,7 @@ module OctridevDigitalocean
   module PermissionRuleEnforcement
     STRICT = 'strict'
     BEST_EFFORT = 'best-effort'
-    VALUES = ['strict', 'best-effort'].freeze
+    VALUES = %w[strict best-effort].freeze
     def self.from_value(value)
       value
     end

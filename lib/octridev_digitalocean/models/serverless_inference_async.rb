@@ -23,8 +23,7 @@ module OctridevDigitalocean
       seconds_total: 'seconds_total'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[
       output_format num_inference_steps guidance_scale num_images enable_safety_checker seconds_total
     ].freeze
@@ -81,8 +80,7 @@ module OctridevDigitalocean
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[key value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The tag key.
@@ -230,7 +228,7 @@ module OctridevDigitalocean
     IN_PROGRESS = 'IN_PROGRESS'
     COMPLETED = 'COMPLETED'
     FAILED = 'FAILED'
-    VALUES = ['QUEUED', 'IN_PROGRESS', 'COMPLETED', 'FAILED'].freeze
+    VALUES = %w[QUEUED IN_PROGRESS COMPLETED FAILED].freeze
     def self.from_value(value)
       value
     end

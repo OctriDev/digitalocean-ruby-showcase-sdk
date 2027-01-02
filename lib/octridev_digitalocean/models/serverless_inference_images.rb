@@ -67,8 +67,7 @@ module OctridevDigitalocean
       image_tokens: 'image_tokens'
     }.freeze
     REQUIRED_FIELDS = %i[text_tokens image_tokens].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of text tokens in the input prompt.

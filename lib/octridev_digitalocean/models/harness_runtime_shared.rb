@@ -53,10 +53,10 @@ module OctridevDigitalocean
     SESSION_STATUS_FAILED = 'SESSION_STATUS_FAILED'
     SESSION_STATUS_PAUSED = 'SESSION_STATUS_PAUSED'
     SESSION_STATUS_ALL = 'SESSION_STATUS_ALL'
-    VALUES = [
-      'SESSION_STATUS_UNSPECIFIED', 'SESSION_STATUS_PROVISIONING', 'SESSION_STATUS_READY',
-      'SESSION_STATUS_DETACHED', 'SESSION_STATUS_DESTROYING', 'SESSION_STATUS_DESTROYED',
-      'SESSION_STATUS_FAILED', 'SESSION_STATUS_PAUSED', 'SESSION_STATUS_ALL'
+    VALUES = %w[
+      SESSION_STATUS_UNSPECIFIED SESSION_STATUS_PROVISIONING SESSION_STATUS_READY
+      SESSION_STATUS_DETACHED SESSION_STATUS_DESTROYING SESSION_STATUS_DESTROYED
+      SESSION_STATUS_FAILED SESSION_STATUS_PAUSED SESSION_STATUS_ALL
     ].freeze
     def self.from_value(value)
       value
@@ -68,8 +68,8 @@ module OctridevDigitalocean
     HITL_OUTCOME_APPROVE = 'HITL_OUTCOME_APPROVE'
     HITL_OUTCOME_REJECT = 'HITL_OUTCOME_REJECT'
     HITL_OUTCOME_DEFER = 'HITL_OUTCOME_DEFER'
-    VALUES = [
-      'HITL_OUTCOME_UNSPECIFIED', 'HITL_OUTCOME_APPROVE', 'HITL_OUTCOME_REJECT', 'HITL_OUTCOME_DEFER'
+    VALUES = %w[
+      HITL_OUTCOME_UNSPECIFIED HITL_OUTCOME_APPROVE HITL_OUTCOME_REJECT HITL_OUTCOME_DEFER
     ].freeze
     def self.from_value(value)
       value
@@ -79,7 +79,7 @@ module OctridevDigitalocean
   module IngressUrlState
     INGRESS_URL_STATE_PENDING = 'INGRESS_URL_STATE_PENDING'
     INGRESS_URL_STATE_READY = 'INGRESS_URL_STATE_READY'
-    VALUES = ['INGRESS_URL_STATE_PENDING', 'INGRESS_URL_STATE_READY'].freeze
+    VALUES = %w[INGRESS_URL_STATE_PENDING INGRESS_URL_STATE_READY].freeze
     def self.from_value(value)
       value
     end
@@ -97,8 +97,7 @@ module OctridevDigitalocean
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[metrics logs traces].freeze
 
     # @return [Boolean] Accepted and stored for parity with the Insights schema,
@@ -139,8 +138,7 @@ module OctridevDigitalocean
       resume_on_topoff: 'resume_on_topoff'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] When present, sets whether this session opts in to
@@ -232,7 +230,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -242,9 +240,9 @@ module OctridevDigitalocean
     RESOLUTION_SOURCE_UNSPECIFIED = 'RESOLUTION_SOURCE_UNSPECIFIED'
     RESOLUTION_SOURCE_INLINE_KEYSTROKE = 'RESOLUTION_SOURCE_INLINE_KEYSTROKE'
     RESOLUTION_SOURCE_OUT_OF_BAND = 'RESOLUTION_SOURCE_OUT_OF_BAND'
-    VALUES = [
-      'RESOLUTION_SOURCE_UNSPECIFIED', 'RESOLUTION_SOURCE_INLINE_KEYSTROKE',
-      'RESOLUTION_SOURCE_OUT_OF_BAND'
+    VALUES = %w[
+      RESOLUTION_SOURCE_UNSPECIFIED RESOLUTION_SOURCE_INLINE_KEYSTROKE
+      RESOLUTION_SOURCE_OUT_OF_BAND
     ].freeze
     def self.from_value(value)
       value
@@ -299,7 +297,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -308,7 +306,7 @@ module OctridevDigitalocean
   module ResolvedRuleEnforcement
     STRICT = 'strict'
     BEST_EFFORT = 'best-effort'
-    VALUES = ['strict', 'best-effort'].freeze
+    VALUES = %w[strict best-effort].freeze
     def self.from_value(value)
       value
     end
@@ -554,7 +552,7 @@ module OctridevDigitalocean
     ALLOW = 'allow'
     ASK = 'ask'
     DENY = 'deny'
-    VALUES = ['allow', 'ask', 'deny'].freeze
+    VALUES = %w[allow ask deny].freeze
     def self.from_value(value)
       value
     end
@@ -565,7 +563,7 @@ module OctridevDigitalocean
     DEGRADED = 'degraded'
     UNSUPPORTED = 'unsupported'
     UNVERIFIED = 'unverified'
-    VALUES = ['exact', 'degraded', 'unsupported', 'unverified'].freeze
+    VALUES = %w[exact degraded unsupported unverified].freeze
     def self.from_value(value)
       value
     end
@@ -578,8 +576,7 @@ module OctridevDigitalocean
       webhook_url: 'webhook_url'
     }.freeze
     REQUIRED_FIELDS = %i[webhook_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Slack incoming webhook URL (hooks.slack.com). The channel
@@ -638,8 +635,16 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :event_id, :run_id, :session_id, :trace_parent, :timestamp, :source_event_id,
-                :source_event_type, :definition_id, :revision_id, :credential_binding_set_id
+    attr_reader :event_id,
+                :run_id,
+                :session_id,
+                :trace_parent,
+                :timestamp,
+                :source_event_id,
+                :source_event_type,
+                :definition_id,
+                :revision_id,
+                :credential_binding_set_id
     # @return [String] DO Team ID rendered as a decimal string.
     attr_reader :tenant_id
     # @return [Integer] Producer-supplied sequence number; nonzero values increase

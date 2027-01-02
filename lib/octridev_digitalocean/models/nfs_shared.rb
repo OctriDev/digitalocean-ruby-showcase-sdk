@@ -81,6 +81,7 @@ module OctridevDigitalocean
   # Response containing a list of access points.
   class AccessPointListResponse
     include ::Enumerable
+
     FIELDS = {
       access_points: 'access_points'
     }.freeze
@@ -256,8 +257,8 @@ module OctridevDigitalocean
     ACCESS_POINT_ACTIVE = 'ACCESS_POINT_ACTIVE'
     ACCESS_POINT_FAILED = 'ACCESS_POINT_FAILED'
     ACCESS_POINT_DELETED = 'ACCESS_POINT_DELETED'
-    VALUES = [
-      'ACCESS_POINT_CREATING', 'ACCESS_POINT_ACTIVE', 'ACCESS_POINT_FAILED', 'ACCESS_POINT_DELETED'
+    VALUES = %w[
+      ACCESS_POINT_CREATING ACCESS_POINT_ACTIVE ACCESS_POINT_FAILED ACCESS_POINT_DELETED
     ].freeze
     def self.from_value(value)
       value
@@ -322,7 +323,7 @@ module OctridevDigitalocean
   module AccessPolicyProtocolsItem
     NFS4 = 'NFS4'
     NFS = 'NFS'
-    VALUES = ['NFS4', 'NFS'].freeze
+    VALUES = %w[NFS4 NFS].freeze
     def self.from_value(value)
       value
     end
@@ -332,7 +333,7 @@ module OctridevDigitalocean
     NO_SQUASH = 'NO_SQUASH'
     ROOT_SQUASH = 'ROOT_SQUASH'
     ALL_SQUASH = 'ALL_SQUASH'
-    VALUES = ['NO_SQUASH', 'ROOT_SQUASH', 'ALL_SQUASH'].freeze
+    VALUES = %w[NO_SQUASH ROOT_SQUASH ALL_SQUASH].freeze
     def self.from_value(value)
       value
     end
@@ -345,8 +346,7 @@ module OctridevDigitalocean
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A service-defined error code.
@@ -441,8 +441,8 @@ module OctridevDigitalocean
     ACCESS_POINT_ACTIVE = 'ACCESS_POINT_ACTIVE'
     ACCESS_POINT_FAILED = 'ACCESS_POINT_FAILED'
     ACCESS_POINT_DELETED = 'ACCESS_POINT_DELETED'
-    VALUES = [
-      'ACCESS_POINT_CREATING', 'ACCESS_POINT_ACTIVE', 'ACCESS_POINT_FAILED', 'ACCESS_POINT_DELETED'
+    VALUES = %w[
+      ACCESS_POINT_CREATING ACCESS_POINT_ACTIVE ACCESS_POINT_FAILED ACCESS_POINT_DELETED
     ].freeze
     def self.from_value(value)
       value
@@ -451,6 +451,7 @@ module OctridevDigitalocean
 
   class NfsListResponse
     include ::Enumerable
+
     FIELDS = {
       shares: 'shares'
     }.freeze
@@ -496,8 +497,7 @@ module OctridevDigitalocean
       performance_tier: 'performance_tier'
     }.freeze
     REQUIRED_FIELDS = %i[name size_gib region vpc_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The human-readable name of the share.
@@ -612,7 +612,7 @@ module OctridevDigitalocean
     INACTIVE = 'INACTIVE'
     FAILED = 'FAILED'
     DELETED = 'DELETED'
-    VALUES = ['CREATING', 'ACTIVE', 'INACTIVE', 'FAILED', 'DELETED'].freeze
+    VALUES = %w[CREATING ACTIVE INACTIVE FAILED DELETED].freeze
     def self.from_value(value)
       value
     end

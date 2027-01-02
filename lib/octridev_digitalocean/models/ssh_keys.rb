@@ -78,6 +78,7 @@ module OctridevDigitalocean
 
   class SshKeysAll
     include ::Enumerable
+
     FIELDS = {
       ssh_keys: 'ssh_keys',
       links: 'links',

@@ -58,8 +58,7 @@ module OctridevDigitalocean
       hour: 'hour'
     }.freeze
     REQUIRED_FIELDS = %i[day hour].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The day of the week on which to apply maintenance updates.
@@ -147,8 +146,12 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = %i[tags].freeze
 
-    attr_reader :connection, :private_connection, :standby_connection, :standby_private_connection,
-                :maintenance_window, :rules
+    attr_reader :connection,
+                :private_connection,
+                :standby_connection,
+                :standby_private_connection,
+                :maintenance_window,
+                :rules
     # @return [String] A unique, human-readable name referring to a database
     #   cluster.
     attr_reader :name
@@ -228,9 +231,9 @@ module OctridevDigitalocean
     OPENSEARCH = 'opensearch'
     ADVANCED_PG = 'advanced_pg'
     ADVANCED_MYSQL = 'advanced_mysql'
-    VALUES = [
-      'pg', 'mysql', 'redis', 'valkey', 'mongodb', 'kafka', 'opensearch', 'advanced_pg',
-      'advanced_mysql'
+    VALUES = %w[
+      pg mysql redis valkey mongodb kafka opensearch advanced_pg
+      advanced_mysql
     ].freeze
     def self.from_value(value)
       value

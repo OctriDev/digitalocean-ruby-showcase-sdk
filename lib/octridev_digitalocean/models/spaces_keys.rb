@@ -10,8 +10,7 @@ module OctridevDigitalocean
       permission: 'permission'
     }.freeze
     REQUIRED_FIELDS = %i[bucket permission].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the bucket.
@@ -195,6 +194,7 @@ module OctridevDigitalocean
 
   class KeyList
     include ::Enumerable
+
     FIELDS = {
       keys: 'keys',
       links: 'links',

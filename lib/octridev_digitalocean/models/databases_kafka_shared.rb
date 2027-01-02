@@ -7,6 +7,7 @@ module OctridevDigitalocean
   class KafkaAdvancedConfig
     include DatabaseConfigConfig
     include DatabaseConfigResponseConfig
+
     FIELDS = {
       compression_type: 'compression_type',
       group_initial_rebalance_delay_ms: 'group_initial_rebalance_delay_ms',
@@ -221,7 +222,7 @@ module OctridevDigitalocean
     ZSTD = 'zstd'
     UNCOMPRESSED = 'uncompressed'
     PRODUCER = 'producer'
-    VALUES = ['gzip', 'snappy', 'lz4', 'zstd', 'uncompressed', 'producer'].freeze
+    VALUES = %w[gzip snappy lz4 zstd uncompressed producer].freeze
     def self.from_value(value)
       value
     end
@@ -240,7 +241,7 @@ module OctridevDigitalocean
   module KafkaAdvancedConfigLogMessageTimestampType
     CREATE_TIME = 'CreateTime'
     LOG_APPEND_TIME = 'LogAppendTime'
-    VALUES = ['CreateTime', 'LogAppendTime'].freeze
+    VALUES = %w[CreateTime LogAppendTime].freeze
     def self.from_value(value)
       value
     end
@@ -292,7 +293,7 @@ module OctridevDigitalocean
     AVRO = 'AVRO'
     JSON = 'JSON'
     PROTOBUF = 'PROTOBUF'
-    VALUES = ['AVRO', 'JSON', 'PROTOBUF'].freeze
+    VALUES = %w[AVRO JSON PROTOBUF].freeze
     def self.from_value(value)
       value
     end
@@ -300,6 +301,7 @@ module OctridevDigitalocean
 
   class KafkaSchemas
     include ::Enumerable
+
     FIELDS = {
       subjects: 'subjects'
     }.freeze
@@ -382,7 +384,7 @@ module OctridevDigitalocean
     AVRO = 'AVRO'
     JSON = 'JSON'
     PROTOBUF = 'PROTOBUF'
-    VALUES = ['AVRO', 'JSON', 'PROTOBUF'].freeze
+    VALUES = %w[AVRO JSON PROTOBUF].freeze
     def self.from_value(value)
       value
     end
@@ -437,7 +439,7 @@ module OctridevDigitalocean
     AVRO = 'AVRO'
     JSON = 'JSON'
     PROTOBUF = 'PROTOBUF'
-    VALUES = ['AVRO', 'JSON', 'PROTOBUF'].freeze
+    VALUES = %w[AVRO JSON PROTOBUF].freeze
     def self.from_value(value)
       value
     end
@@ -491,7 +493,7 @@ module OctridevDigitalocean
     CONFIGURING = 'configuring'
     DELETING = 'deleting'
     UNKNOWN = 'unknown'
-    VALUES = ['active', 'configuring', 'deleting', 'unknown'].freeze
+    VALUES = %w[active configuring deleting unknown].freeze
     def self.from_value(value)
       value
     end
@@ -504,8 +506,7 @@ module OctridevDigitalocean
       partition_count: 'partition_count'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the Kafka topic.
@@ -678,7 +679,7 @@ module OctridevDigitalocean
     DELETE = 'delete'
     COMPACT = 'compact'
     COMPACT_DELETE = 'compact_delete'
-    VALUES = ['delete', 'compact', 'compact_delete'].freeze
+    VALUES = %w[delete compact compact_delete].freeze
     def self.from_value(value)
       value
     end

@@ -290,7 +290,7 @@ module OctridevDigitalocean
   module RegistryOptionsResponseOptionsSubscriptionTiersItemEligibilityReasonsItem
     OVER_REPOSITORY_LIMIT = 'OverRepositoryLimit'
     OVER_STORAGE_LIMIT = 'OverStorageLimit'
-    VALUES = ['OverRepositoryLimit', 'OverStorageLimit'].freeze
+    VALUES = %w[OverRepositoryLimit OverStorageLimit].freeze
     def self.from_value(value)
       value
     end

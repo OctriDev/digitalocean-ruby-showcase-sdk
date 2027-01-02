@@ -68,9 +68,9 @@ module OctridevDigitalocean
     EVALUATION_DATASET_PARADIGM_MULTI_TURN = 'EVALUATION_DATASET_PARADIGM_MULTI_TURN'
     EVALUATION_DATASET_PARADIGM_CODING = 'EVALUATION_DATASET_PARADIGM_CODING'
     EVALUATION_DATASET_PARADIGM_N_PLUS_1 = 'EVALUATION_DATASET_PARADIGM_N_PLUS_1'
-    VALUES = [
-      'EVALUATION_DATASET_PARADIGM_SINGLE_TURN', 'EVALUATION_DATASET_PARADIGM_MULTI_TURN',
-      'EVALUATION_DATASET_PARADIGM_CODING', 'EVALUATION_DATASET_PARADIGM_N_PLUS_1'
+    VALUES = %w[
+      EVALUATION_DATASET_PARADIGM_SINGLE_TURN EVALUATION_DATASET_PARADIGM_MULTI_TURN
+      EVALUATION_DATASET_PARADIGM_CODING EVALUATION_DATASET_PARADIGM_N_PLUS_1
     ].freeze
     def self.from_value(value)
       value
@@ -80,7 +80,7 @@ module OctridevDigitalocean
   module ApiEvaluationDatasetType
     EVALUATION_DATASET_TYPE_UNKNOWN = 'EVALUATION_DATASET_TYPE_UNKNOWN'
     EVALUATION_DATASET_TYPE_MODEL = 'EVALUATION_DATASET_TYPE_MODEL'
-    VALUES = ['EVALUATION_DATASET_TYPE_UNKNOWN', 'EVALUATION_DATASET_TYPE_MODEL'].freeze
+    VALUES = %w[EVALUATION_DATASET_TYPE_UNKNOWN EVALUATION_DATASET_TYPE_MODEL].freeze
     def self.from_value(value)
       value
     end
@@ -130,8 +130,14 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :category, :description, :is_metric_goal, :metric_name, :metric_rank, :metric_type,
-                :metric_uuid, :metric_value_type
+    attr_reader :category,
+                :description,
+                :is_metric_goal,
+                :metric_name,
+                :metric_rank,
+                :metric_type,
+                :metric_uuid,
+                :metric_value_type
     # @return [Array_of_ApiAssociatedModelEvaluationPreset] Saved model evaluation
     #   presets that reference this metric. Populated for custom metrics when
     #   listing metrics so the dashboard can warn that deleting the metric will also
@@ -182,10 +188,10 @@ module OctridevDigitalocean
     METRIC_CATEGORY_CONTEXT_QUALITY = 'METRIC_CATEGORY_CONTEXT_QUALITY'
     METRIC_CATEGORY_MODEL_FIT = 'METRIC_CATEGORY_MODEL_FIT'
     METRIC_CATEGORY_CONVERSATIONAL = 'METRIC_CATEGORY_CONVERSATIONAL'
-    VALUES = [
-      'METRIC_CATEGORY_UNSPECIFIED', 'METRIC_CATEGORY_CORRECTNESS', 'METRIC_CATEGORY_USER_OUTCOMES',
-      'METRIC_CATEGORY_SAFETY_AND_SECURITY', 'METRIC_CATEGORY_CONTEXT_QUALITY',
-      'METRIC_CATEGORY_MODEL_FIT', 'METRIC_CATEGORY_CONVERSATIONAL'
+    VALUES = %w[
+      METRIC_CATEGORY_UNSPECIFIED METRIC_CATEGORY_CORRECTNESS METRIC_CATEGORY_USER_OUTCOMES
+      METRIC_CATEGORY_SAFETY_AND_SECURITY METRIC_CATEGORY_CONTEXT_QUALITY
+      METRIC_CATEGORY_MODEL_FIT METRIC_CATEGORY_CONVERSATIONAL
     ].freeze
     def self.from_value(value)
       value
@@ -255,9 +261,9 @@ module OctridevDigitalocean
     EVALUATION_METRIC_RESULT_STATUS_COMPLETED = 'EVALUATION_METRIC_RESULT_STATUS_COMPLETED'
     EVALUATION_METRIC_RESULT_STATUS_FAILED = 'EVALUATION_METRIC_RESULT_STATUS_FAILED'
     EVALUATION_METRIC_RESULT_STATUS_SKIPPED = 'EVALUATION_METRIC_RESULT_STATUS_SKIPPED'
-    VALUES = [
-      'EVALUATION_METRIC_RESULT_STATUS_UNSPECIFIED', 'EVALUATION_METRIC_RESULT_STATUS_COMPLETED',
-      'EVALUATION_METRIC_RESULT_STATUS_FAILED', 'EVALUATION_METRIC_RESULT_STATUS_SKIPPED'
+    VALUES = %w[
+      EVALUATION_METRIC_RESULT_STATUS_UNSPECIFIED EVALUATION_METRIC_RESULT_STATUS_COMPLETED
+      EVALUATION_METRIC_RESULT_STATUS_FAILED EVALUATION_METRIC_RESULT_STATUS_SKIPPED
     ].freeze
     def self.from_value(value)
       value
@@ -268,9 +274,9 @@ module OctridevDigitalocean
     EVALUATION_METRIC_SOURCE_UNSPECIFIED = 'EVALUATION_METRIC_SOURCE_UNSPECIFIED'
     EVALUATION_METRIC_SOURCE_BUILTIN = 'EVALUATION_METRIC_SOURCE_BUILTIN'
     EVALUATION_METRIC_SOURCE_CUSTOM = 'EVALUATION_METRIC_SOURCE_CUSTOM'
-    VALUES = [
-      'EVALUATION_METRIC_SOURCE_UNSPECIFIED', 'EVALUATION_METRIC_SOURCE_BUILTIN',
-      'EVALUATION_METRIC_SOURCE_CUSTOM'
+    VALUES = %w[
+      EVALUATION_METRIC_SOURCE_UNSPECIFIED EVALUATION_METRIC_SOURCE_BUILTIN
+      EVALUATION_METRIC_SOURCE_CUSTOM
     ].freeze
     def self.from_value(value)
       value
@@ -283,9 +289,9 @@ module OctridevDigitalocean
     METRIC_TYPE_RAG_AND_TOOL = 'METRIC_TYPE_RAG_AND_TOOL'
     METRIC_TYPE_MODEL_QUALITY = 'METRIC_TYPE_MODEL_QUALITY'
     METRIC_TYPE_MODEL_SAFETY = 'METRIC_TYPE_MODEL_SAFETY'
-    VALUES = [
-      'METRIC_TYPE_UNSPECIFIED', 'METRIC_TYPE_GENERAL_QUALITY', 'METRIC_TYPE_RAG_AND_TOOL',
-      'METRIC_TYPE_MODEL_QUALITY', 'METRIC_TYPE_MODEL_SAFETY'
+    VALUES = %w[
+      METRIC_TYPE_UNSPECIFIED METRIC_TYPE_GENERAL_QUALITY METRIC_TYPE_RAG_AND_TOOL
+      METRIC_TYPE_MODEL_QUALITY METRIC_TYPE_MODEL_SAFETY
     ].freeze
     def self.from_value(value)
       value
@@ -297,9 +303,9 @@ module OctridevDigitalocean
     METRIC_VALUE_TYPE_NUMBER = 'METRIC_VALUE_TYPE_NUMBER'
     METRIC_VALUE_TYPE_STRING = 'METRIC_VALUE_TYPE_STRING'
     METRIC_VALUE_TYPE_PERCENTAGE = 'METRIC_VALUE_TYPE_PERCENTAGE'
-    VALUES = [
-      'METRIC_VALUE_TYPE_UNSPECIFIED', 'METRIC_VALUE_TYPE_NUMBER', 'METRIC_VALUE_TYPE_STRING',
-      'METRIC_VALUE_TYPE_PERCENTAGE'
+    VALUES = %w[
+      METRIC_VALUE_TYPE_UNSPECIFIED METRIC_VALUE_TYPE_NUMBER METRIC_VALUE_TYPE_STRING
+      METRIC_VALUE_TYPE_PERCENTAGE
     ].freeze
     def self.from_value(value)
       value
@@ -395,7 +401,9 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_by_user_email, :created_by_user_id, :run_level_metric_results,
+    attr_reader :created_by_user_email,
+                :created_by_user_id,
+                :run_level_metric_results,
                 :star_metric_result
     # @return [Boolean] Whether agent is deleted
     attr_reader :agent_deleted
@@ -465,10 +473,10 @@ module OctridevDigitalocean
     EVALUATION_RUN_SUCCESSFUL = 'EVALUATION_RUN_SUCCESSFUL'
     EVALUATION_RUN_PARTIALLY_SUCCESSFUL = 'EVALUATION_RUN_PARTIALLY_SUCCESSFUL'
     EVALUATION_RUN_FAILED = 'EVALUATION_RUN_FAILED'
-    VALUES = [
-      'EVALUATION_RUN_STATUS_UNSPECIFIED', 'EVALUATION_RUN_QUEUED', 'EVALUATION_RUN_RUNNING_DATASET',
-      'EVALUATION_RUN_EVALUATING_RESULTS', 'EVALUATION_RUN_CANCELLING', 'EVALUATION_RUN_CANCELLED',
-      'EVALUATION_RUN_SUCCESSFUL', 'EVALUATION_RUN_PARTIALLY_SUCCESSFUL', 'EVALUATION_RUN_FAILED'
+    VALUES = %w[
+      EVALUATION_RUN_STATUS_UNSPECIFIED EVALUATION_RUN_QUEUED EVALUATION_RUN_RUNNING_DATASET
+      EVALUATION_RUN_EVALUATING_RESULTS EVALUATION_RUN_CANCELLING EVALUATION_RUN_CANCELLED
+      EVALUATION_RUN_SUCCESSFUL EVALUATION_RUN_PARTIALLY_SUCCESSFUL EVALUATION_RUN_FAILED
     ].freeze
     def self.from_value(value)
       value
@@ -479,8 +487,8 @@ module OctridevDigitalocean
     EVALUATION_SCOPE_UNSPECIFIED = 'EVALUATION_SCOPE_UNSPECIFIED'
     EVALUATION_SCOPE_AGENT = 'EVALUATION_SCOPE_AGENT'
     EVALUATION_SCOPE_MODEL = 'EVALUATION_SCOPE_MODEL'
-    VALUES = [
-      'EVALUATION_SCOPE_UNSPECIFIED', 'EVALUATION_SCOPE_AGENT', 'EVALUATION_SCOPE_MODEL'
+    VALUES = %w[
+      EVALUATION_SCOPE_UNSPECIFIED EVALUATION_SCOPE_AGENT EVALUATION_SCOPE_MODEL
     ].freeze
     def self.from_value(value)
       value
@@ -525,10 +533,24 @@ module OctridevDigitalocean
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :archived_at, :created_at, :created_by_user_email, :created_by_user_id, :dataset,
-                :dataset_name, :dataset_uuid, :description, :latest_version_number_of_runs, :metrics,
-                :name, :star_metric, :test_case_uuid, :total_runs, :updated_at, :updated_by_user_email,
-                :updated_by_user_id, :version
+    attr_reader :archived_at,
+                :created_at,
+                :created_by_user_email,
+                :created_by_user_id,
+                :dataset,
+                :dataset_name,
+                :dataset_uuid,
+                :description,
+                :latest_version_number_of_runs,
+                :metrics,
+                :name,
+                :star_metric,
+                :test_case_uuid,
+                :total_runs,
+                :updated_at,
+                :updated_by_user_email,
+                :updated_by_user_id,
+                :version
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -553,8 +575,7 @@ module OctridevDigitalocean
       metric_uuids: 'metric_uuids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :metric_uuids

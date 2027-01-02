@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class Actions
     include ::Enumerable
+
     FIELDS = {
       actions: 'actions',
       links: 'links',

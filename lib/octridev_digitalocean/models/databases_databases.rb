@@ -6,6 +6,7 @@
 module OctridevDigitalocean
   class Databases
     include ::Enumerable
+
     FIELDS = {
       dbs: 'dbs'
     }.freeze
@@ -48,8 +49,7 @@ module OctridevDigitalocean
       basic_auth_password: 'basic_auth_password'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] basic authentication username for metrics HTTP endpoint
